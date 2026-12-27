@@ -186,16 +186,4 @@ surahPages("18_11",[
 <div class="jot"><p class="side ink3">الفردوس</p><p class="hand"><span class="ln" style="--i:4"><span>إذا سألت الله الجنة، فاسأله الفردوس.</span></span><span class="ln" style="--i:5"><span><mark class="m3">فهو أعلى الجنة.</mark></span></span></p></div>
 <div class="jot"><p class="side ink4">ولا يشرك</p><p class="hand"><span class="ln" style="--i:6"><span>اعمل الخير لله، لا ليمدحك الناس.</span></span><span class="ln" style="--i:7"><span><mark class="m4">فالله لا يقبل إلا ما كان له.</mark></span></span></p></div>
 <div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>اعمل خيرًا لا يعلم به إلا الله،<br>ثم اسأله الفردوس الأعلى.</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
-</section>`],
-["","idx","","","","",`<section class="pg idx fin" data-part="" data-kind="idx">
-<div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
-<div class="seal"><svg class="ok" width="190" height="190" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="#1B6B5C"/><path d="M12 23L19.500 30L32.500 15" fill="none" stroke="#FFF8E6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-<h2>أتممت هذه المجموعة</h2>
-<p class="nm2">خاتمة السورة</p>
-<p class="st">الآيات ٩٩ إلى ١١٠</p>
-<p class="all" hidden>وبها أتممت السورة كلها، والحمد لله.</p>
-<div class="next">
-<p class="last">وصلت إلى آخر آيةٍ في السورة.</p>
-<button class="up" data-up="1">كل الأرباع</button>
-</div>
 </section>`]])

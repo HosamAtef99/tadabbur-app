@@ -202,17 +202,4 @@ surahPages("18_9",[
 <div class="jot"><p class="side ink4">أعيبها</p><p class="hand"><span class="ln" style="--i:4"><span>لا تحزن إذا فاتك شيءٌ تحبّه.</span></span><span class="ln" style="--i:5"><span><mark class="m4">فقد يكون فيه خيرٌ لا تراه.</mark></span></span></p></div>
 <div class="jot"><p class="side ink4">صالحا</p><p class="hand"><span class="ln" style="--i:6"><span>كن صالحًا، ينفعك الله وينفع أهلك.</span></span><span class="ln" style="--i:7"><span><mark class="m4">فاليتيمان حُفظا بصلاح أبيهما.</mark></span></span></p></div>
 <div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>إذا لم تفهم سبب أمرٍ من والديك،<br>فاسأل بأدب، ولا تستعجل الحكم.</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
-</section>`],
-["","idx","","","","",`<section class="pg idx fin" data-part="" data-kind="idx">
-<div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
-<div class="seal"><svg class="ok" width="190" height="190" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="#1B6B5C"/><path d="M12 23L19.500 30L32.500 15" fill="none" stroke="#FFF8E6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-<h2>أتممت هذه المجموعة</h2>
-<p class="nm2">السفينة والغلام والجدار</p>
-<p class="st">الآيات ٧١ إلى ٨٢</p>
-<p class="all" hidden>وبها أتممت السورة كلها، والحمد لله.</p>
-<div class="next">
-<p class="lab">المجموعة التالية</p>
-<button class="gr on-end" data-book="18_10"><span class="no"><b>١٠</b></span><span class="tx"><b class="nm">ذو القرنين</b><span class="ln2">ملكٌ قويٌّ صالح، استعمل قوّته في الخير.</span><span class="st">الآيات ٨٣ إلى ٩٨</span></span><svg class="go" width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M25 8L13 20L25 32" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-<button class="up" data-up="1">كل الأرباع</button>
-</div>
 </section>`]])
