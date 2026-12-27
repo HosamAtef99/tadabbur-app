@@ -197,22 +197,4 @@ surahPages(107,[
 <div class="jot"><p class="side ink2">الصلاة</p><p class="hand"><span class="ln" style="--i:4"><span>لا تجعل صلاتك آخر أعمالك،</span></span><span class="ln" style="--i:5"><span><mark class="m2">وصلّها في أول وقتها.</mark></span></span></p></div>
 <div class="jot"><p class="side ink2">الماعون</p><p class="hand"><span class="ln" style="--i:6"><span>إذا طلب جارك شيئًا يسيرًا،</span></span><span class="ln" style="--i:7"><span><mark class="m2">فأعطه إياه بنفس راضية.</mark></span></span></p></div>
 <div class="sticky"><i class="tape"></i><h3>عملُ اليوم</h3><p>اعمل اليوم خيرًا لا يعلم به إلا الله.</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
-</section>`],
-["المتكررات","mut","","","","",`<section class="pg mutp snug" data-part="المتكررات" data-kind="mut" style="--k:1.07">
-<div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
-<h2>مواضع «طعام المسكين»</h2>
-<div class="row here"><p class="who"><b>الماعون</b></p><div class="what"><p class="q"><span class="ink1">وَلَا يَحُضُّ</span> عَلَىٰ طَعَامِ ٱلۡمِسۡكِينِ</p><p class="hint">الحديث عن واحد: «ولا يحضّ»</p></div></div>
-<div class="row"><p class="who"><b>الحاقة</b><small>آية ٣٤</small></p><div class="what"><p class="q"><span class="ink1">وَلَا يَحُضُّ</span> عَلَىٰ طَعَامِ ٱلۡمِسۡكِينِ</p><p class="hint">باللفظ نفسه، وقبلها «لا يؤمن بالله العظيم»</p></div></div>
-<div class="row"><p class="who"><b>الفجر</b><small>آية ١٨</small></p><div class="what"><p class="q"><span class="ink3">وَلَا تَحَـٰٓضُّونَ</span> عَلَىٰ طَعَامِ ٱلۡمِسۡكِينِ</p><p class="hint">خطاب للجماعة، أي لا يحثّ بعضكم بعضًا</p></div></div>
-<div class="row"><p class="who"><b>المدثر</b><small>آية ٤٤</small></p><div class="what"><p class="q"><span class="ink4">وَلَمۡ نَكُ نُطۡعِمُ</span> ٱلۡمِسۡكِينَ</p><p class="hint">يقولها أهل النار عن أنفسهم</p></div></div>
-<div class="cmp flat"><p class="lead">واعترفوا في المدثر بالأمور الثلاثة التي في الماعون:</p><div class="chain"><p>ترك الصلاة</p><p>المسكين</p><p>التكذيب بالحساب</p></div></div>
-</section>`],
-["المتكررات","mut","","","","",`<section class="pg mutp snug" data-part="المتكررات" data-kind="mut" style="--k:1.05">
-<div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
-<h2>حرف يغيّر المعنى</h2>
-<div class="row"><p class="who"><b class="lng">المؤمنون</b></p><div class="what"><p class="q"><span class="ink4">فِي</span> صَلَاتِهِمۡ خَٰشِعُونَ</p><p class="hint">آية ٢. «في»: قلوبهم حاضرة فيها</p></div></div>
-<div class="row"><p class="who"><b>المعارج</b><small>آية ٢٣</small></p><div class="what"><p class="q"><span class="ink4">عَلَىٰ</span> صَلَاتِهِمۡ دَآئِمُونَ</p><p class="hint">«على»: يداومون عليها</p></div></div>
-<div class="row"><p class="who"><b>المعارج</b><small>آية ٣٤</small></p><div class="what"><p class="q"><span class="ink4">عَلَىٰ</span> صَلَاتِهِمۡ يُحَافِظُونَ</p><p class="hint">قبلها «والذين»، وفي الأنعام ٩٢ «وهم على»</p></div></div>
-<div class="row here"><p class="who"><b>الماعون</b></p><div class="what"><p class="q"><span class="ink1">عَن</span> صَلَاتِهِمۡ سَاهُونَ</p><p class="hint">«عن»: يلهون عنها ويضيّعونها</p></div></div>
-<div class="cmp"><div class="one"><p class="who"><b>الماعون</b><small>آية ١</small></p><p class="q">يُكَذِّبُ <span class="ink3">بِٱلدِّينِ</span></p></div><div class="one"><p class="who"><b class="lng">المطففين</b><small>آية ١١</small></p><p class="q">يُكَذِّبُونَ <span class="ink3">بِيَوۡمِ ٱلدِّينِ</span></p></div><div class="key"><svg width="58" height="58" viewBox="0 0 58 58" aria-hidden="true"><g fill="none" stroke="#9A6A17" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="40" cy="19" r="11"/><path d="M32 27L10 49M17 42l7 7M24 35l5 5"/></g></svg><p>هنا «بالدين»، وفي المطففين «بيوم الدين».</p></div></div>
 </section>`]])

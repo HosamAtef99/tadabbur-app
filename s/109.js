@@ -215,22 +215,4 @@ surahPages(109,[
 <div class="jot"><p class="side ink2">كل يوم</p><p class="hand"><span class="ln" style="--i:4"><span>كان النبي ﷺ يفتتح بها نهاره،</span></span><span class="ln" style="--i:5"><span><mark class="m2">فجدّد توحيدك كل صباح.</mark></span></span></p></div>
 <div class="jot"><p class="side ink3">لكم دينكم</p><p class="hand"><span class="ln" style="--i:6"><span>هداية الناس بيد الله،</span></span><span class="ln" style="--i:7"><span><mark class="m3">فبلّغ بالحسنى، واثبت على دينك.</mark></span></span></p></div>
 <div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>اقرأها الليلة في فراشك، ونم عليها كما علّمنا النبي ﷺ.</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
-</section>`],
-["المتكررات","mut","","","","",`<section class="pg mutp snug" data-part="المتكررات" data-kind="mut" style="--k:1.2">
-<div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
-<h2>ترتيب الآيات الأربع</h2>
-<div class="row here"><p class="who"><b>آية ٢</b></p><div class="what"><p class="q"><span class="ink1">لَآ أَعۡبُدُ</span> <span class="ink3">مَا تَعۡبُدُونَ</span></p><p class="hint">عنه ﷺ، و«تعبدون» للحاضر</p></div></div>
-<div class="row"><p class="who"><b>آية ٣</b></p><div class="what"><p class="q">وَلَآ أَنتُمۡ عَٰبِدُونَ مَآ أَعۡبُدُ</p><p class="hint">عنهم</p></div></div>
-<div class="row"><p class="who"><b>آية ٤</b></p><div class="what"><p class="q"><span class="ink1">وَلَآ أَنَا۠ عَابِدࣱ</span> <span class="ink3">مَّا عَبَدتُّمۡ</span></p><p class="hint">عنه ﷺ، و«عبدتم» للماضي</p></div></div>
-<div class="row"><p class="who"><b>آية ٥</b></p><div class="what"><p class="q">وَلَآ أَنتُمۡ عَٰبِدُونَ مَآ أَعۡبُدُ</p><p class="hint">عنهم، بلفظ الآية ٣ نفسه</p></div></div>
-<div class="cmp flat"><p class="lead">فاحفظ الترتيب هكذا:</p><div class="chain"><p>أنا</p><p>أنتم</p><p>أنا</p><p>أنتم</p></div></div>
-</section>`],
-["المتكررات","mut","","","","",`<section class="pg mutp snug" data-part="المتكررات" data-kind="mut" style="--k:1.19">
-<div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
-<h2>مواضع تشبه «لكم دينكم ولي دين»</h2>
-<div class="row here"><p class="who"><b class="lng">الكافرون</b></p><div class="what"><p class="q"><span class="ink1">لَكُمۡ دِينُكُمۡ</span> وَلِيَ دِينِ</p><p class="hint">في الدين، وبدأت بهم: «لكم»</p></div></div>
-<div class="row"><p class="who"><b>يونس</b><small>آية ٤١</small></p><div class="what"><p class="q"><span class="ink3">لِّي عَمَلِي</span> وَلَكُمۡ عَمَلُكُمۡ</p><p class="hint">في العمل، وبدأت به ﷺ: «لي»</p></div></div>
-<div class="row"><p class="who"><b>الشورى</b><small>آية ١٥</small></p><div class="what"><p class="q"><span class="ink3">لَنَآ أَعۡمَٰلُنَا</span> وَلَكُمۡ أَعۡمَٰلُكُمۡ</p><p class="hint">بصيغة الجمع، ومثلها القصص ٥٥</p></div></div>
-<div class="row"><p class="who"><b>البقرة</b><small>آية ١٣٩</small></p><div class="what"><p class="q"><span class="ink3">وَلَنَآ أَعۡمَٰلُنَا</span> وَلَكُمۡ أَعۡمَٰلُكُمۡ</p><p class="hint">مثلها، ولكن بالواو: «ولنا»</p></div></div>
-<div class="row"><p class="who"><b>التحريم</b><small>آية ٧</small></p><div class="what"><p class="q"><span class="ink4">يَـٰٓأَيُّهَا ٱلَّذِينَ كَفَرُواْ</span></p><p class="hint">ولم تأتِ «يا أيها الكافرون» إلا في هذه السورة</p></div></div>
 </section>`]])

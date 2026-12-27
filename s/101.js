@@ -229,22 +229,4 @@ surahPages(101,[
 <div class="jot"><p class="side ink3">الذِّكر</p><p class="hand"><span class="ln" style="--i:4"><span>رُبّ كلمة خفيفة على لسانك،</span></span><span class="ln" style="--i:5"><span><mark class="m3">هي ثقيلة في ميزانك.</mark></span></span></p></div>
 <div class="jot"><p class="side ink3">الخُلق</p><p class="hand"><span class="ln" style="--i:6"><span>ما من شيء أثقل في الميزان</span></span><span class="ln" style="--i:7"><span>من حُسن الخلق، <mark class="m3">فأحسن إلى الناس.</mark></span></span></p></div>
 <div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>قل وأنت في طريقك: سبحان الله وبحمده، سبحان الله العظيم.</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
-</section>`],
-["المتكررات","mut","","","","",`<section class="pg mutp snug" data-part="المتكررات" data-kind="mut" style="--k:1.08">
-<div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
-<h2>بين القارعة والحاقة</h2>
-<div class="cmp"><p class="lead">تبدأ السورتان بالاسم، ثم بالسؤال عنه، ثم «وما أدراك»:</p><div class="one"><p class="who"><b>القارعة</b><small>آية ٣</small></p><p class="q">وَمَآ أَدۡرَىٰكَ مَا <span class="ink1">ٱلۡقَارِعَةُ</span></p></div><div class="one"><p class="who"><b>الحاقة</b><small>آية ٣</small></p><p class="q">وَمَآ أَدۡرَىٰكَ مَا <span class="ink1">ٱلۡحَآقَّةُ</span></p></div></div>
-<div class="row here"><p class="who"><b>القارعة</b><small>آية ٧</small></p><div class="what"><p class="q">فَهُوَ فِي <span class="ink1">عِيشَةࣲ رَّاضِيَةࣲ</span></p><p class="hint">لمن ثقلت موازينه</p></div></div>
-<div class="row"><p class="who"><b>الحاقة</b><small>آية ٢١</small></p><div class="what"><p class="q">فَهُوَ فِي <span class="ink1">عِيشَةࣲ رَّاضِيَةࣲ</span></p><p class="hint">باللفظ نفسه، لمن أوتي كتابه بيمينه</p></div></div>
-<div class="cmp"><div class="one"><p class="who"><b>المعارج</b><small>آية ٩</small></p><p class="q">وَتَكُونُ ٱلۡجِبَالُ كَٱلۡعِهۡنِ</p></div><div class="one"><p class="who"><b>القارعة</b><small>آية ٥</small></p><p class="q">وَتَكُونُ ٱلۡجِبَالُ كَٱلۡعِهۡنِ <span class="ink3">ٱلۡمَنفُوشِ</span></p></div><div class="key"><svg width="58" height="58" viewBox="0 0 58 58" aria-hidden="true"><g fill="none" stroke="#9A6A17" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="40" cy="19" r="11"/><path d="M32 27L10 49M17 42l7 7M24 35l5 5"/></g></svg><p>لم تأتِ «المنفوش» إلا هنا. وفي المعارج تنتهي الآية عند «كالعهن».</p></div></div>
-</section>`],
-["المتكررات","mut","","","","",`<section class="pg mutp snug" data-part="المتكررات" data-kind="mut" style="--k:1.2">
-<div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
-<h2>«ثقلت موازينه» في ٣ سور</h2>
-<div class="row here"><p class="who"><b>القارعة</b></p><div class="what"><p class="q"><span class="ink1">فَأَمَّا مَن</span> ثَقُلَتۡ مَوَٰزِينُهُۥ</p>
-<p class="q"><span class="ink1">وَأَمَّا مَنۡ</span> خَفَّتۡ مَوَٰزِينُهُۥ</p><p class="hint">هنا «فأمّا من» و«وأمّا من»</p></div></div>
-<div class="row"><p class="who"><b>الأعراف</b><small>الآيتان ٨ و٩</small></p><div class="what"><p class="q"><span class="ink3">فَمَن</span> ثَقُلَتۡ مَوَٰزِينُهُۥ</p>
-<p class="q"><span class="ink3">وَمَنۡ</span> خَفَّتۡ مَوَٰزِينُهُۥ</p><p class="hint">بغير «أمّا»: «فمن» و«ومن»</p></div></div>
-<div class="row"><p class="who"><b class="lng">المؤمنون</b><small>الآيتان ١٠٢ و١٠٣</small></p><div class="what"><p class="q"><span class="ink3">فَمَن</span> ثَقُلَتۡ مَوَٰزِينُهُۥ</p>
-<p class="q"><span class="ink3">وَمَنۡ</span> خَفَّتۡ مَوَٰزِينُهُۥ</p><p class="hint">باللفظ الذي في الأعراف</p></div></div>
 </section>`]])

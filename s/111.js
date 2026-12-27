@@ -195,20 +195,4 @@ surahPages(111,[
 <div class="jot"><p class="side ink3">وامرأته</p><p class="hand"><span class="ln" style="--i:4"><span>أعان كلٌّ منهما صاحبه على الشرّ،</span></span><span class="ln" style="--i:5"><span><mark class="m3">فأعِن أهلك على الخير.</mark></span></span></p></div>
 <div class="jot"><p class="side ink2">الردّ</p><p class="hand"><span class="ln" style="--i:6"><span>إذا آذاك أحد وأنت على الحق،</span></span><span class="ln" style="--i:7"><span><mark class="m2">فإن الله يدافع عن المؤمنين.</mark></span></span></p></div>
 <div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>أزِل اليوم من طريق الناس شيئًا يؤذيهم، فقد كانت أم جميل تلقي فيه الأذى.</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
-</section>`],
-["المتكررات","mut","","","","",`<section class="pg mutp airy" data-part="المتكررات" data-kind="mut" style="--k:1.2">
-<div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
-<h2>«ما أغنى» وما يشبهها</h2>
-<div class="row here"><p class="who"><b>المسد</b><small>آية ٢</small></p><div class="what"><p class="q">مَآ أَغۡنَىٰ <span class="ink1">عَنۡهُ مَالُهُۥ</span> وَمَا كَسَبَ</p><p class="hint">عن أبي لهب، بالفعل الماضي: «ما أغنى»</p></div></div>
-<div class="row"><p class="who"><b>الليل</b><small>آية ١١</small></p><div class="what"><p class="q"><span class="ink3">وَمَا يُغۡنِي</span> عَنۡهُ مَالُهُۥٓ</p><p class="hint">عن البخيل إذا هلك، بالمضارع: «وما يغني»</p></div></div>
-<div class="row"><p class="who"><b>الحاقة</b><small>آية ٢٨</small></p><div class="what"><p class="q">مَآ أَغۡنَىٰ <span class="ink3">عَنِّي مَالِيَهۡ</span></p><p class="hint">يقولها الكافر عن نفسه يوم القيامة، فجاءت «عني»</p></div></div>
-<div class="row"><p class="who"><b>الحجر</b><small>آية ٨٤</small></p><div class="what"><p class="q">فَمَآ أَغۡنَىٰ <span class="ink3">عَنۡهُم</span> مَّا كَانُواْ</p><p class="hint">عن ثمود قوم صالح، فجاءت «عنهم»</p></div></div>
-</section>`],
-["المتكررات","mut","","","","",`<section class="pg mutp airy" data-part="المتكررات" data-kind="mut" style="--k:1.2">
-<div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
-<h2>«سيصلى» وما يشبهها</h2>
-<div class="row here"><p class="who"><b>المسد</b><small>آية ٣</small></p><div class="what"><p class="q">سَيَصۡلَىٰ <span class="ink1">نَارࣰا ذَاتَ لَهَبࣲ</span></p><p class="hint">«ذات لهب»، وكنيته أبو لهب</p></div></div>
-<div class="row"><p class="who"><b>الغاشية</b><small>آية ٤</small></p><div class="what"><p class="q"><span class="ink3">تَصۡلَىٰ</span> نَارًا حَامِيَةࣰ</p><p class="hint">الحديث عن الوجوه، فجاءت «تصلى» بالتاء</p></div></div>
-<div class="row"><p class="who"><b>الأعلى</b><small>آية ١٢</small></p><div class="what"><p class="q">يَصۡلَى <span class="ink3">ٱلنَّارَ ٱلۡكُبۡرَىٰ</span></p><p class="hint">ختام الآية كختام ما حولها: «الأشقى»</p></div></div>
-<div class="row"><p class="who"><b class="lng">الانشقاق</b><small>آية ١٢</small></p><div class="what"><p class="q">وَيَصۡلَىٰ <span class="ink3">سَعِيرًا</span></p><p class="hint">ختام الآية كختام ما قبلها: «ثبورًا»</p></div></div>
 </section>`]])

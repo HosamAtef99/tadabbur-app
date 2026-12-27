@@ -182,21 +182,4 @@ surahPages(103,[
 <div class="jot"><p class="side ink2">الحق</p><p class="hand"><span class="ln" style="--i:4"><span>إذا رأيت صاحبك على خطأ،</span></span><span class="ln" style="--i:5"><span><mark class="m2">فانصحه برفق، بينك وبينه.</mark></span></span></p></div>
 <div class="jot"><p class="side ink2">الصبر</p><p class="hand"><span class="ln" style="--i:6"><span>وإذا رأيت من يحمل همًّا ثقيلًا،</span></span><span class="ln" style="--i:7"><span><mark class="m2">فقل له كلمة تصبّره.</mark></span></span></p></div>
 <div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>إذا لقيت اليوم من تحب، فاقرأ عليه سورة العصر قبل أن تفترقا.</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
-</section>`],
-["المتكررات","mut","","","","",`<section class="pg mutp snug longname" data-part="المتكررات" data-kind="mut" style="--k:1.2">
-<div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
-<h2>«إلا الذين آمنوا» وما بعدها</h2>
-<p class="lead">أربع آيات تبدأ بـ«إلا الذين آمنوا وعملوا الصالحات»، ثم يختلف ما بعدها:</p>
-<div class="row here"><p class="who"><b>العصر</b><small>آية ٣</small></p><div class="what"><p class="q"><span class="ink1">وَتَوَاصَوۡاْ بِٱلۡحَقِّ</span></p><p class="hint">وبعدها التواصي بالحق وبالصبر</p></div></div>
-<div class="row"><p class="who"><b>التين</b><small>آية ٦</small></p><div class="what"><p class="q"><span class="ink2">فَلَهُمۡ</span> أَجۡرٌ غَيۡرُ مَمۡنُونࣲ</p><p class="hint">بالفاء: «فلهم»، والآية بعدها بالفاء أيضًا: «فما»</p></div></div>
-<div class="row"><p class="who"><b class="lng">الانشقاق</b><small>آية ٢٥</small></p><div class="what"><p class="q"><span class="ink4">لَهُمۡ</span> أَجۡرٌ غَيۡرُ مَمۡنُونِۭ</p><p class="hint">بغير فاء: «لهم»، وهي آخر آية في السورة</p></div></div>
-<div class="row"><p class="who"><b>الشعراء</b><small>آية ٢٢٧</small></p><div class="what"><p class="q"><span class="ink3">وَذَكَرُواْ</span> ٱللَّهَ كَثِيرࣰا</p><p class="hint">استثناء للشعراء المؤمنين</p></div></div>
-</section>`],
-["المتكررات","mut","","","","",`<section class="pg mutp snug" data-part="المتكررات" data-kind="mut" style="--k:1.2">
-<div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
-<h2>الحق والصبر والمرحمة</h2>
-<div class="row here"><p class="who"><b>العصر</b><small>آية ٣</small></p><div class="what"><p class="q"><span class="ink1">بِٱلۡحَقِّ</span> وَتَوَاصَوۡاْ <span class="ink2">بِٱلصَّبۡرِ</span></p><p class="hint">الحق أولًا، ثم الصبر</p></div></div>
-<div class="row"><p class="who"><b>البلد</b><small>آية ١٧</small></p><div class="what"><p class="q"><span class="ink2">بِٱلصَّبۡرِ</span> وَتَوَاصَوۡاْ <span class="ink4">بِٱلۡمَرۡحَمَةِ</span></p><p class="hint">الصبر أولًا، ثم المرحمة</p></div></div>
-<div class="cmp flat"><p class="lead">سور تبدأ بالقسم بالوقت:</p><div class="chain"><p>الفجر</p><p>الليل</p><p>الضحى</p><p>العصر</p></div></div>
-<div class="cmp flat"><p class="lead">والسور التي عدد آياتها ٣ هي ثلاث فقط:</p><div class="chain"><p>العصر</p><p>الكوثر</p><p>النصر</p></div></div>
 </section>`]])

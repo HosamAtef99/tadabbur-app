@@ -196,22 +196,4 @@ surahPages(108,[
 <div class="jot"><p class="side ink2">الشكر</p><p class="hand"><span class="ln" style="--i:4"><span>إذا زادك الله من نعمه،</span></span><span class="ln" style="--i:5"><span><mark class="m2">فزِد من صلاتك وصدقتك.</mark></span></span></p></div>
 <div class="jot"><p class="side ink3">الأبتر</p><p class="hand"><span class="ln" style="--i:6"><span>من أبغض النبي ﷺ فهو الخاسر،</span></span><span class="ln" style="--i:7"><span><mark class="m3">فلا يحزنك ما يقول.</mark></span></span></p></div>
 <div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>تذكّر نعمة عظيمة أنعم الله بها عليك، وتصدّق بشيء شكرًا له.</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
-</section>`],
-["المتكررات","mut","","","","",`<section class="pg mutp snug" data-part="المتكررات" data-kind="mut" style="--k:1.04">
-<div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
-<h2>كلمات لم تأتِ إلا مرة واحدة</h2>
-<div class="row here"><p class="who"><b>آية ١</b></p><div class="what"><p class="q"><span class="ink1">ٱلۡكَوۡثَرَ</span></p><p class="hint">الخير الكثير</p></div></div>
-<div class="row"><p class="who"><b>آية ٢</b></p><div class="what"><p class="q"><span class="ink2">وَٱنۡحَرۡ</span></p><p class="hint">الأمر بالنحر لله</p></div></div>
-<div class="row"><p class="who"><b>آية ٣</b></p><div class="what"><p class="q"><span class="ink3">ٱلۡأَبۡتَرُ</span></p><p class="hint">المقطوع من الخير</p></div></div>
-<div class="cmp flat"><p class="lead">وبهذه الكلمات الثلاث خُتمت الآيات، وكلها تنتهي بالراء:</p><div class="chain"><p>الكوثر</p><p>وانحر</p><p>الأبتر</p></div></div>
-<div class="cmp"><div class="one"><p class="who"><b>الكوثر</b><small>آية ٣</small></p><p class="q"><span class="ink4">شَانِئَكَ</span></p></div><div class="one"><p class="who"><b>المائدة</b><small>الآيتان ٢ و٨</small></p><p class="q"><span class="ink4">شَنَـَٔانُ قَوۡمٍ</span></p></div><div class="key"><svg width="58" height="58" viewBox="0 0 58 58" aria-hidden="true"><g fill="none" stroke="#9A6A17" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="40" cy="19" r="11"/><path d="M32 27L10 49M17 42l7 7M24 35l5 5"/></g></svg><p>من أصل واحد: «شنآن قوم»، أي بُغضهم.</p></div></div>
-</section>`],
-["المتكررات","mut","","","","",`<section class="pg mutp snug" data-part="المتكررات" data-kind="mut" style="--k:1.2">
-<div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
-<h2>٤ سور تبدأ بـ«إنّا»</h2>
-<div class="row"><p class="who"><b>الفتح</b></p><div class="what"><p class="q"><span class="ink3">إِنَّا فَتَحۡنَا</span> لَكَ</p><p class="hint">نزلت بعد صلح الحديبية</p></div></div>
-<div class="row"><p class="who"><b>نوح</b></p><div class="what"><p class="q"><span class="ink3">إِنَّآ أَرۡسَلۡنَا</span> نُوحًا</p><p class="hint">عن إرسال نوح عليه السلام إلى قومه</p></div></div>
-<div class="row"><p class="who"><b>القدر</b></p><div class="what"><p class="q"><span class="ink3">إِنَّآ أَنزَلۡنَٰهُ</span></p><p class="hint">عن نزول القرآن في ليلة القدر</p></div></div>
-<div class="row here"><p class="who"><b>الكوثر</b></p><div class="what"><p class="q"><span class="ink1">إِنَّآ أَعۡطَيۡنَٰكَ</span></p><p class="hint">عن عطاء الله لنبيّه ﷺ</p></div></div>
-<div class="cmp flat"><p class="lead">والسور التي عدد آياتها ٣ هي ثلاث فقط:</p><div class="chain"><p>العصر</p><p>الكوثر</p><p>النصر</p></div></div>
 </section>`]])
