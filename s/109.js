@@ -11,15 +11,19 @@
 surahPages(109,[
 ["الغلاف","sky","#270E2B","#462E49","#2A0F2E","#33162F",`<section class="pg sky" data-part="الغلاف" data-kind="sky" data-bar="#270E2B" data-chip="#462E49" style="--top:#2A0F2E;--bot:#33162F;--pill:rgba(30,6,30,.5);--shade:rgba(31,13,29,0.66);background:linear-gradient(180deg,#2A0F2E 0%,#5A2350 30%,#983C66 56%,#DE7F70 80%,#FFE2C0 99.2%,var(--bot) 0)">
 <div class="art" style="--im:url(s/109/0-7240b3e1.webp)"><svg class="st" width="1080" height="1620" viewBox="0 0 1080 1620" style="left:0px;top:0px;" aria-hidden="true"><g stroke="#FFF3D6" stroke-linecap="round" fill="none"><path d="M565 46h0M255 18h0M1020 1067h0M862 1107h0M822 53h0M833 34h0M957 51h0" stroke-width="3"></path><path d="M943 31h0" stroke-width="3.8"></path><path d="M191 26h0M709 58h0M114 1093h0M22 1099h0M393 45h0" stroke-width="4.6"></path><path d="M1012 1121h0M437 46h0M331 28h0M642 17h0" stroke-width="5.8"></path></g></svg><div class="px" style="left:128.6px;top:1051.9px;width:301.3px;height:71.1px" aria-hidden="true"><div class="mv twinkle t1" style=""><svg width="301.3" height="71.1" viewBox="0 0 301.3 71.1"><g stroke="#FFF3D6" stroke-linecap="round" fill="none"><path d="M100 63h0" stroke-width="3"></path><path d="M293 33h0" stroke-width="3.8"></path><path d="M100 8h0" stroke-width="4.6"></path><path d="M8 54h0M244 48h0" stroke-width="5.8"></path></g></svg></div></div><div class="px" style="left:428.7px;top:1040.9px;width:645.1px;height:67.4px" aria-hidden="true"><div class="mv twinkle t2" style=""><svg width="645.1" height="67.4" viewBox="0 0 645.1 67.4"><g stroke="#FFF3D6" stroke-linecap="round" fill="none"><path d="M637 59h0" stroke-width="3"></path><path d="M53 58h0" stroke-width="3.8"></path><path d="M8 8h0" stroke-width="4.6"></path><path d="M526 21h0M394 59h0" stroke-width="5.8"></path></g></svg></div></div><div class="px" style="left:542.4px;top:1084.4px;width:423.2px;height:423.2px" aria-hidden="true"><div class="mv sunup" style=""><svg width="423.2" height="423.2" viewBox="0 0 423.2 423.2"><radialGradient id="k0sg"><stop offset="0" stop-color="#FFF0C2" stop-opacity="0.95"></stop><stop offset="0.42" stop-color="#FFD98A" stop-opacity="0.55"></stop><stop offset="1" stop-color="#FFC46B" stop-opacity="0"></stop></radialGradient><linearGradient id="k0sd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF9E4"></stop><stop offset="1" stop-color="#FFD27A"></stop></linearGradient><circle cx="211.6" cy="211.6" r="211.6" fill="url(#k0sg)"></circle><circle cx="211.6" cy="211.6" r="92" fill="url(#k0sd)"></circle></svg></div></div><i class="im" style="left:-6px;top:1200px;width:1092px;height:420px;background-position:0px 0px"></i></div>
+<div class="dusk"></div>
 <p class="word">سورة</p>
 <h1 style="font-size:calc((200px)*var(--tz,1)*var(--ts,1))">الكَافِرُون</h1>
-<p class="theme" style="margin-top:88px">عرضت قريش على النبي ﷺ أن يعبد أصنامهم سنة، ويعبدوا الله سنة. فأمره ربه أن <b>يقول لهم</b> قولًا فيه <b>الرفض</b> الصريح، <b>والفصل</b> بين الدينين.</p>
+<p class="also">وتُسمّى سورة العبادة</p>
+<p class="theme aimed">عرضت قريش على النبي ﷺ أن يعبد أصنامهم سنة، ويعبدوا الله سنة. فأمره ربه أن <b>يقول لهم</b> قولًا فيه <b>الرفض</b> الصريح، <b>والفصل</b> بين الدينين.</p>
+<p class="lead2">من مقاصد السورة</p>
+<p class="aim">أن نعبد الله وحده، ونتبرّأ من الشرك.</p>
 <div class="facts">
 <p>نزلت في مكة</p>
 <p>آياتها ٦</p>
 <p>رقم ١٠٩ في المصحف</p>
 </div>
-<p class="src">ابن كثير، والسعدي</p>
+<p class="src">المختصر، والسعدي، وابن كثير، وابن عاشور</p>
 </section>`],
 ["السياق","sky","#270E2B","#462E49","#2A0F2E","#33162F",`<section class="pg scene s1  dim" data-part="السياق" data-kind="sky" data-bar="#270E2B" data-chip="#462E49" style="--top:#2A0F2E;--bot:#33162F;--box:rgba(30,6,30,.5);--shade:rgba(31,13,29,0.66);background:linear-gradient(180deg,#2A0F2E 0%,#5A2350 30%,#983C66 56%,#DE7F70 80%,#FFE2C0 99.2%,var(--bot) 0)">
 <div class="next-sky" style="background:linear-gradient(180deg,#2A0F2E 0%,#672852 30%,#AC4A64 56%,#EE9A6E 80%,#FFEBC4 99.2%,var(--bot) 0)"></div>
@@ -29,7 +33,7 @@ surahPages(109,[
 <h2 class="r" style="--i:0">دعوة لا يتركها</h2>
 <p class="r " style="--i:1">كان النبي ﷺ يدعو الناس في مكة إلى عبادة الله وحده. فضاقت قريش بذلك، وذهبت إلى عمّه أبي طالب تطلب منه أن ينهاه.</p>
 <p class="r " style="--i:2">فلما كلّمه عمّه، رفع ﷺ بصره إلى السماء، وقال: أترون هذه الشمس؟ قالوا: نعم. قال:</p>
-<div class="r hd " style="--i:3"><p class="m">«مَا أَنَا بِأَقْدَرَ عَلَى أَنْ أَدَعَ لَكُمْ ذَلِكَ عَلَى أَنْ تُشْعِلُوا لِي مِنْهَا شُعْلَةً»</p><p class="ref">مسند أبي يعلى ٦٨٠٤، وهو في السلسلة الصحيحة ٩٢</p></div>
+<div class="r hd " style="--i:3"><p class="m">«مَا أَنَا بِأَقْدَرَ عَلَى أَنْ أَدَعَ لَكُمْ ذَلِكَ عَلَى أَنْ تُشْعِلُوا لِي مِنْهَا شُعْلَةً»</p><p class="ref">السلسلة الصحيحة ٩٢، وأصله في مسند أبي يعلى ٦٨٠٤</p></div>
 <p class="r " style="--i:4">فكما لا يقدرون أن يشعلوا شعلة من الشمس، لا يمكن أن يترك ﷺ هذه الدعوة.</p>
 </div>
 </section>`],

@@ -9,15 +9,19 @@
 surahPages(110,[
 ["الغلاف","sky","#0A213E","#2B405B","#0B2342","#102A44",`<section class="pg sky" data-part="الغلاف" data-kind="sky" data-bar="#0A213E" data-chip="#2B405B" style="--top:#0B2342;--bot:#102A44;--pill:rgba(5,20,42,.46);--shade:rgba(9,26,42,0.66);background:linear-gradient(180deg,#0B2342 0%,#14497A 30%,#276F9B 56%,#8CC7DC 80%,#FFF1C2 99.2%,var(--bot) 0)">
 <div class="art" style="--im:url(s/110/0-9c515cb3.webp)"><div class="px" style="left:6.8px;top:986.8px;width:478.4px;height:478.4px" aria-hidden="true"><div class="mv sunup" style=""><svg width="478.4" height="478.4" viewBox="0 0 478.4 478.4"><radialGradient id="n0sg"><stop offset="0" stop-color="#FFF0C2" stop-opacity="0.95"></stop><stop offset="0.42" stop-color="#FFD98A" stop-opacity="0.55"></stop><stop offset="1" stop-color="#FFC46B" stop-opacity="0"></stop></radialGradient><linearGradient id="n0sd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF9E4"></stop><stop offset="1" stop-color="#FFD27A"></stop></linearGradient><circle cx="239.2" cy="239.2" r="239.2" fill="url(#n0sg)"></circle><circle cx="239.2" cy="239.2" r="104" fill="url(#n0sd)"></circle></svg></div></div><div class="px" style="left:420px;top:1000px;width:360px;height:177px" aria-hidden="true"><div class="mv drift" style="--k:0;opacity:.8"><svg width="360" height="177" viewBox="0 0 360 177"><g fill="#F2FAFC"><rect x="2" y="104.8" width="356" height="61.2" rx="30.6"></rect><circle cx="71.8" cy="108.4" r="41.4"></circle><circle cx="148.2" cy="97.6" r="66.6"></circle><circle cx="224.9" cy="103" r="54"></circle><circle cx="293.1" cy="112" r="36"></circle></g><g fill="#B9DCE8" transform="translate(0 7.9)"><rect x="2" y="104.8" width="356" height="61.2" rx="30.6"></rect><circle cx="71.8" cy="108.4" r="41.4"></circle><circle cx="148.2" cy="97.6" r="66.6"></circle><circle cx="224.9" cy="103" r="54"></circle><circle cx="293.1" cy="112" r="36"></circle></g></svg></div></div><div class="px" style="left:770px;top:1060px;width:280px;height:137px" aria-hidden="true"><div class="mv drift" style="--k:1;opacity:.75"><svg width="280" height="137" viewBox="0 0 280 137"><g fill="#F2FAFC"><rect x="2" y="81.4" width="276" height="47.6" rx="23.8"></rect><circle cx="62.1" cy="84.2" r="32.2"></circle><circle cx="118.4" cy="75.8" r="51.8"></circle><circle cx="176.2" cy="80" r="42"></circle><circle cx="224.1" cy="87" r="28"></circle></g><g fill="#B9DCE8" transform="translate(0 6.2)"><rect x="2" y="81.4" width="276" height="47.6" rx="23.8"></rect><circle cx="62.1" cy="84.2" r="32.2"></circle><circle cx="118.4" cy="75.8" r="51.8"></circle><circle cx="176.2" cy="80" r="42"></circle><circle cx="224.1" cy="87" r="28"></circle></g></svg></div></div><i class="im" style="left:-6px;top:1177px;width:1092px;height:443px;background-position:0px 0px"></i></div>
+<div class="dusk"></div>
 <p class="word">سورة</p>
 <h1 style="font-size:calc((220px)*var(--tz,1)*var(--ts,1))">النَّصۡر</h1>
-<p class="theme" style="margin-top:64px">ينصر الله نبيّه ﷺ، وتُفتح مكة، ويدخل الناس في الإسلام أفواجًا. تلك <b>العلامة</b> التي أخبره بها ربه، <b>والأمر</b> عندها أن يسبّح ويستغفر.</p>
+<p class="also">وتُسمّى سورة التوديع</p>
+<p class="theme aimed">ينصر الله نبيّه ﷺ، وتُفتح مكة، ويدخل الناس في الإسلام أفواجًا. تلك <b>العلامة</b> التي أخبره بها ربه، <b>والأمر</b> عندها أن يسبّح ويستغفر.</p>
+<p class="lead2">من مقاصد السورة</p>
+<p class="aim">بيان أن عاقبة الإسلام النصر والفتح، وما نفعله عندهما، وإشارةٌ إلى قرب أجل النبي ﷺ.</p>
 <div class="facts">
 <p>نزلت بعد الهجرة</p>
 <p>آياتها ٣</p>
 <p>رقم ١١٠ في المصحف</p>
 </div>
-<p class="src">السعدي، وصحيح مسلم ٤٨٤، وابن كثير</p>
+<p class="src">صحيح مسلم ٤٨٤، والمختصر، والسعدي، وابن كثير، وابن عاشور</p>
 </section>`],
 ["السياق","sky","#0A213E","#2B405B","#0B2342","#102A44",`<section class="pg scene s1 " data-part="السياق" data-kind="sky" data-bar="#0A213E" data-chip="#2B405B" style="--top:#0B2342;--bot:#102A44;--box:rgba(5,20,42,.46);--shade:rgba(9,26,42,0.66);background:linear-gradient(180deg,#0B2342 0%,#14497A 30%,#276F9B 56%,#8CC7DC 80%,#FFF1C2 99.2%,var(--bot) 0)">
 <div class="next-sky" style="background:linear-gradient(180deg,#0B2342 0%,#113C69 30%,#1E5D8A 56%,#4A8DAF 80%,#98BFCB 99.2%,var(--bot) 0)"></div>

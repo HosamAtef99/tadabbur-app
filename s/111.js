@@ -9,15 +9,19 @@
 surahPages(111,[
 ["الغلاف","sky","#1C090F","#3B2A2F","#1E0A10","#1B090E",`<section class="pg sky" data-part="الغلاف" data-kind="sky" data-bar="#1C090F" data-chip="#3B2A2F" style="--top:#1E0A10;--bot:#1B090E;--pill:rgba(28,6,12,.52);--shade:rgba(16,5,8,0.66);background:linear-gradient(180deg,#1E0A10 0%,#4C141B 30%,#8C2A1E 56%,#DE5A29 80%,#FFBE55 99.2%,var(--bot) 0)">
 <div class="art" style="--im:url(s/111/0-d6239b37.webp)"><i class="im" style="left:-6px;top:1026px;width:763px;height:594px;background-position:0px 0px"></i><div class="px" style="left:33.6px;top:1097.6px;width:404.8px;height:404.8px" aria-hidden="true"><div class="mv sundown" style=""><svg width="404.8" height="404.8" viewBox="0 0 404.8 404.8"><radialGradient id="d0sg"><stop offset="0" stop-color="#FFF0C2" stop-opacity="0.95"></stop><stop offset="0.42" stop-color="#FFD98A" stop-opacity="0.55"></stop><stop offset="1" stop-color="#FFC46B" stop-opacity="0"></stop></radialGradient><linearGradient id="d0sd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF9E4"></stop><stop offset="1" stop-color="#FFD27A"></stop></linearGradient><circle cx="202.4" cy="202.4" r="202.4" fill="url(#d0sg)"></circle><circle cx="202.4" cy="202.4" r="88" fill="url(#d0sd)"></circle></svg></div></div><i class="im" style="left:-6px;top:1176px;width:1092px;height:444px;background-position:0px -598px"></i></div>
+<div class="dusk"></div>
 <p class="word">سورة</p>
 <h1 style="font-size:calc((220px)*var(--tz,1)*var(--ts,1))">المَسَد</h1>
-<p class="theme" style="margin-top:64px">آذى أبو لهب ابن أخيه ﷺ بكلمة قالها، فردّ الله عن نبيّه، وأخبر أن أبا لهب هو الذي <b>خسر</b>، <b>ومصيره</b> النار، <b>وامرأته</b> معه.</p>
+<p class="also">وتُسمّى سورة «تبّت»، وسورة أبي لهب</p>
+<p class="theme aimed">آذى أبو لهب ابن أخيه ﷺ بكلمة قالها، فردّ الله عن نبيّه، وأخبر أن أبا لهب هو الذي <b>خسر</b>، <b>ومصيره</b> النار، <b>وامرأته</b> معه.</p>
+<p class="lead2">من مقاصد السورة</p>
+<p class="aim">بيان أن النسب والجاه لا ينفعان مع الكفر بالله.</p>
 <div class="facts">
 <p>نزلت في مكة</p>
 <p>آياتها ٥</p>
 <p>رقم ١١١ في المصحف</p>
 </div>
-<p class="src">صحيح البخاري ٤٧٧٠، والتفسير الميسر، وابن كثير</p>
+<p class="src">صحيح البخاري ٤٧٧٠، والمختصر، والميسر، وابن كثير، وابن عاشور</p>
 </section>`],
 ["السياق","sky","#1C090F","#3B2A2F","#1E0A10","#1B090E",`<section class="pg scene s1 " data-part="السياق" data-kind="sky" data-bar="#1C090F" data-chip="#3B2A2F" style="--top:#1E0A10;--bot:#1B090E;--box:rgba(28,6,12,.52);--shade:rgba(16,5,8,0.66);background:linear-gradient(180deg,#1E0A10 0%,#4C141B 30%,#8C2A1E 56%,#DE5A29 80%,#FFBE55 99.2%,var(--bot) 0)">
 <div class="next-sky" style="background:linear-gradient(180deg,#1E0A10 0%,#43151F 30%,#7A2C27 56%,#C2582F 80%,#F5A552 99.2%,var(--bot) 0)"></div>

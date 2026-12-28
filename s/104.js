@@ -9,15 +9,19 @@
 surahPages(104,[
 ["الغلاف","sky","#151419","#343339","#16151B","#1D1B21",`<section class="pg sky" data-part="الغلاف" data-kind="sky" data-bar="#151419" data-chip="#343339" style="--top:#16151B;--bot:#1D1B21;--pill:rgba(10,9,13,.5);--shade:rgba(17,16,20,0.66);background:linear-gradient(180deg,#16151B 0%,#322F3A 30%,#664E57 56%,#B97256 80%,#F5C596 99.2%,var(--bot) 0)">
 <div class="art" style="--im:url(s/104/0-fd0cb334.webp)"><svg class="st" width="1080" height="1620" viewBox="0 0 1080 1620" style="left:0px;top:0px;" aria-hidden="true"><g stroke="#FFF3D6" stroke-linecap="round" fill="none"><path d="M970 59h0M212 35h0M680 44h0" stroke-width="3"></path><path d="M223 27h0M23 40h0M374 1075h0M438 1077h0M250 28h0M326 41h0" stroke-width="3.8"></path><path d="M655 50h0M774 1067h0M561 1032h0M782 17h0" stroke-width="4.6"></path><path d="M402 28h0M83 1050h0M486 40h0M1028 29h0" stroke-width="5.8"></path></g></svg><i class="im" style="left:-6px;top:1179px;width:1092px;height:441px;background-position:0px 0px"></i><div class="px" style="left:293.1px;top:1011.2px;width:674.3px;height:67.2px" aria-hidden="true"><div class="mv twinkle t1" style=""><svg width="674.3" height="67.2" viewBox="0 0 674.3 67.2"><g stroke="#FFF3D6" stroke-linecap="round" fill="none"><path d="M409 59h0" stroke-width="3.8"></path><path d="M291 9h0" stroke-width="4.6"></path><path d="M666 9h0M8 8h0M108 33h0" stroke-width="5.8"></path></g></svg></div></div><div class="px" style="left:145.8px;top:996.5px;width:922.3px;height:85.6px" aria-hidden="true"><div class="mv twinkle t2" style=""><svg width="922.3" height="85.6" viewBox="0 0 922.3 85.6"><g stroke="#FFF3D6" stroke-linecap="round" fill="none"><path d="M914 71h0" stroke-width="3"></path><path d="M8 66h0" stroke-width="3.8"></path><path d="M549 78h0M614 45h0" stroke-width="4.6"></path><path d="M806 8h0" stroke-width="5.8"></path></g></svg></div></div></div>
+<div class="dusk"></div>
 <p class="word">سورة</p>
 <h1 style="font-size:calc((206px)*var(--tz,1)*var(--ts,1))">الهُمَزَة</h1>
-<p class="theme" style="margin-top:64px"><b>المغرور</b> بماله يعيب الناس ويسخر منهم، ويظن أن ماله يمنعه من الموت. فتوعّده الله <b>بالحطمة</b>، نار تحطم كل ما يُلقى فيها.</p>
+<p class="also">وتُسمّى سورة الحُطَمة</p>
+<p class="theme aimed"><b>المغرور</b> بماله يعيب الناس ويسخر منهم، ويظن أن ماله يمنعه من الموت. فتوعّده الله <b>بالحطمة</b>، نار تحطم كل ما يُلقى فيها.</p>
+<p class="lead2">من مقاصد السورة</p>
+<p class="aim">إنذار المتكبّرين الذين يسخرون من الدين وأهله.</p>
 <div class="facts">
 <p>نزلت في مكة</p>
 <p>آياتها ٩</p>
 <p>رقم ١٠٤ في المصحف</p>
 </div>
-<p class="src">المختصر، والسعدي، وابن كثير</p>
+<p class="src">المختصر، والسعدي، وابن كثير، وابن عاشور</p>
 </section>`],
 ["السياق","sky","#151419","#343339","#16151B","#1D1B21",`<section class="pg scene s1 " data-part="السياق" data-kind="sky" data-bar="#151419" data-chip="#343339" style="--top:#16151B;--bot:#1D1B21;--box:rgba(10,9,13,.5);--shade:rgba(17,16,20,0.66);background:linear-gradient(180deg,#16151B 0%,#322F3A 30%,#664E57 56%,#B97256 80%,#F5C596 99.2%,var(--bot) 0)">
 <div class="next-sky" style="background:linear-gradient(180deg,#16151B 0%,#35323C 30%,#6E5A5E 56%,#BC8868 80%,#F2D0A6 99.2%,var(--bot) 0)"></div>

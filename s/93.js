@@ -10,15 +10,18 @@
 surahPages(93,[
 ["الغلاف","sky","","","","",`<section class="pg sky" data-part="الغلاف" data-kind="sky">
 <div class="art" style="--im:url(s/93/0-294ae04e.webp)"><div class="px" style="left:190px;top:960px;width:700px;height:700px"><div class="mv sunup"><svg width="700" height="700" viewBox="0 0 700 700" data-alt="decorative"><defs><radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#FFE9B0" stop-opacity="0.95"></stop><stop offset="42%" stop-color="#FFD583" stop-opacity="0.55"></stop><stop offset="100%" stop-color="#FFC46B" stop-opacity="0"></stop></radialGradient><linearGradient id="disc" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFF6D8"></stop><stop offset="100%" stop-color="#FFD27A"></stop></linearGradient></defs><circle cx="350" cy="350" r="350" fill="url(#glow)"></circle><circle cx="350" cy="350" r="158" fill="url(#disc)"></circle></svg></div></div><i class="im" style="left:0px;top:1285px;width:1080px;height:335px;background-position:0px 0px"></i></div>
+<div class="dusk"></div>
 <p class="word">سورة</p>
 <h1>الضُّحَىٰ</h1>
-<p class="theme"><b>طمأن</b> الله نبيّه ﷺ أنه ما تركه، <b>ووعده</b> بما يرضيه، <b>وذكّره</b> بنعمه عليه، <b>ووصّاه</b> أن يُحسن إلى الناس كما أحسن الله إليه.</p>
+<p class="theme aimed"><b>طمأن</b> الله نبيّه ﷺ أنه ما تركه، <b>ووعده</b> بما يرضيه، <b>وذكّره</b> بنعمه عليه، <b>ووصّاه</b> أن يُحسن إلى الناس كما أحسن الله إليه.</p>
+<p class="lead2">من مقاصد السورة</p>
+<p class="aim">بيان رعاية الله لنبيّه ﷺ، ودوام نعمة الوحي عليه، وتذكير المؤمنين بالشكر.</p>
 <div class="facts">
 <p>نزلت في مكة</p>
 <p>آياتها ١١</p>
 <p>رقم ٩٣ في المصحف</p>
 </div>
-<p class="src">التفسير الميسر، وابن كثير</p>
+<p class="src">المختصر، والتفسير الميسر، وابن كثير</p>
 </section>`],
 ["السياق","sky","","","#141A3A","#1A1F45",`<section class="pg scene s1" data-part="السياق" data-kind="sky" style="--top:#141A3A;--bot:#1A1F45;--shade:rgba(16,19,42,0.66);background:linear-gradient(180deg,#141A3A 0%,#2F2F66 30%,#84406D 56%,#DE7C4B 80%,#F8C76D 99.2%,var(--bot) 0)">
 <div class="next-sky" style="background:linear-gradient(180deg,#141A3A 0%,#25285C 30%,#4A3168 56%,#80466E 80%,#AE606E 99.2%,var(--bot) 0)"></div>

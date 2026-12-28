@@ -10,15 +10,19 @@
 surahPages(112,[
 ["الغلاف","sky","#1B1424","#3A3342","#1D1526","#2A1C2A",`<section class="pg sky" data-part="الغلاف" data-kind="sky" data-bar="#1B1424" data-chip="#3A3342" style="--top:#1D1526;--bot:#2A1C2A;--pill:rgba(26,14,28,.5);--shade:rgba(26,17,26,0.66);background:linear-gradient(180deg,#1D1526 0%,#43304A 30%,#7E5560 56%,#CF9A62 80%,#FBE3AE 99.2%,var(--bot) 0)">
 <div class="art" style="--im:url(s/112/0-a2c6f193.webp)"><svg class="st" width="1080" height="1620" viewBox="0 0 1080 1620" style="left:0px;top:0px;" aria-hidden="true"><g stroke="#FFF3D6" stroke-linecap="round" fill="none"><path d="M631 53h0" stroke-width="3"></path><path d="M399 24h0M616 1054h0M637 33h0M956 25h0M341 31h0M287 42h0" stroke-width="3.8"></path><path d="M732 30h0M237 1105h0M256 1118h0M871 1117h0M887 1110h0M609 54h0M203 31h0" stroke-width="4.6"></path><path d="M952 38h0M356 42h0M817 1084h0M524 1130h0M335 33h0" stroke-width="5.8"></path></g></svg><div class="px" style="left:123.3px;top:1080.7px;width:837.2px;height:62.1px" aria-hidden="true"><div class="mv twinkle t1" style=""><svg width="837.2" height="62.1" viewBox="0 0 837.2 62.1"><g stroke="#FFF3D6" stroke-linecap="round" fill="none"><path d="M454 45h0M706 38h0" stroke-width="3"></path><path d="M90 54h0M77 25h0M310 48h0" stroke-width="3.8"></path><path d="M8 11h0M829 8h0" stroke-width="4.6"></path></g></svg></div></div><div class="px" style="left:40.3px;top:1050.3px;width:1022.4px;height:59.9px" aria-hidden="true"><div class="mv twinkle t2" style=""><svg width="1022.4" height="59.9" viewBox="0 0 1022.4 59.9"><g stroke="#FFF3D6" stroke-linecap="round" fill="none"><path d="M1014 41h0M633 8h0" stroke-width="3"></path><path d="M134 52h0M149 15h0" stroke-width="4.6"></path><path d="M887 46h0M8 27h0M516 28h0" stroke-width="5.8"></path></g></svg></div></div><div class="px" style="left:61.8px;top:1147.8px;width:340.4px;height:340.4px" aria-hidden="true"><div class="mv sunup" style=""><svg width="340.4" height="340.4" viewBox="0 0 340.4 340.4"><radialGradient id="i0sg"><stop offset="0" stop-color="#FFF0C2" stop-opacity="0.95"></stop><stop offset="0.42" stop-color="#FFD98A" stop-opacity="0.55"></stop><stop offset="1" stop-color="#FFC46B" stop-opacity="0"></stop></radialGradient><linearGradient id="i0sd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF9E4"></stop><stop offset="1" stop-color="#FFD27A"></stop></linearGradient><circle cx="170.2" cy="170.2" r="170.2" fill="url(#i0sg)"></circle><circle cx="170.2" cy="170.2" r="74" fill="url(#i0sd)"></circle></svg></div></div><i class="im" style="left:-6px;top:1187px;width:1092px;height:433px;background-position:0px 0px"></i></div>
+<div class="dusk"></div>
 <p class="word">سورة</p>
 <h1 style="font-size:calc((196px)*var(--tz,1)*var(--ts,1))">الإِخۡلَاص</h1>
-<p class="theme" style="margin-top:104px">سأل المشركون النبي ﷺ عن ربه، فنزل الجواب في أربع آيات: الله <b>واحد</b>، <b>يحتاج إليه خلقه</b>، <b>لا ولد له ولا والد</b>، <b>ولا مثيل له</b>.</p>
+<p class="also">وتُسمّى سورة «قل هو الله أحد»، وسورة التوحيد</p>
+<p class="theme aimed">سأل المشركون النبي ﷺ عن ربه، فنزل الجواب في أربع آيات: الله <b>واحد</b>، <b>يحتاج إليه خلقه</b>، <b>لا ولد له ولا والد</b>، <b>ولا مثيل له</b>.</p>
+<p class="lead2">من مقاصد السورة</p>
+<p class="aim">إثبات أن الله وحده الإله، وله وحده الكمال، وهو منزّهٌ عن كل نقص.</p>
 <div class="facts">
 <p>نزلت في مكة</p>
 <p>آياتها ٤</p>
 <p>رقم ١١٢ في المصحف</p>
 </div>
-<p class="src">سنن الترمذي ٣٣٦٤، حسّنه الألباني، وابن كثير</p>
+<p class="src">سنن الترمذي ٣٣٦٤، حسّنه الألباني، والمختصر، وابن كثير، وابن عاشور</p>
 </section>`],
 ["السياق","sky","#1B1424","#3A3342","#1D1526","#2A1C2A",`<section class="pg scene s1 " data-part="السياق" data-kind="sky" data-bar="#1B1424" data-chip="#3A3342" style="--top:#1D1526;--bot:#2A1C2A;--box:rgba(26,14,28,.5);--shade:rgba(26,17,26,0.66);background:linear-gradient(180deg,#1D1526 0%,#43304A 30%,#7E5560 56%,#CF9A62 80%,#FBE3AE 99.2%,var(--bot) 0)">
 <div class="next-sky" style="background:linear-gradient(180deg,#1D1526 0%,#402C42 30%,#744C55 56%,#B77F56 80%,#E9BE82 99.2%,var(--bot) 0)"></div>

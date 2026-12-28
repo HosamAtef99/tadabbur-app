@@ -9,15 +9,19 @@
 surahPages(107,[
 ["الغلاف","sky","#1A1F0F","#3A3E2F","#1C2110","#25270F",`<section class="pg sky" data-part="الغلاف" data-kind="sky" data-bar="#1A1F0F" data-chip="#3A3E2F" style="--top:#1C2110;--bot:#25270F;--pill:rgba(18,22,6,.52);--shade:rgba(22,24,9,0.66);background:linear-gradient(180deg,#1C2110 0%,#3C4320 30%,#716C38 56%,#BF9858 80%,#F6DFAB 99.2%,var(--bot) 0)">
 <div class="art" style="--im:url(s/107/0-bcb25248.webp)"><svg class="st" width="1080" height="1620" viewBox="0 0 1080 1620" style="left:0px;top:0px;" aria-hidden="true"><g stroke="#FFF3D6" stroke-linecap="round" fill="none"><path d="M716 48h0M1029 20h0M469 1089h0M1060 1120h0M748 38h0" stroke-width="3"></path><path d="M889 24h0M853 1077h0M202 38h0M498 23h0M1031 19h0M1053 26h0" stroke-width="3.8"></path><path d="M179 17h0M997 16h0M340 41h0M292 58h0" stroke-width="4.6"></path><path d="M31 1128h0M222 1126h0" stroke-width="5.8"></path></g></svg><div class="px" style="left:104.1px;top:1059px;width:930.7px;height:51px" aria-hidden="true"><div class="mv twinkle t1" style=""><svg width="930.7" height="51" viewBox="0 0 930.7 51"><g stroke="#FFF3D6" stroke-linecap="round" fill="none"><path d="M398 43h0M8 8h0" stroke-width="3"></path><path d="M923 36h0M645 30h0M365 14h0" stroke-width="4.6"></path></g></svg></div></div><div class="px" style="left:28.7px;top:1053.8px;width:698.2px;height:55.9px" aria-hidden="true"><div class="mv twinkle t2" style=""><svg width="698.2" height="55.9" viewBox="0 0 698.2 55.9"><g stroke="#FFF3D6" stroke-linecap="round" fill="none"><path d="M8 31h0M690 39h0M522 17h0" stroke-width="3.8"></path><path d="M101 48h0M303 8h0" stroke-width="4.6"></path></g></svg></div></div><i class="im" style="left:-6px;top:1028px;width:1092px;height:592px;background-position:0px 0px"></i></div>
+<div class="dusk"></div>
 <p class="word">سورة</p>
 <h1 style="font-size:calc((220px)*var(--tz,1)*var(--ts,1))">المَاعُون</h1>
-<p class="theme" style="margin-top:64px">وصف الله في هذه السورة صنفين من الناس: <b>مكذّب</b> بيوم الحساب، يقسو على اليتيم والمسكين. <b>ومُراءٍ</b> بصلاته، يمنع عن الناس أيسر الأشياء.</p>
+<p class="also">وتُسمّى سورة «أرأيت»، وسورة اليتيم</p>
+<p class="theme aimed">وصف الله في هذه السورة صنفين من الناس: <b>مكذّب</b> بيوم الحساب، يقسو على اليتيم والمسكين. <b>ومُراءٍ</b> بصلاته، يمنع عن الناس أيسر الأشياء.</p>
+<p class="lead2">من مقاصد السورة</p>
+<p class="aim">تحذير المؤمنين من أخلاق المكذّبين بالآخرة.</p>
 <div class="facts">
 <p>مكية عند أكثر العلماء</p>
 <p>آياتها ٧</p>
 <p>رقم ١٠٧</p>
 </div>
-<p class="src">التفسير الميسر، والمختصر، وابن عاشور</p>
+<p class="src">المختصر، والتفسير الميسر، وابن عاشور</p>
 </section>`],
 ["السياق","sky","#1A1F0F","#3A3E2F","#1C2110","#25270F",`<section class="pg scene s1 " data-part="السياق" data-kind="sky" data-bar="#1A1F0F" data-chip="#3A3E2F" style="--top:#1C2110;--bot:#25270F;--box:rgba(18,22,6,.52);--shade:rgba(22,24,9,0.66);background:linear-gradient(180deg,#1C2110 0%,#3C4320 30%,#716C38 56%,#BF9858 80%,#F6DFAB 99.2%,var(--bot) 0)">
 <div class="next-sky" style="background:linear-gradient(180deg,#1C2110 0%,#2C331A 30%,#494C29 56%,#786F43 80%,#B59A67 99.2%,var(--bot) 0)"></div>
