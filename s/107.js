@@ -17,6 +17,7 @@ surahPages(107,[
 <p>آياتها ٧</p>
 <p>رقم ١٠٧</p>
 </div>
+<p class="src">التفسير الميسر، والمختصر، وابن عاشور</p>
 </section>`],
 ["السياق","sky","#1A1F0F","#3A3E2F","#1C2110","#25270F",`<section class="pg scene s1 " data-part="السياق" data-kind="sky" data-bar="#1A1F0F" data-chip="#3A3E2F" style="--top:#1C2110;--bot:#25270F;--box:rgba(18,22,6,.52);--shade:rgba(22,24,9,0.66);background:linear-gradient(180deg,#1C2110 0%,#3C4320 30%,#716C38 56%,#BF9858 80%,#F6DFAB 99.2%,var(--bot) 0)">
 <div class="next-sky" style="background:linear-gradient(180deg,#1C2110 0%,#2C331A 30%,#494C29 56%,#786F43 80%,#B59A67 99.2%,var(--bot) 0)"></div>
@@ -40,6 +41,7 @@ surahPages(107,[
 <div class="r hd " style="--i:3"><p class="m">«دَعْنِي حَتَّى أَمُوتَ وَأُبْعَثَ، فَسَأُوتَى مَالًا وَوَلَدًا فَأَقْضِيَكَ»</p><p class="ref">صحيح البخاري ٢٠٩١</p></div>
 <p class="r " style="--i:4">لم يؤمن بأن بعد الموت حسابًا، فهان عليه أن يأكل حق غيره.</p>
 <p class="r fine" style="--i:5">نزلت في هذه القصة آيات من سورة مريم، ونذكرها هنا مثالًا.</p>
+<p class="r src" style="--i:6">صحيح البخاري ٤٧٣٣، وفتح الباري، وابن عاشور</p>
 </div>
 </section>`],
 ["السياق","sky","#1A1F0F","#3A3E2F","#1C2110","#25270F",`<section class="pg scene s3 " data-part="السياق" data-kind="sky" data-bar="#1A1F0F" data-chip="#3A3E2F" style="--top:#1C2110;--bot:#25270F;--box:rgba(18,22,6,.52);--shade:rgba(22,24,9,0.66);background:linear-gradient(180deg,#1C2110 0%,#343119 30%,#5F4825 56%,#A26C38 80%,#E3A35A 99.2%,var(--bot) 0)">
@@ -53,6 +55,7 @@ surahPages(107,[
 <p class="q r " style="--i:3">فَذَٰلِكَ ٱلَّذِي يَدُعُّ ٱلۡيَتِيمَ</p>
 <p class="q r " style="--i:4">وَلَا يَحُضُّ عَلَىٰ طَعَامِ ٱلۡمِسۡكِينِ</p>
 <p class="r " style="--i:5">يدفع اليتيم عن حقه بقسوة، ولا يحثّ أحدًا على إطعام مسكين.</p>
+<p class="r src" style="--i:6">المختصر، والتفسير الميسر</p>
 </div>
 </section>`],
 ["السياق","sky","#1A1F0F","#3A3E2F","#1C2110","#25270F",`<section class="pg scene s4 " data-part="السياق" data-kind="sky" data-bar="#1A1F0F" data-chip="#3A3E2F" style="--top:#1C2110;--bot:#25270F;--box:rgba(18,22,6,.52);--shade:rgba(22,24,9,0.66);background:linear-gradient(180deg,#1C2110 0%,#2E3419 30%,#50502A 56%,#867443 80%,#C6A369 99.2%,var(--bot) 0)">
@@ -66,6 +69,7 @@ surahPages(107,[
 <p class="r " style="--i:3">وقد أخبر النبي ﷺ عن حالهم فقال:</p>
 <div class="r hd " style="--i:4"><p class="m">«لَيْسَ صَلَاةٌ أَثْقَلَ عَلَى الْمُنَافِقِينَ مِنَ الْفَجْرِ وَالْعِشَاءِ»</p><p class="ref">صحيح البخاري ٦٥٧</p></div>
 <p class="r " style="--i:5">فهما في وقت الظلمة، حيث لا يراهم الناس.</p>
+<p class="r src" style="--i:6">ابن عاشور، والطبري</p>
 </div>
 </section>`],
 ["السياق","sky","#1A1F0F","#3A3E2F","#1C2110","#25270F",`<section class="pg scene s5 " data-part="السياق" data-kind="sky" data-bar="#1A1F0F" data-chip="#3A3E2F" style="--top:#1C2110;--bot:#25270F;--box:rgba(18,22,6,.52);--shade:rgba(22,24,9,0.66);background:linear-gradient(180deg,#1C2110 0%,#222818 30%,#363D28 56%,#575D42 80%,#87865F 99.2%,var(--bot) 0)">
@@ -77,6 +81,7 @@ surahPages(107,[
 <p class="r " style="--i:1">ووصف النبي ﷺ صلاة المنافق إذا حضر العصر، فقال:</p>
 <div class="r hd " style="--i:2"><p class="m">«يَجْلِسُ يَرْقُبُ الشَّمْسَ، حَتَّى إِذَا كَانَتْ بَيْنَ قَرْنَيِ الشَّيْطَانِ قَامَ فَنَقَرَهَا أَرْبَعًا، لَا يَذْكُرُ اللَّهَ فِيهَا إِلَّا قَلِيلًا»</p><p class="ref">صحيح مسلم ٦٢٢</p></div>
 <p class="r " style="--i:3">يؤخّرها حتى تكاد الشمس تغرب، ثم يقوم فيصلّي أربع ركعات مسرعًا، كما ينقر الطائر الحبّ.</p>
+<p class="r src" style="--i:4">شرح النووي على صحيح مسلم، وابن كثير</p>
 </div>
 </section>`],
 ["السياق","sky","#1A1F0F","#3A3E2F","#1C2110","#25270F",`<section class="pg scene s6 " data-part="السياق" data-kind="sky" data-bar="#1A1F0F" data-chip="#3A3E2F" style="--top:#1C2110;--bot:#25270F;--box:rgba(18,22,6,.52);--shade:rgba(22,24,9,0.66);background:linear-gradient(180deg,#1C2110 0%,#474120 30%,#8C6D2E 56%,#DB9D49 80%,#FFE09B 99.2%,var(--bot) 0)">
@@ -99,6 +104,7 @@ surahPages(107,[
 <p class="r " style="--i:1">وهؤلاء الذين قصّروا في حق ربهم، قصّروا في حق الناس أيضًا، حتى في الشيء اليسير الذي سمّاه الله الماعون. قال ابن مسعود رضي الله عنه:</p>
 <div class="r hd " style="--i:2"><p class="m">«كُنَّا نَعُدُّ الْمَاعُونَ عَلَى عَهْدِ رَسُولِ اللَّهِ ﷺ عَارِيَةَ الدَّلْوِ وَالْقِدْرِ»</p><p class="ref">سنن أبي داود ١٦٥٧، حسّنه الألباني</p></div>
 <p class="r " style="--i:3">أي أن تُعير جارك دلوًا يستقي به، أو قِدرًا يطبخ فيها، ثم يردّها إليك. فهم يمنعون عنه حتى هذا.</p>
+<p class="r src" style="--i:4">ابن كثير</p>
 </div>
 </section>`],
 ["السياق","sky","#1A1F0F","#3A3E2F","#1C2110","#25270F",`<section class="pg scene s8 last" data-part="السياق" data-kind="sky" data-bar="#1A1F0F" data-chip="#3A3E2F" style="--top:#1C2110;--bot:#25270F;--box:rgba(18,22,6,.52);--shade:rgba(22,24,9,0.66);background:linear-gradient(180deg,#1C2110 0%,#383D1F 30%,#636131 56%,#A6884B 80%,#E6C48B 99.2%,var(--bot) 0)">
@@ -111,6 +117,7 @@ surahPages(107,[
 <div class="r hd " style="--i:2"><p class="m">«أَنَا وَكَافِلُ الْيَتِيمِ فِي الْجَنَّةِ هَكَذَا»</p><p class="ref">صحيح البخاري ٦٠٠٥</p></div>
 <p class="r " style="--i:3">وأشار بإصبعيه السبابة والوسطى. وأخبر أن من يسعى في حاجة الأرملة والمسكين كالمجاهد في سبيل الله. <span class="ref">البخاري ٥٣٥٣</span></p>
 <p class="r end" style="--i:4">فالدين عبادة لله، ورحمة بخلقه.</p>
+<p class="r src" style="--i:5">ابن عاشور، وابن كثير</p>
 </div>
 </section>`],
 ["السورة","mus","","","","",`<section class="pg mus " data-part="السورة" data-kind="mus" style="--vq:76px">
@@ -135,9 +142,9 @@ surahPages(107,[
 <div class="w c1" data-w="2"><p class="q">وَلَا يَحُضُّ</p><p class="means">ولا يحثّ غيره</p></div>
 </div>
 <p class="care"><b>انتبه:</b> «الدين» هنا معناه الحساب والجزاء، كما في قوله تعالى: «مالك يوم الدين».</p>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>هل عرفت الذي يكذّب بيوم الحساب؟ هو الذي يدفع اليتيم عن حقه بقسوة، ولا يحثّ أحدًا على إطعام المسكين.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>هل عرفت الذي يكذّب بيوم الحساب؟ هو الذي يدفع اليتيم عن حقه بقسوة، ولا يحثّ أحدًا على إطعام المسكين. <span class="src">التفسير الميسر، وابن كثير، والفاتحة ٤</span></p></div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c2 " data-part="التفسير" data-kind="taf" style="--k:1.13;--kv:1">
+["التفسير","taf","","","","",`<section class="pg taf c2 " data-part="التفسير" data-kind="taf" style="--k:1.01;--kv:1.02">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path"><b class="ink1">المكذّب</b><b class="c2 on">المرائي</b></div>
 <h2>الساهون عن صلاتهم</h2>
@@ -148,10 +155,10 @@ surahPages(107,[
 <div class="w c2" data-w="1"><p class="q">سَاهُونَ</p><p class="means">لاهون عنها لا يبالون بها</p></div>
 </div>
 <p class="care"><b>انتبه:</b> ليس المقصود من ينسى ركعة أو يشرد ذهنه في صلاته، فهذا يقع لكل الناس.</p>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>فعذاب شديد للمصلّين الذين يلهون عن صلاتهم، ولا يبالون بها حتى يخرج وقتها.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>فعذاب شديد للمصلّين الذين يلهون عن صلاتهم، ولا يبالون بها حتى يخرج وقتها. <span class="src">المختصر، والسعدي</span></p></div>
 <div class="extra"><p>فسّرهم سعد بن أبي وقاص رضي الله عنه بأنهم الذين يؤخّرون الصلاة عن وقتها. <span class="src">ابن كثير</span></p></div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c2 " data-part="التفسير" data-kind="taf" style="--k:1.12;--kv:1.24">
+["التفسير","taf","","","","",`<section class="pg taf c2 " data-part="التفسير" data-kind="taf" style="--k:1.1;--kv:1">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path"><b class="ink1">المكذّب</b><b class="c2 on">المرائي</b></div>
 <h2>يراؤون ويمنعون</h2>
@@ -161,7 +168,7 @@ surahPages(107,[
 <div class="w c2" data-w="0"><p class="q">يُرَآءُونَ</p><p class="means">يعملون ليراهم الناس</p></div>
 <div class="w c2" data-w="1"><p class="q">ٱلۡمَاعُونَ</p><p class="means">ما يُعار في العادة، كالقِدر والدلو</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>يصلّون ليمدحهم الناس، ويمنعون عن غيرهم ما لا يضرّهم إعطاؤه. فما أحسنوا عبادة ربهم، ولا أحسنوا إلى خلقه.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>يصلّون ليمدحهم الناس، ويمنعون عن غيرهم ما لا يضرّهم إعطاؤه. فما أحسنوا عبادة ربهم، ولا أحسنوا إلى خلقه. <span class="src">التفسير الميسر، والسعدي، وابن كثير</span></p></div>
 <div class="extra"><p>قال النبي ﷺ: <b class="ink2">«مَنْ سَمَّعَ سَمَّعَ اللَّهُ بِهِ، وَمَنْ يُرَائِي يُرَائِي اللَّهُ بِهِ»</b>. فمن عمل الخير ليراه الناس، فضحه الله. <span class="src">صحيح البخاري ٦٤٩٩</span></p></div>
 </section>`],
 ["الإعجاز","gem","","","","",`<section class="pg gem" data-part="الإعجاز" data-kind="gem">
@@ -192,9 +199,9 @@ surahPages(107,[
 </section>`],
 ["العبرة","book","","","","",`<section class="pg book" data-part="العبرة" data-kind="book">
 <div class="head"><p><span>السورة</span> <b>الماعون</b></p><p><span>التاريخ</span> <b class="today"></b></p></div>
-<div class="jot"><p class="side ink1">اليتيم</p><p class="hand"><span class="ln" style="--i:0"><span>يظهر إيمانك في رحمتك بالضعيف،</span></span><span class="ln" style="--i:1"><span><mark class="m1">الذي لا يقدر أن يكافئك.</mark></span></span></p></div>
-<div class="jot"><p class="side ink1">المسكين</p><p class="hand"><span class="ln" style="--i:2"><span>إن لم يكن معك ما تعطيه،</span></span><span class="ln" style="--i:3"><span><mark class="m1">فحثّ غيرك، ولك مثل أجره.</mark></span></span></p></div>
-<div class="jot"><p class="side ink2">الصلاة</p><p class="hand"><span class="ln" style="--i:4"><span>لا تجعل صلاتك آخر أعمالك،</span></span><span class="ln" style="--i:5"><span><mark class="m2">وصلّها في أول وقتها.</mark></span></span></p></div>
-<div class="jot"><p class="side ink2">الماعون</p><p class="hand"><span class="ln" style="--i:6"><span>إذا طلب جارك شيئًا يسيرًا،</span></span><span class="ln" style="--i:7"><span><mark class="m2">فأعطه إياه بنفس راضية.</mark></span></span></p></div>
-<div class="sticky"><i class="tape"></i><h3>عملُ اليوم</h3><p>اعمل اليوم خيرًا لا يعلم به إلا الله.</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
+<div class="jot"><p class="side ink1">اليتيم</p><p class="hand"><span class="ln" style="--i:0"><span>يظهر إيمانك في رحمتك بالضعيف،</span></span><span class="ln" style="--i:1"><span><mark class="m1">الذي لا يقدر أن يكافئك.</mark></span></span></p><p class="src">الآيتان ١ و٢، والسعدي، وابن عاشور</p></div>
+<div class="jot"><p class="side ink1">المسكين</p><p class="hand"><span class="ln" style="--i:2"><span>إن لم يكن معك ما تعطيه،</span></span><span class="ln" style="--i:3"><span><mark class="m1">فحثّ غيرك، ولك مثل أجره.</mark></span></span></p><p class="src">الآية ٣، والقرطبي، ومسلم ١٨٩٣</p></div>
+<div class="jot"><p class="side ink2">الصلاة</p><p class="hand"><span class="ln" style="--i:4"><span>لا تجعل صلاتك آخر أعمالك،</span></span><span class="ln" style="--i:5"><span><mark class="m2">وصلّها في أول وقتها.</mark></span></span></p><p class="src">الآية ٥، وابن كثير، والبخاري ٥٢٧</p></div>
+<div class="jot"><p class="side ink2">الماعون</p><p class="hand"><span class="ln" style="--i:6"><span>إذا طلب جارك شيئًا يسيرًا،</span></span><span class="ln" style="--i:7"><span><mark class="m2">فأعطه إياه بنفس راضية.</mark></span></span></p><p class="src">الآية ٧، والسعدي</p></div>
+<div class="sticky"><i class="tape"></i><h3>عملُ اليوم</h3><p>اعمل اليوم خيرًا لا يعلم به إلا الله.</p><p class="src">الآية ٦، والسعدي، وصحيح البخاري ٦٦٠</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
 </section>`]])

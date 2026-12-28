@@ -19,6 +19,7 @@ surahPages(105,[
 <p>آياتها ٥</p>
 <p>رقم ١٠٥ في المصحف</p>
 </div>
+<p class="src">المختصر، وابن كثير</p>
 </section>`],
 ["السياق","sky","#1D1611","#3C3531","#1F1712","#2A2019",`<section class="pg scene s1 " data-part="السياق" data-kind="sky" data-bar="#1D1611" data-chip="#3C3531" style="--top:#1F1712;--bot:#2A2019;--box:rgba(20,12,6,.52);--shade:rgba(26,19,15,0.66);background:linear-gradient(180deg,#1F1712 0%,#45332A 30%,#85654A 56%,#C99C6A 80%,#F2D5A4 99.2%,var(--bot) 0)">
 <div class="next-sky" style="background:linear-gradient(180deg,#1F1712 0%,#3D2F30 30%,#75564D 56%,#BA8A67 80%,#EFCB9C 99.2%,var(--bot) 0)"></div>
@@ -28,6 +29,7 @@ surahPages(105,[
 <h2 class="r" style="--i:0">كنيسة في صنعاء</h2>
 <p class="r " style="--i:1">كان أبرهة الحبشي يحكم اليمن، فرأى العرب يحجّون إلى الكعبة من كل ناحية. فبنى في صنعاء كنيسة عظيمة، وأراد أن يجعل الحج إليها.</p>
 <p class="r " style="--i:2">فغضب العرب، ودخلها رجل منهم ليلًا فلوّثها. فحلف أبرهة أن يسير إلى مكة، وأن يهدم الكعبة حجرًا حجرًا. <span class="ref">تفسير ابن كثير</span></p>
+<p class="r src" style="--i:3">البغوي</p>
 </div>
 </section>`],
 ["السياق","sky","#1D1611","#3C3531","#1F1712","#2A2019",`<section class="pg scene s2 " data-part="السياق" data-kind="sky" data-bar="#1D1611" data-chip="#3C3531" style="--top:#1F1712;--bot:#2A2019;--box:rgba(20,12,6,.52);--shade:rgba(26,19,15,0.66);background:linear-gradient(180deg,#1F1712 0%,#3D2F30 30%,#75564D 56%,#BA8A67 80%,#EFCB9C 99.2%,var(--bot) 0)">
@@ -51,6 +53,7 @@ surahPages(105,[
 <div class="r hd " style="--i:2"><p class="m">«إِنَّ هَذَا بَيْتُ اللَّهِ، لَمْ يُسَلِّطْ عَلَيْهِ أَحَدًا»</p><p class="ref">دلائل النبوة للبيهقي، وحسّن الشوكاني إسناده</p></div>
 <p class="r " style="--i:3">قالوا: لا نرجع حتى نهدمه.</p>
 <p class="r fine" style="--i:4">أما الجملة المشهورة «للبيت رب يحميه»، فقد ذكر ابن إسحاق في السيرة قريبًا منها، بغير إسناد متصل.</p>
+<p class="r src" style="--i:5">سيرة ابن هشام، والبغوي</p>
 </div>
 </section>`],
 ["السياق","sky","#1D1611","#3C3531","#1F1712","#2A2019",`<section class="pg scene s4 " data-part="السياق" data-kind="sky" data-bar="#1D1611" data-chip="#3C3531" style="--top:#1F1712;--bot:#2A2019;--box:rgba(20,12,6,.52);--shade:rgba(26,19,15,0.66);background:linear-gradient(180deg,#1F1712 0%,#3A3030 30%,#6E5A50 56%,#AE8F74 80%,#E6CDA6 99.2%,var(--bot) 0)">
@@ -76,6 +79,7 @@ surahPages(105,[
 <p class="q r " style="--i:3">وَأَرۡسَلَ عَلَيۡهِمۡ طَيۡرًا أَبَابِيلَ</p>
 <p class="q r " style="--i:4">تَرۡمِيهِم بِحِجَارَةࣲ مِّن سِجِّيلࣲ</p>
 <p class="r " style="--i:5">حجارة صغيرة، كل حجر منها بقدر الحمّصة. <span class="ref">سعيد بن جبير</span></p>
+<p class="r src" style="--i:6">موسوعة التفسير المأثور</p>
 </div>
 </section>`],
 ["السياق","sky","#1D1611","#3C3531","#1F1712","#2A2019",`<section class="pg scene s6 " data-part="السياق" data-kind="sky" data-bar="#1D1611" data-chip="#3C3531" style="--top:#1F1712;--bot:#2A2019;--box:rgba(20,12,6,.52);--shade:rgba(26,19,15,0.66);background:linear-gradient(180deg,#1F1712 0%,#2C211D 30%,#523A2C 56%,#8A5E3C 80%,#D0935A 99.2%,var(--bot) 0)">
@@ -89,6 +93,7 @@ surahPages(105,[
 <p class="r " style="--i:3">ورأت عائشة رضي الله عنها اثنين ممن بقي منهم، فقالت:</p>
 <div class="r hd " style="--i:4"><p class="m">«لَقَدْ رَأَيْتُ قَائِدَ الْفِيلِ وَسَائِسَهُ بِمَكَّةَ أَعْمَيَيْنِ مُقْعَدَيْنِ يَسْتَطْعِمَانِ»</p><p class="ref">رواه ابن إسحاق والبزار، ورجاله ثقات</p></div>
 <p class="r " style="--i:5">أعميان لا يقدران على المشي، يسألان الناس الطعام.</p>
+<p class="r src" style="--i:6">المختصر</p>
 </div>
 </section>`],
 ["السياق","sky","#1D1611","#3C3531","#1F1712","#2A2019",`<section class="pg scene s7 " data-part="السياق" data-kind="sky" data-bar="#1D1611" data-chip="#3C3531" style="--top:#1F1712;--bot:#2A2019;--box:rgba(20,12,6,.52);--shade:rgba(26,19,15,0.66);background:linear-gradient(180deg,#1F1712 0%,#3B3029 30%,#716050 56%,#AF9878 80%,#E4D0AE 99.2%,var(--bot) 0)">
@@ -100,6 +105,7 @@ surahPages(105,[
 <p class="r " style="--i:1">كانت قريش يومئذ تعبد الأصنام، فما كان هذا النصر لفضلها على جيش أبرهة. وإنما صان الله بيته، الذي سيشرّفه ببعثة محمد ﷺ. <span class="ref">ابن كثير</span></p>
 <p class="r " style="--i:2">وسمّى العرب تلك السنة «عام الفيل». وفيها جاء إلى الدنيا من بُعث رحمة للعالمين:</p>
 <div class="r hd " style="--i:3"><p class="m">«وُلِدَ النَّبِيُّ ﷺ عَامَ الْفِيلِ»</p><p class="ref">ابن عباس، السلسلة الصحيحة ٣١٥٢</p></div>
+<p class="r src" style="--i:4">الأنبياء ١٠٧، والتفسير الوسيط لطنطاوي</p>
 </div>
 </section>`],
 ["السياق","sky","#1D1611","#3C3531","#1F1712","#2A2019",`<section class="pg scene s8 last" data-part="السياق" data-kind="sky" data-bar="#1D1611" data-chip="#3C3531" style="--top:#1F1712;--bot:#2A2019;--box:rgba(20,12,6,.52);--shade:rgba(26,19,15,0.66);background:linear-gradient(180deg,#1F1712 0%,#262A36 30%,#474E60 56%,#7F8290 80%,#D9CBAE 99.2%,var(--bot) 0)">
@@ -112,6 +118,7 @@ surahPages(105,[
 <div class="r hd " style="--i:2"><p class="m">«إِنَّ اللَّهَ حَبَسَ عَنْ مَكَّةَ الْفِيلَ، وَسَلَّطَ عَلَيْهَا رَسُولَهُ وَالْمُؤْمِنِينَ»</p><p class="ref">صحيح البخاري ٢٤٣٤</p></div>
 <p class="r " style="--i:3">جاء أبرهة ليهدم البيت، فأهلكه الله. وجاء النبي ﷺ ليطهّره من الأصنام، فنصره الله.</p>
 <p class="r end" style="--i:4">فالبيت بيت الله، وهو الذي يحميه.</p>
+<p class="r src" style="--i:5">صحيح البخاري ٣٨٥١ و٤٢٧٦ و٤٢٨٧</p>
 </div>
 </section>`],
 ["السورة","mus","","","","",`<section class="pg mus " data-part="السورة" data-kind="mus" style="--vq:73px">
@@ -137,9 +144,9 @@ surahPages(105,[
 <div class="w c2" data-w="3"><p class="q">فِي تَضۡلِيلࣲ</p><p class="means">ضياع وبطلان</p></div>
 </div>
 <p class="care"><b>انتبه:</b> «ألم تر» هنا معناها: ألم تعلم. فالنبي ﷺ لم يشهد الحادثة، وإنما وُلد في عامها.</p>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>لقد علمت كيف فعل ربك بالذين جاؤوا ليهدموا الكعبة. أبطل تدبيرهم، فما نالوا منها شيئًا.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>لقد علمت كيف فعل ربك بالذين جاؤوا ليهدموا الكعبة. أبطل تدبيرهم، فما نالوا منها شيئًا. <span class="src">التفسير الميسر، والسعدي، والرازي</span></p></div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c3 snug" data-part="التفسير" data-kind="taf" style="--k:0.89;--kv:0.86">
+["التفسير","taf","","","","",`<section class="pg taf c3 snug" data-part="التفسير" data-kind="taf" style="--k:0.86;--kv:0.95">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path"><b class="ink1">ألم ترَ؟</b><b class="ink2">كيدهم</b><b class="c3 on">نهايتهم</b></div>
 <h2>طير وحجارة</h2>
@@ -152,7 +159,7 @@ surahPages(105,[
 <div class="w c3" data-w="3"><p class="q">سِجِّيلࣲ</p><p class="means">طين متحجّر</p></div>
 </div>
 <p class="care"><b>انتبه:</b> «أبابيل» وصف لكثرة الطير وتتابعها، وليست اسمًا لنوع منها.</p>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>وأرسل الله عليهم طيورًا، جماعة بعد جماعة، تقذفهم بحجارة من طين متحجّر.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>وأرسل الله عليهم طيورًا، جماعة بعد جماعة، تقذفهم بحجارة من طين متحجّر. <span class="src">التفسير الميسر، وابن كثير</span></p></div>
 <div class="extra"><p>ووصفها ابن عباس رضي الله عنهما بأنها حجارة سوداء عليها طين. <span class="src">دلائل النبوة للبيهقي</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c3 " data-part="التفسير" data-kind="taf" style="--k:1.14;--kv:1.32">
@@ -165,7 +172,7 @@ surahPages(105,[
 <div class="w c3" data-w="1"><p class="q">كَعَصۡفࣲ</p><p class="means">كورق الزرع</p></div>
 <div class="w c3" data-w="2"><p class="q">مَّأۡكُولِۭ</p><p class="means">أكلته الدواب وداسته</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>فصار الجيش الذي أخاف الناس مُلقى على الأرض، كورق زرع أكلته الدواب ثم داسته.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>فصار الجيش الذي أخاف الناس مُلقى على الأرض، كورق زرع أكلته الدواب ثم داسته. <span class="src">المختصر، وابن عاشور</span></p></div>
 <div class="extra"><p>قال ابن عباس رضي الله عنهما: كان الرجل منهم لا يحكّ جلده إلا تساقط لحمه. <span class="src">دلائل النبوة للبيهقي</span></p></div>
 </section>`],
 ["الإعجاز","gem","","","","",`<section class="pg gem" data-part="الإعجاز" data-kind="gem">
@@ -205,9 +212,9 @@ surahPages(105,[
 </section>`],
 ["العبرة","book","","","","",`<section class="pg book" data-part="العبرة" data-kind="book">
 <div class="head"><p><span>السورة</span> <b>الفيل</b></p><p><span>التاريخ</span> <b class="today"></b></p></div>
-<div class="jot"><p class="side ink1">ألم ترَ؟</p><p class="hand"><span class="ln" style="--i:0"><span>إذا خفت من قويّ يهدّدك،</span></span><span class="ln" style="--i:1"><span><mark class="m1">فالذي حمى بيته قادر أن يحميك.</mark></span></span></p></div>
-<div class="jot"><p class="side ink2">كيدهم</p><p class="hand"><span class="ln" style="--i:2"><span>وإذا دبّر لك أحد أذى،</span></span><span class="ln" style="--i:3"><span><mark class="m2">فالله قادر أن يُبطل كيده.</mark></span></span></p></div>
-<div class="jot"><p class="side ink3">الحجر</p><p class="hand"><span class="ln" style="--i:4"><span>لا تغترّ بقوتك،</span></span><span class="ln" style="--i:5"><span><mark class="m3">فبحجر صغير هلك جيش كبير.</mark></span></span></p></div>
-<div class="jot"><p class="side ink3">البيت</p><p class="hand"><span class="ln" style="--i:6"><span>بيوت الله لها حُرمة،</span></span><span class="ln" style="--i:7"><span><mark class="m3">فادخلها بأدب، وحافظ عليها.</mark></span></span></p></div>
-<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>إذا خفت اليوم من شيء، فقل: حسبنا الله ونعم الوكيل.</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
+<div class="jot"><p class="side ink1">ألم ترَ؟</p><p class="hand"><span class="ln" style="--i:0"><span>إذا خفت من قويّ يهدّدك،</span></span><span class="ln" style="--i:1"><span><mark class="m1">فالذي حمى بيته قادر أن يحميك.</mark></span></span></p><p class="src">الآية ١، وابن عاشور</p></div>
+<div class="jot"><p class="side ink2">كيدهم</p><p class="hand"><span class="ln" style="--i:2"><span>وإذا دبّر لك أحد أذى،</span></span><span class="ln" style="--i:3"><span><mark class="m2">فالله قادر أن يُبطل كيده.</mark></span></span></p><p class="src">الآية ٢، وابن عثيمين</p></div>
+<div class="jot"><p class="side ink3">الحجر</p><p class="hand"><span class="ln" style="--i:4"><span>لا تغترّ بقوتك،</span></span><span class="ln" style="--i:5"><span><mark class="m3">فبحجر صغير هلك جيش كبير.</mark></span></span></p><p class="src">الآية ٤، وابن عاشور</p></div>
+<div class="jot"><p class="side ink3">البيت</p><p class="hand"><span class="ln" style="--i:6"><span>بيوت الله لها حُرمة،</span></span><span class="ln" style="--i:7"><span><mark class="m3">فادخلها بأدب، وحافظ عليها.</mark></span></span></p><p class="src">الآية ١، والنور ٣٦، والميسر، والسعدي</p></div>
+<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>إذا خفت اليوم من شيء، فقل: حسبنا الله ونعم الوكيل.</p><p class="src">آل عمران ١٧٣، وصحيح البخاري ٤٥٦٣</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
 </section>`]])

@@ -1,4 +1,5 @@
 // سورة الكهف: ذو القرنين، الآيات 83 إلى 98
+// الغلاف: التفسير الميسر، والمختصر
 // التفسير ٨٣-٨٥: التفسير الميسر، والسعدي
 // التفسير ٨٦: السعدي، والتفسير الميسر
 // التفسير ٨٧-٨٨: التفسير الميسر، والسعدي
@@ -20,6 +21,7 @@ surahPages("18_10",[
 <div class="facts">
 <p>الآيات ٨٣ إلى ٩٨</p>
 </div>
+<p class="src">التفسير الميسر، والمختصر</p>
 </section>`],
 ["السورة","mus","","","","",`<section class="pg mus rest" data-part="السورة" data-kind="mus" style="--vq:71px">
 <svg class="band" width="1080" height="1620" viewBox="0 0 1080 1620" aria-hidden="true"><use href="#band"/></svg>
@@ -181,9 +183,9 @@ surahPages("18_10",[
 </section>`],
 ["العبرة","book","","","","",`<section class="pg book" data-part="العبرة" data-kind="book">
 <div class="head"><p><span>السورة</span> <b>الكهف</b></p><p><span>التاريخ</span> <b class="today"></b></p></div>
-<div class="jot"><p class="side ink1">فأتبع سببا</p><p class="hand"><span class="ln" style="--i:0"><span>إذا أعطاك الله قدرة، فاستعملها.</span></span><span class="ln" style="--i:1"><span><mark class="m1">ولا تجلس وتنتظر.</mark></span></span></p></div>
-<div class="jot"><p class="side ink2">يسرا</p><p class="hand"><span class="ln" style="--i:2"><span>كلّم الناس بلطف، ولو كنت قويًّا.</span></span><span class="ln" style="--i:3"><span><mark class="m2">فالقويّ الصالح يرفق بغيره.</mark></span></span></p></div>
-<div class="jot"><p class="side ink4">ربي خير</p><p class="hand"><span class="ln" style="--i:4"><span>ساعد المحتاج، ولا تطمع في ماله.</span></span><span class="ln" style="--i:5"><span><mark class="m4">فما عند الله خير.</mark></span></span></p></div>
-<div class="jot"><p class="side ink4">رحمة</p><p class="hand"><span class="ln" style="--i:6"><span>إذا نجحت في شيء، فلا تتكبّر.</span></span><span class="ln" style="--i:7"><span><mark class="m4">وقل: هذا رحمةٌ من ربّي.</mark></span></span></p></div>
-<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>ساعد أحدًا في عملٍ يُتعبه،<br>ولا تطلب منه شيئًا.</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
+<div class="jot"><p class="side ink1">فأتبع سببا</p><p class="hand"><span class="ln" style="--i:0"><span>إذا أعطاك الله قدرة، فاستعملها.</span></span><span class="ln" style="--i:1"><span><mark class="m1">ولا تجلس وتنتظر.</mark></span></span></p><p class="src">الآية ٨٥، والسعدي، والميسر</p></div>
+<div class="jot"><p class="side ink2">يسرا</p><p class="hand"><span class="ln" style="--i:2"><span>كلّم الناس بلطف، ولو كنت قويًّا.</span></span><span class="ln" style="--i:3"><span><mark class="m2">فالقويّ الصالح يرفق بغيره.</mark></span></span></p><p class="src">الآية ٨٨، والسعدي</p></div>
+<div class="jot"><p class="side ink4">ربي خير</p><p class="hand"><span class="ln" style="--i:4"><span>ساعد المحتاج، ولا تطمع في ماله.</span></span><span class="ln" style="--i:5"><span><mark class="m4">فما عند الله خير.</mark></span></span></p><p class="src">الآية ٩٥، والسعدي، والميسر</p></div>
+<div class="jot"><p class="side ink4">رحمة</p><p class="hand"><span class="ln" style="--i:6"><span>إذا نجحت في شيء، فلا تتكبّر.</span></span><span class="ln" style="--i:7"><span><mark class="m4">وقل: هذا رحمةٌ من ربّي.</mark></span></span></p><p class="src">الآية ٩٨، والسعدي</p></div>
+<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>ساعد أحدًا في عملٍ يُتعبه،<br>ولا تطلب منه شيئًا.</p><p class="src">الآية ٩٥، والسعدي</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
 </section>`]])

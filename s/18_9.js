@@ -1,4 +1,5 @@
 // سورة الكهف: السفينة والغلام والجدار، الآيات 71 إلى 82
+// الغلاف: السعدي، وابن عثيمين
 // التفسير ٧١: التفسير الميسر، والسعدي
 // التفسير ٧٢-٧٣: التفسير الميسر، والسعدي
 // التفسير ٧٤: السعدي، وابن عاشور
@@ -21,6 +22,7 @@ surahPages("18_9",[
 <div class="facts">
 <p>الآيات ٧١ إلى ٨٢</p>
 </div>
+<p class="src">السعدي، وابن عثيمين</p>
 </section>`],
 ["السورة","mus","","","","",`<section class="pg mus rest" data-part="السورة" data-kind="mus" style="--vq:70px">
 <svg class="band" width="1080" height="1620" viewBox="0 0 1080 1620" aria-hidden="true"><use href="#band"/></svg>
@@ -197,9 +199,9 @@ surahPages("18_9",[
 </section>`],
 ["العبرة","book","","","","",`<section class="pg book" data-part="العبرة" data-kind="book">
 <div class="head"><p><span>السورة</span> <b>الكهف</b></p><p><span>التاريخ</span> <b class="today"></b></p></div>
-<div class="jot"><p class="side ink1">نسيت</p><p class="hand"><span class="ln" style="--i:0"><span>إذا أخطأت، فاعتذر بصدق.</span></span><span class="ln" style="--i:1"><span><mark class="m1">وإذا اعتذر لك أحد، فاقبل عذره.</mark></span></span></p></div>
-<div class="jot"><p class="side ink3">فأقامه</p><p class="hand"><span class="ln" style="--i:2"><span>أحسن إلى الناس، ولو لم يُحسنوا إليك.</span></span><span class="ln" style="--i:3"><span><mark class="m3">فالخضر أصلح الجدار بلا أجر.</mark></span></span></p></div>
-<div class="jot"><p class="side ink4">أعيبها</p><p class="hand"><span class="ln" style="--i:4"><span>لا تحزن إذا فاتك شيءٌ تحبّه.</span></span><span class="ln" style="--i:5"><span><mark class="m4">فقد يكون فيه خيرٌ لا تراه.</mark></span></span></p></div>
-<div class="jot"><p class="side ink4">صالحا</p><p class="hand"><span class="ln" style="--i:6"><span>كن صالحًا، ينفعك الله وينفع أهلك.</span></span><span class="ln" style="--i:7"><span><mark class="m4">فاليتيمان حُفظا بصلاح أبيهما.</mark></span></span></p></div>
-<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>إذا لم تفهم سبب أمرٍ من والديك،<br>فاسأل بأدب، ولا تستعجل الحكم.</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
+<div class="jot"><p class="side ink1">نسيت</p><p class="hand"><span class="ln" style="--i:0"><span>إذا أخطأت، فاعتذر بصدق.</span></span><span class="ln" style="--i:1"><span><mark class="m1">وإذا اعتذر لك أحد، فاقبل عذره.</mark></span></span></p><p class="src">الآية ٧٣، والسعدي</p></div>
+<div class="jot"><p class="side ink3">فأقامه</p><p class="hand"><span class="ln" style="--i:2"><span>أحسن إلى الناس، ولو لم يُحسنوا إليك.</span></span><span class="ln" style="--i:3"><span><mark class="m3">فالخضر أصلح الجدار بلا أجر.</mark></span></span></p><p class="src">الآية ٧٧، والسعدي، ومسلم ٢٥٥٨</p></div>
+<div class="jot"><p class="side ink4">أعيبها</p><p class="hand"><span class="ln" style="--i:4"><span>لا تحزن إذا فاتك شيءٌ تحبّه.</span></span><span class="ln" style="--i:5"><span><mark class="m4">فقد يكون فيه خيرٌ لا تراه.</mark></span></span></p><p class="src">الآية ٧٩، والسعدي</p></div>
+<div class="jot"><p class="side ink4">صالحا</p><p class="hand"><span class="ln" style="--i:6"><span>كن صالحًا، ينفعك الله وينفع أهلك.</span></span><span class="ln" style="--i:7"><span><mark class="m4">فاليتيمان حُفظا بصلاح أبيهما.</mark></span></span></p><p class="src">الآية ٨٢، والسعدي</p></div>
+<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>إذا لم تفهم سبب أمرٍ من والديك،<br>فاسأل بأدب، ولا تستعجل الحكم.</p><p class="src">الآية ٨٢، والسعدي</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
 </section>`]])

@@ -1,4 +1,5 @@
 // سورة الكهف: الصبر مع الصالحين، الآيات 27 إلى 31
+// الغلاف: السعدي، وابن كثير
 // التفسير ٢٧: السعدي، وابن كثير
 // التفسير ٢٨ من «واصبر نفسك» إلى «الحياة الدنيا»: التفسير الميسر، والسعدي
 // التفسير ٢٨ من «ولا تطع» إلى «فرطا»: السعدي، والتفسير الميسر
@@ -17,6 +18,7 @@ surahPages("18_4",[
 <div class="facts">
 <p>الآيات ٢٧ إلى ٣١</p>
 </div>
+<p class="src">السعدي، وابن كثير</p>
 </section>`],
 ["السورة","mus","","","","",`<section class="pg mus rest" data-part="السورة" data-kind="mus" style="--vq:71px">
 <svg class="band" width="1080" height="1620" viewBox="0 0 1080 1620" aria-hidden="true"><use href="#band"/></svg>
@@ -130,9 +132,9 @@ surahPages("18_4",[
 </section>`],
 ["العبرة","book","","","","",`<section class="pg book" data-part="العبرة" data-kind="book">
 <div class="head"><p><span>السورة</span> <b>الكهف</b></p><p><span>التاريخ</span> <b class="today"></b></p></div>
-<div class="jot"><p class="side ink1">واتل</p><p class="hand"><span class="ln" style="--i:0"><span>اقرأ من القرآن كل يوم، ولو قليلًا.</span></span><span class="ln" style="--i:1"><span><mark class="m1">فهو كلام ربّك، وفيه هدايتك.</mark></span></span></p></div>
-<div class="jot"><p class="side ink2">واصبر نفسك</p><p class="hand"><span class="ln" style="--i:2"><span>اختر صديقًا يذكّرك بالله.</span></span><span class="ln" style="--i:3"><span><mark class="m2">فصحبته خير، ولو كان فقيرًا.</mark></span></span></p></div>
-<div class="jot"><p class="side ink2">هواه</p><p class="hand"><span class="ln" style="--i:4"><span>لا تفعل كل ما تشتهيه نفسك.</span></span><span class="ln" style="--i:5"><span><mark class="m2">واسألها: هل يُرضي هذا ربّي؟</mark></span></span></p></div>
-<div class="jot"><p class="side ink4">لا نضيع</p><p class="hand"><span class="ln" style="--i:6"><span>أحسن عملك، ولو لم يره أحد.</span></span><span class="ln" style="--i:7"><span><mark class="m4">فالله يراه، ولا يُضيع أجره.</mark></span></span></p></div>
-<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>ادعُ الله مرةً في الصباح، ومرةً في المساء،<br>ومعك من تحبّ.</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
+<div class="jot"><p class="side ink1">واتل</p><p class="hand"><span class="ln" style="--i:0"><span>اقرأ من القرآن كل يوم، ولو قليلًا.</span></span><span class="ln" style="--i:1"><span><mark class="m1">فهو كلام ربّك، وفيه هدايتك.</mark></span></span></p><p class="src">الآية ٢٧، والمختصر، والبخاري ٦٤٦٥</p></div>
+<div class="jot"><p class="side ink2">واصبر نفسك</p><p class="hand"><span class="ln" style="--i:2"><span>اختر صديقًا يذكّرك بالله.</span></span><span class="ln" style="--i:3"><span><mark class="m2">فصحبته خير، ولو كان فقيرًا.</mark></span></span></p><p class="src">الآية ٢٨، والسعدي</p></div>
+<div class="jot"><p class="side ink2">هواه</p><p class="hand"><span class="ln" style="--i:4"><span>لا تفعل كل ما تشتهيه نفسك.</span></span><span class="ln" style="--i:5"><span><mark class="m2">واسألها: هل يُرضي هذا ربّي؟</mark></span></span></p><p class="src">الآية ٢٨، والسعدي</p></div>
+<div class="jot"><p class="side ink4">لا نضيع</p><p class="hand"><span class="ln" style="--i:6"><span>أحسن عملك، ولو لم يره أحد.</span></span><span class="ln" style="--i:7"><span><mark class="m4">فالله يراه، ولا يُضيع أجره.</mark></span></span></p><p class="src">الآية ٣٠، والسعدي، والبخاري ٥٠</p></div>
+<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>ادعُ الله مرةً في الصباح، ومرةً في المساء،<br>ومعك من تحبّ.</p><p class="src">الآية ٢٨، والسعدي</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
 </section>`]])

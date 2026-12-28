@@ -1,4 +1,5 @@
 // سورة الكهف: نومهم واستيقاظهم، الآيات 17 إلى 26
+// الغلاف: ابن كثير، والسعدي
 // التفسير ١٧ من «وترى الشمس» إلى «فجوة منه»: التفسير الميسر، والسعدي
 // التفسير ١٧ من «ذلك من آيات الله» إلى «مرشدا»: السعدي، والتفسير الميسر
 // التفسير ١٨: التفسير الميسر، والسعدي، وابن كثير
@@ -23,6 +24,7 @@ surahPages("18_3",[
 <div class="facts">
 <p>الآيات ١٧ إلى ٢٦</p>
 </div>
+<p class="src">ابن كثير، والسعدي</p>
 </section>`],
 ["السورة","mus","","","","",`<section class="pg mus rest" data-part="السورة" data-kind="mus" style="--vq:65px">
 <svg class="band" width="1080" height="1620" viewBox="0 0 1080 1620" aria-hidden="true"><use href="#band"/></svg>
@@ -214,9 +216,9 @@ surahPages("18_3",[
 </section>`],
 ["العبرة","book","","","","",`<section class="pg book" data-part="العبرة" data-kind="book">
 <div class="head"><p><span>السورة</span> <b>الكهف</b></p><p><span>التاريخ</span> <b class="today"></b></p></div>
-<div class="jot"><p class="side ink1">يهد الله</p><p class="hand"><span class="ln" style="--i:0"><span>اسأل الله الهداية في كل يوم.</span></span><span class="ln" style="--i:1"><span><mark class="m1">فالهداية من عنده وحده.</mark></span></span></p></div>
-<div class="jot"><p class="side ink1">وكلبهم</p><p class="hand"><span class="ln" style="--i:2"><span>صاحِب الصالحين، واقترب منهم.</span></span><span class="ln" style="--i:3"><span><mark class="m1">فكلبٌ صحبهم، فذُكر معهم في القرآن.</mark></span></span></p></div>
-<div class="jot"><p class="side ink3">ربي أعلم</p><p class="hand"><span class="ln" style="--i:4"><span>إذا لم تعلم، فقل: الله أعلم.</span></span><span class="ln" style="--i:5"><span><mark class="m3">فهي خيرٌ من كلامٍ بلا علم.</mark></span></span></p></div>
-<div class="jot"><p class="side ink4">يشاء الله</p><p class="hand"><span class="ln" style="--i:6"><span>قل «إن شاء الله» إذا نويت شيئًا.</span></span><span class="ln" style="--i:7"><span><mark class="m4">وإن نسيتها، فقلها حين تتذكّر.</mark></span></span></p></div>
-<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>قل: سأفعل كذا غدًا إن شاء الله،<br>ثم أوفِ بما قلت.</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
+<div class="jot"><p class="side ink1">يهد الله</p><p class="hand"><span class="ln" style="--i:0"><span>اسأل الله الهداية في كل يوم.</span></span><span class="ln" style="--i:1"><span><mark class="m1">فالهداية من عنده وحده.</mark></span></span></p><p class="src">الآية ١٧، وابن عثيمين، والسعدي</p></div>
+<div class="jot"><p class="side ink1">وكلبهم</p><p class="hand"><span class="ln" style="--i:2"><span>صاحِب الصالحين، واقترب منهم.</span></span><span class="ln" style="--i:3"><span><mark class="m1">فكلبٌ صحبهم، فذُكر معهم في القرآن.</mark></span></span></p><p class="src">الآية ١٨، وابن كثير</p></div>
+<div class="jot"><p class="side ink3">ربي أعلم</p><p class="hand"><span class="ln" style="--i:4"><span>إذا لم تعلم، فقل: الله أعلم.</span></span><span class="ln" style="--i:5"><span><mark class="m3">فهي خيرٌ من كلامٍ بلا علم.</mark></span></span></p><p class="src">الآية ٢٢، وابن كثير</p></div>
+<div class="jot"><p class="side ink4">يشاء الله</p><p class="hand"><span class="ln" style="--i:6"><span>قل «إن شاء الله» إذا نويت شيئًا.</span></span><span class="ln" style="--i:7"><span><mark class="m4">وإن نسيتها، فقلها حين تتذكّر.</mark></span></span></p><p class="src">الآية ٢٤، وابن عثيمين، والسعدي</p></div>
+<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>قل: سأفعل كذا غدًا إن شاء الله،<br>ثم أوفِ بما قلت.</p><p class="src">الآية ٢٤، والمختصر، والإسراء ٣٤</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
 </section>`]])

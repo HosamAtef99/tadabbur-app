@@ -18,6 +18,7 @@ surahPages(112,[
 <p>آياتها ٤</p>
 <p>رقم ١١٢ في المصحف</p>
 </div>
+<p class="src">سنن الترمذي ٣٣٦٤، حسّنه الألباني، وابن كثير</p>
 </section>`],
 ["السياق","sky","#1B1424","#3A3342","#1D1526","#2A1C2A",`<section class="pg scene s1 " data-part="السياق" data-kind="sky" data-bar="#1B1424" data-chip="#3A3342" style="--top:#1D1526;--bot:#2A1C2A;--box:rgba(26,14,28,.5);--shade:rgba(26,17,26,0.66);background:linear-gradient(180deg,#1D1526 0%,#43304A 30%,#7E5560 56%,#CF9A62 80%,#FBE3AE 99.2%,var(--bot) 0)">
 <div class="next-sky" style="background:linear-gradient(180deg,#1D1526 0%,#402C42 30%,#744C55 56%,#B77F56 80%,#E9BE82 99.2%,var(--bot) 0)"></div>
@@ -39,6 +40,7 @@ surahPages(112,[
 <p class="r " style="--i:1">وفي مكة كانت الكعبة، البيت الذي بُني لعبادة الله وحده، قد أحاط بها ٣٦٠ صنمًا. <span class="ref">صحيح البخاري ٤٢٨٧</span></p>
 <p class="r " style="--i:2">ونسب كثير من الناس إلى الله الولد. فمنهم من قال: الملائكة بناته، ومنهم من قال: عُزير ابنه، ومنهم من قال: المسيح ابنه. <span class="ref">النحل ٥٧، التوبة ٣٠</span></p>
 <p class="r end" style="--i:3">سبحانه وتعالى عمّا يقولون.</p>
+<p class="r src" style="--i:4">الحج ٢٦، وابن عثيمين</p>
 </div>
 </section>`],
 ["السياق","sky","#1B1424","#3A3342","#1D1526","#2A1C2A",`<section class="pg scene s3 " data-part="السياق" data-kind="sky" data-bar="#1B1424" data-chip="#3A3342" style="--top:#1D1526;--bot:#2A1C2A;--box:rgba(26,14,28,.5);--shade:rgba(26,17,26,0.66);background:linear-gradient(180deg,#1D1526 0%,#38273D 30%,#5F4050 56%,#936250 80%,#C89163 99.2%,var(--bot) 0)">
@@ -51,6 +53,7 @@ surahPages(112,[
 <p class="r " style="--i:2">وبهذا الفهم جاء المشركون إلى النبي ﷺ يسألونه عن الله، فقالوا:</p>
 <div class="r hd " style="--i:3"><p class="m">«انْسُبْ لَنَا رَبَّكَ»</p><p class="ref">سنن الترمذي ٣٣٦٤، حسّنه الألباني</p></div>
 <p class="r " style="--i:4">والنسب إنما يكون للمخلوق، والله سبحانه هو الخالق الذي لا يشبه أحدًا من خلقه.</p>
+<p class="r src" style="--i:5">الرازي، وتفسير ابن كثير، الحجرات ١٣</p>
 </div>
 </section>`],
 ["السياق","sky","#1B1424","#3A3342","#1D1526","#2A1C2A",`<section class="pg scene s4 " data-part="السياق" data-kind="sky" data-bar="#1B1424" data-chip="#3A3342" style="--top:#1D1526;--bot:#2A1C2A;--box:rgba(26,14,28,.5);--shade:rgba(26,17,26,0.66);background:linear-gradient(180deg,#1D1526 0%,#302238 30%,#4E364C 56%,#75504F 80%,#9C6F58 99.2%,var(--bot) 0)">
@@ -61,6 +64,7 @@ surahPages(112,[
 <h2 class="r" style="--i:0">فنزل الجواب في أربع آيات</h2>
 <div class="replies"><div class="r" style="--i:1"><p class="q">قُلۡ هُوَ ٱللَّهُ أَحَدٌ</p><p>واحد لا شريك له.</p></div><div class="r" style="--i:3"><p class="q">ٱللَّهُ ٱلصَّمَدُ</p><p>يحتاج إليه الخلق كلهم، وهو الغني عنهم.</p></div><div class="r" style="--i:5"><p class="q">لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ</p><p>ليس له ولد، وليس له والد.</p></div><div class="r" style="--i:7"><p class="q">وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ</p><p>وليس له مثيل ولا نظير.</p></div></div>
 <p class="r end" style="--i:9">فليس كمثله شيء سبحانه.</p>
+<p class="r src" style="--i:6">سنن الترمذي ٣٣٦٤، حسّنه الألباني، وابن عثيمين</p>
 </div>
 </section>`],
 ["السياق","sky","#1B1424","#3A3342","#1D1526","#2A1C2A",`<section class="pg scene s5 " data-part="السياق" data-kind="sky" data-bar="#1B1424" data-chip="#3A3342" style="--top:#1D1526;--bot:#2A1C2A;--box:rgba(26,14,28,.5);--shade:rgba(26,17,26,0.66);background:linear-gradient(180deg,#1D1526 0%,#3A2A42 30%,#6B4A58 56%,#B07B5A 80%,#EBC486 99.2%,var(--bot) 0)">
@@ -97,7 +101,7 @@ surahPages(112,[
 <div class="r hd " style="--i:3"><p class="m">«أَخْبِرُوهُ أَنَّ اللَّهَ يُحِبُّهُ»</p><p class="ref">صحيح البخاري ٧٣٧٥</p></div>
 </div>
 </section>`],
-["فضل السورة","fad","","","","",`<section class="pg fad" data-part="فضل السورة" data-kind="fad" style="--k:0.82">
+["فضل السورة","fad","","","","",`<section class="pg fad" data-part="فضل السورة" data-kind="fad" style="--k:0.8">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="crown" style="width:380px;height:380px"><svg class="" width="380" height="380" viewBox="0 0 380 380" aria-hidden="true"><path d="M347.2 162.3Q375.8 167.2 379.1 190Q375.8 212.8 347.2 217.7M347.2 217.7Q372.4 232.1 367.6 254.7Q356.8 275 328.2 269.8M328.2 269.8Q347 291.9 334.8 311.5Q317.6 326.9 292.6 312.3M292.6 312.3Q302.6 339.5 284.5 353.7Q263.1 362.3 244.6 340M244.6 340Q244.7 369 222.8 376.2Q199.8 376.9 190 349.6M190 349.6Q180.2 376.9 157.2 376.2Q135.3 369 135.4 340M135.4 340Q116.9 362.3 95.5 353.7Q77.4 339.5 87.4 312.3M87.4 312.3Q62.4 326.9 45.2 311.5Q33 291.9 51.8 269.8M51.8 269.8Q23.2 275 12.4 254.7Q7.6 232.1 32.8 217.7M32.8 217.7Q4.2 212.8 0.9 190Q4.2 167.2 32.8 162.3M32.8 162.3Q7.6 147.9 12.4 125.3Q23.2 105 51.8 110.2M51.8 110.2Q33 88.1 45.2 68.5Q62.4 53.1 87.4 67.7M87.4 67.7Q77.4 40.5 95.5 26.3Q116.9 17.7 135.4 40M135.4 40Q135.3 11 157.2 3.8Q180.2 3.1 190 30.4M190 30.4Q199.8 3.1 222.8 3.8Q244.7 11 244.6 40M244.6 40Q263.1 17.7 284.5 26.3Q302.6 40.5 292.6 67.7M292.6 67.7Q317.6 53.1 334.8 68.5Q347 88.1 328.2 110.2M328.2 110.2Q356.8 105 367.6 125.3Q372.4 147.9 347.2 162.3" fill="#17396E" stroke="#D8AE58" stroke-width="3.5" stroke-linejoin="round"/><path d="M362 190h0M351.6 248.8h0M321.7 300.5h0M276 338.9h0M219.9 359.3h0M160.1 359.3h0M104 338.9h0M58.3 300.5h0M28.4 248.8h0M18 190h0M28.4 131.2h0M58.3 79.5h0M104 41.1h0M160.1 20.7h0M219.9 20.7h0M276 41.1h0M321.7 79.5h0M351.6 131.2h0" stroke="#F2CE7E" stroke-width="9" stroke-linecap="round"/><circle cx="190" cy="190" r="159.6" fill="#10294F" stroke="#D8AE58" stroke-width="4.5"/><path d="M201.6 57.5A133 133 0 0 1 310.5 246.2" fill="none" stroke="#F9DC94" stroke-width="28.5" stroke-linecap="butt"/><path d="M298.9 266.3A133 133 0 0 1 81.1 266.3" fill="none" stroke="#35588F" stroke-width="28.5" stroke-linecap="butt"/><path d="M69.5 246.2A133 133 0 0 1 178.4 57.5" fill="none" stroke="#35588F" stroke-width="28.5" stroke-linecap="butt"/><circle cx="190" cy="190" r="108.3" fill="#0C2145" stroke="#EACB86" stroke-width="4"/></svg><p>ثُلُث<br>القُرآن</p></div>
 <h2>أجرها كأجر ثلث القرآن</h2>
@@ -106,6 +110,7 @@ surahPages(112,[
 <p class="say3">وسمع ﷺ رجلًا يقرؤها فقال: «وَجَبَتْ». فسُئل: ما وجبت؟ قال:</p>
 <div class="hd"><p class="m">«الْجَنَّةُ»</p><p class="ref">سنن الترمذي ٢٨٩٧، صحّحه الألباني</p></div>
 <div class="times"><p>متى تقرؤها؟</p><div><p><svg viewBox="0 0 60 60" fill="none" stroke="#F2CE7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 46H56M10 46a9 9 0 0 1 18 0M19 30v-6M8 34l-4-4M30 34l4-4"/><path d="M49 12a11 11 0 1 0 5 17a9 9 0 1 1-5-17Z"/></svg>صباحًا ومساءً<small>٣ مرات</small></p><p><svg viewBox="0 0 60 60" fill="none" stroke="#F2CE7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 50V24M6 44H54M54 50V38a7 7 0 0 0-7-7H27V44"/><rect x="10" y="34" width="13" height="7" rx="3"/><path d="M36 8a8 8 0 1 0 6 12.5a6.5 6.5 0 1 1-6-12.5Z"/></svg>قبل النوم<small>٣ مرات</small></p><p><svg viewBox="0 0 60 60" fill="none" stroke="#F2CE7E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 46H56M19 46a11 11 0 0 1 22 0M30 27v-8M16 32l-6-6M44 32l6-6"/></svg>سنة الفجر<small>مع سورة الكافرون</small></p></div><p class="ref">أبو داود ٥٠٨٢، البخاري ٥٠١٧، مسلم ٧٢٦</p></div>
+<p class="src">ابن عثيمين، وابن عاشور</p>
 </section>`],
 ["السورة","mus","","","","",`<section class="pg mus " data-part="السورة" data-kind="mus" style="--vq:92px">
 <svg class="band" width="1080" height="1620" viewBox="0 0 1080 1620" aria-hidden="true"><use href="#band"/></svg>
@@ -144,7 +149,7 @@ surahPages(112,[
 <div class="w c4" data-w="2"><p class="q">كُفُوًا</p><p class="means">مثيلًا ولا نظيرًا</p></div>
 </div>
 <p class="care"><b>انتبه:</b> «أحد» في أول السورة معناها الواحد الذي لا شريك له، وفي آخرها معناها أيّ أحد.</p>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>تنزّه الله عن أن يكون له ولد أو والد، وليس في خلقه من يماثله، لا في أسمائه، ولا في صفاته، ولا في أفعاله.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>تنزّه الله عن أن يكون له ولد أو والد، وليس في خلقه من يماثله، لا في أسمائه، ولا في صفاته، ولا في أفعاله. <span class="src">التفسير الميسر، وابن عاشور</span></p></div>
 <div class="extra"><p>وفي الحديث القدسي أن من نسب إلى الله الولد فقد شتمه، ثم قال سبحانه: <b class="ink3">«وَأَنَا الْأَحَدُ الصَّمَدُ، لَمْ أَلِدْ وَلَمْ أُولَدْ»</b>. <span class="src">صحيح البخاري ٤٩٧٤</span></p></div>
 </section>`],
 ["الإعجاز","gem","","","","",`<section class="pg gem" data-part="الإعجاز" data-kind="gem">
@@ -172,9 +177,9 @@ surahPages(112,[
 </section>`],
 ["العبرة","book","","","","",`<section class="pg book" data-part="العبرة" data-kind="book">
 <div class="head"><p><span>السورة</span> <b>الإخلاص</b></p><p><span>التاريخ</span> <b class="today"></b></p></div>
-<div class="jot"><p class="side ink1">أحد</p><p class="hand"><span class="ln" style="--i:0"><span>لن يرضى عنك الناس كلهم،</span></span><span class="ln" style="--i:1"><span><mark class="m1">فاجعل همّك رضا الله وحده.</mark></span></span></p></div>
-<div class="jot"><p class="side ink2">الصمد</p><p class="hand"><span class="ln" style="--i:2"><span>إذا احتجت إلى شيء،</span></span><span class="ln" style="--i:3"><span><mark class="m2">فاسأل الله قبل أن تسأل الناس.</mark></span></span></p></div>
-<div class="jot"><p class="side ink3">لم يلد</p><p class="hand"><span class="ln" style="--i:4"><span>ليس بين الله وبين أحد نسب،</span></span><span class="ln" style="--i:5"><span><mark class="m3">وإنما نتقرّب إليه بطاعته.</mark></span></span></p></div>
-<div class="jot"><p class="side ink4">كفوًا</p><p class="hand"><span class="ln" style="--i:6"><span>مهما عظم في عينك ما تخاف،</span></span><span class="ln" style="--i:7"><span><mark class="m4">فالله أكبر من كل شيء.</mark></span></span></p></div>
-<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>اختر أهمّ حاجة لك اليوم، واسأل الله أن يقضيها، قبل أن تكلّم فيها أحدًا.</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
+<div class="jot"><p class="side ink1">أحد</p><p class="hand"><span class="ln" style="--i:0"><span>لن يرضى عنك الناس كلهم،</span></span><span class="ln" style="--i:1"><span><mark class="m1">فاجعل همّك رضا الله وحده.</mark></span></span></p><p class="src">الآية ١، والزمر ٢٩، والميسر</p></div>
+<div class="jot"><p class="side ink2">الصمد</p><p class="hand"><span class="ln" style="--i:2"><span>إذا احتجت إلى شيء،</span></span><span class="ln" style="--i:3"><span><mark class="m2">فاسأل الله قبل أن تسأل الناس.</mark></span></span></p><p class="src">الآية ٢، والسعدي، والميسر</p></div>
+<div class="jot"><p class="side ink3">لم يلد</p><p class="hand"><span class="ln" style="--i:4"><span>ليس بين الله وبين أحد نسب،</span></span><span class="ln" style="--i:5"><span><mark class="m3">وإنما نتقرّب إليه بطاعته.</mark></span></span></p><p class="src">الآية ٣، وابن كثير، والبخاري ٦٥٠٢</p></div>
+<div class="jot"><p class="side ink4">كفوًا</p><p class="hand"><span class="ln" style="--i:6"><span>مهما عظم في عينك ما تخاف،</span></span><span class="ln" style="--i:7"><span><mark class="m4">فالله أكبر من كل شيء.</mark></span></span></p><p class="src">الآية ٤، والإسراء ١١١، والقرطبي</p></div>
+<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>اختر أهمّ حاجة لك اليوم، واسأل الله أن يقضيها، قبل أن تكلّم فيها أحدًا.</p><p class="src">الآية ٢، وسنن الترمذي ٢٣٢٦، صحّحه الألباني</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
 </section>`]])

@@ -19,6 +19,7 @@ surahPages(113,[
 <p>رقم ١١٣ في المصحف</p>
 <p>نزلت مع الناس</p>
 </div>
+<p class="src">المختصر، والسعدي، وصحيح مسلم ٨١٤</p>
 </section>`],
 ["السياق","sky","#08121D","#28323C","#08131F","#0A1B28",`<section class="pg scene s1 " data-part="السياق" data-kind="sky" data-bar="#08121D" data-chip="#28323C" style="--top:#08131F;--bot:#0A1B28;--box:rgba(3,16,26,.52);--shade:rgba(6,16,24,0.66);background:linear-gradient(180deg,#08131F 0%,#0B2C3B 30%,#14525A 56%,#58A58D 80%,#F6EFB4 99.2%,var(--bot) 0)">
 <div class="next-sky" style="background:linear-gradient(180deg,#08131F 0%,#0B2734 30%,#134450 56%,#2F7473 80%,#6DA98C 99.2%,var(--bot) 0)"></div>
@@ -31,6 +32,7 @@ surahPages(113,[
 <p class="r " style="--i:3">يقصد كبير الجنّ الذين يسكنونه. فهل أمّنهم ذلك من خوفهم؟ قال الله تعالى:</p>
 <p class="q r " style="--i:4">فَزَادُوهُمۡ رَهَقࣰا</p>
 <p class="r " style="--i:5">أي زادوهم خوفًا على خوفهم. <span class="ref">الجن ٦</span></p>
+<p class="r src" style="--i:6">تفسير البغوي، الجن ٦</p>
 </div>
 </section>`],
 ["السياق","sky","#08121D","#28323C","#08131F","#0A1B28",`<section class="pg scene s2 " data-part="السياق" data-kind="sky" data-bar="#08121D" data-chip="#28323C" style="--top:#08131F;--bot:#0A1B28;--box:rgba(3,16,26,.52);--shade:rgba(6,16,24,0.66);background:linear-gradient(180deg,#08131F 0%,#0B2734 30%,#134450 56%,#2F7473 80%,#6DA98C 99.2%,var(--bot) 0)">
@@ -55,6 +57,7 @@ surahPages(113,[
 <div class="r hd " style="--i:2"><p class="m">«يُخَيَّلُ إِلَيْهِ أَنَّهُ يَفْعَلُ الشَّيْءَ وَمَا فَعَلَهُ»</p><p class="ref">صحيح البخاري ٥٧٦٣</p></div>
 <p class="r " style="--i:3">أي يظن أنه فعل الشيء، وهو لم يفعله.</p>
 <p class="r fine" style="--i:4">كان ذلك مرضًا أصاب بدنه ﷺ كما تصيبه الأمراض. أما عقله وما يبلّغه عن ربه، فقد حفظهما الله. بيّن ذلك القاضي عياض وغيره من العلماء.</p>
+<p class="r src" style="--i:5">ابن القيم، والآلوسي عن القاضي عياض</p>
 </div>
 </section>`],
 ["السياق","sky","#08121D","#28323C","#08131F","#0A1B28",`<section class="pg scene s4 " data-part="السياق" data-kind="sky" data-bar="#08121D" data-chip="#28323C" style="--top:#08131F;--bot:#0A1B28;--box:rgba(3,16,26,.52);--shade:rgba(6,16,24,0.66);background:linear-gradient(180deg,#08131F 0%,#0A1E2E 30%,#0F303E 56%,#1A4B53 80%,#28686A 99.2%,var(--bot) 0)">
@@ -77,6 +80,7 @@ surahPages(113,[
 <p class="r " style="--i:1">فلما عرف ﷺ موضع السحر، ذهب إلى البئر في جماعة من أصحابه. ثم رجع إلى عائشة رضي الله عنها يصفها لها:</p>
 <div class="r hd " style="--i:2"><p class="m">«كَأَنَّ مَاءَهَا نُقَاعَةُ الْحِنَّاءِ، أَوْ كَأَنَّ رُءُوسَ نَخْلِهَا رُءُوسُ الشَّيَاطِينِ»</p><p class="ref">صحيح البخاري ٥٧٦٣</p></div>
 <p class="r " style="--i:3">فماؤها أحمر كالماء الذي نُقعت فيه الحناء، ونخلها قبيح المنظر.</p>
+<p class="r src" style="--i:4">التفسير الميسر، الصافات ٦٥</p>
 </div>
 </section>`],
 ["السياق","sky","#08121D","#28323C","#08131F","#0A1B28",`<section class="pg scene s6 " data-part="السياق" data-kind="sky" data-bar="#08121D" data-chip="#28323C" style="--top:#08131F;--bot:#0A1B28;--box:rgba(3,16,26,.52);--shade:rgba(6,16,24,0.66);background:linear-gradient(180deg,#08131F 0%,#0A1E2B 30%,#11333B 56%,#1C4B4C 80%,#2C645C 99.2%,var(--bot) 0)">
@@ -101,6 +105,7 @@ surahPages(113,[
 <p class="q r big" style="--i:2">قُلۡ أَعُوذُ بِرَبِّ <span class="gold">ٱلۡفَلَقِ</span></p>
 <p class="r end" style="--i:3">والفلق هو الصبح.</p>
 <p class="r fine" style="--i:4">قصة السحر ثابتة في البخاري ومسلم، ولم يثبت فيهما أن السورة نزلت بسببها.</p>
+<p class="r src" style="--i:5">صحيح البخاري ٥٧٦٣، وصحيح مسلم ٢١٨٩، وابن عاشور</p>
 </div>
 </section>`],
 ["فضل السورة","fad","","","","",`<section class="pg fad" data-part="فضل السورة" data-kind="fad" style="--k:0.99">
@@ -136,7 +141,7 @@ surahPages(113,[
 <div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>قل: ألجأ إلى الله، الذي يُخرج نور الصبح من ظلمة الليل، من شرّ كل مخلوق يؤذي.</p></div>
 <div class="extra"><p>ودخل في هاتين الكلمتين كل ما يُخاف شرّه: الإنس والجنّ والحيوان، حتى شرّ نفسك. <span class="src">السعدي وابن عثيمين</span></p></div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c3 snug" data-part="التفسير" data-kind="taf" style="--k:0.95;--kv:0.86">
+["التفسير","taf","","","","",`<section class="pg taf c3 snug" data-part="التفسير" data-kind="taf" style="--k:0.91;--kv:1">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path"><b class="ink1">بمَن؟</b><b class="ink2">من ماذا؟</b><b class="c3 on">وخصوصًا</b></div>
 <h2>الليل والسحر</h2>
@@ -148,10 +153,10 @@ surahPages(113,[
 <div class="w c3" data-w="2"><p class="q">ٱلنَّفَّـٰثَٰتِ</p><p class="means">الساحرات اللاتي ينفخن</p></div>
 <div class="w c3" data-w="3"><p class="q">فِي ٱلۡعُقَدِ</p><p class="means">عُقَد الخيط التي يسحرن بها</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>وتستعيذ به من شرّ ما ينتشر في الليل إذا أظلم، ومن شرّ الساحرات اللاتي يعقدن الخيوط وينفخن فيها ليؤذين الناس.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>وتستعيذ به من شرّ ما ينتشر في الليل إذا أظلم، ومن شرّ الساحرات اللاتي يعقدن الخيوط وينفخن فيها ليؤذين الناس. <span class="src">التفسير الميسر، والبغوي، وابن كثير</span></p></div>
 <div class="extra"><p><b class="ink3">*</b> ونظر النبي ﷺ إلى القمر، فأمر عائشة رضي الله عنها أن تستعيذ بالله من شرّه، وقال: <b class="ink3">«فَإِنَّ هَذَا الْغَاسِقُ إِذَا وَقَبَ»</b>، لأن القمر علامة الليل. <span class="src">سنن الترمذي ٣٣٦٦، حسن صحيح</span></p></div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c3 " data-part="التفسير" data-kind="taf" style="--k:1.09;--kv:1.16">
+["التفسير","taf","","","","",`<section class="pg taf c3 " data-part="التفسير" data-kind="taf" style="--k:1.02;--kv:1.3">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path"><b class="ink1">بمَن؟</b><b class="ink2">من ماذا؟</b><b class="c3 on">وخصوصًا</b></div>
 <h2>الحسد</h2>
@@ -160,7 +165,7 @@ surahPages(113,[
 <div class="w c3" data-w="0"><p class="q">حَاسِدٍ</p><p class="means">من يتمنى زوال نعمة غيره</p></div>
 <div class="w c3" data-w="1"><p class="q">إِذَا حَسَدَ</p><p class="means">إذا عمل بحسده فآذى</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>وتستعيذ به من شرّ الحاسد الذي يكره نعمة الله عليك، إذا دفعه حسده إلى أن يؤذيك بقول أو فعل أو عين.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>وتستعيذ به من شرّ الحاسد الذي يكره نعمة الله عليك، إذا دفعه حسده إلى أن يؤذيك بقول أو فعل أو عين. <span class="src">المختصر، وابن عثيمين، وابن القيم</span></p></div>
 <div class="extra"><p>وقد تصيب العين بغير قصد. رأى أحد الصحابة سهلَ بن حنيف رضي الله عنه وهو يغتسل، فأعجبه حسن جلده، فما لبث سهل أن سقط. فقال النبي ﷺ: <b class="ink3">«عَلَامَ يَقْتُلُ أَحَدُكُمْ أَخَاهُ؟ إِذَا رَأَى أَحَدُكُمْ مِنْ أَخِيهِ مَا يُعْجِبُهُ فَلْيَدْعُ لَهُ بِالْبَرَكَةِ»</b>. فإذا أعجبك شيء، فقل: بارك الله لك. <span class="src">سنن ابن ماجه ٣٥٠٩، صحيح</span></p></div>
 </section>`],
 ["الإعجاز","gem","","","","",`<section class="pg gem" data-part="الإعجاز" data-kind="gem">
@@ -193,9 +198,9 @@ surahPages(113,[
 </section>`],
 ["العبرة","book","","","","",`<section class="pg book" data-part="العبرة" data-kind="book">
 <div class="head"><p><span>السورة</span> <b>الفلق</b></p><p><span>التاريخ</span> <b class="today"></b></p></div>
-<div class="jot"><p class="side ink1">بمَن؟</p><p class="hand"><span class="ln" style="--i:0"><span>الذي يُخرج الصبح من الظلام،</span></span><span class="ln" style="--i:1"><span><mark class="m1">قادر أن يصرف عنك ما تخاف.</mark></span></span></p></div>
-<div class="jot"><p class="side ink2">من ماذا؟</p><p class="hand"><span class="ln" style="--i:2"><span>لا تعلم من أين يأتيك الأذى،</span></span><span class="ln" style="--i:3"><span><mark class="m2">والله يعلمه، فاستعذ به.</mark></span></span></p></div>
-<div class="jot"><p class="side ink3">السحر</p><p class="hand"><span class="ln" style="--i:4"><span>لمّا ابتُلي النبي ﷺ دعا ربه،</span></span><span class="ln" style="--i:5"><span><mark class="m3">فالجأ إلى الله، لا إلى دجّال.</mark></span></span></p></div>
-<div class="jot"><p class="side ink3">الحسد</p><p class="hand"><span class="ln" style="--i:6"><span>إذا أعجبتك نعمة عند غيرك،</span></span><span class="ln" style="--i:7"><span><mark class="m3">فقل: بارك الله لك فيها.</mark></span></span></p></div>
-<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>إذا أعجبك اليوم شيء عند أحد، فادعُ له بالبركة.</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
+<div class="jot"><p class="side ink1">بمَن؟</p><p class="hand"><span class="ln" style="--i:0"><span>الذي يُخرج الصبح من الظلام،</span></span><span class="ln" style="--i:1"><span><mark class="m1">قادر أن يصرف عنك ما تخاف.</mark></span></span></p><p class="src">الآية ١، وابن عاشور</p></div>
+<div class="jot"><p class="side ink2">من ماذا؟</p><p class="hand"><span class="ln" style="--i:2"><span>لا تعلم من أين يأتيك الأذى،</span></span><span class="ln" style="--i:3"><span><mark class="m2">والله يعلمه، فاستعذ به.</mark></span></span></p><p class="src">الآيات ٢ إلى ٥، وابن عثيمين</p></div>
+<div class="jot"><p class="side ink3">السحر</p><p class="hand"><span class="ln" style="--i:4"><span>لمّا ابتُلي النبي ﷺ دعا ربه،</span></span><span class="ln" style="--i:5"><span><mark class="m3">فالجأ إلى الله، لا إلى دجّال.</mark></span></span></p><p class="src">الآية ٤، والجن ٦، والبخاري ٥٧٦٣، والميسر</p></div>
+<div class="jot"><p class="side ink3">الحسد</p><p class="hand"><span class="ln" style="--i:6"><span>إذا أعجبتك نعمة عند غيرك،</span></span><span class="ln" style="--i:7"><span><mark class="m3">فقل: بارك الله لك فيها.</mark></span></span></p><p class="src">الآية ٥، وابن ماجه ٣٥٠٩، صحيح</p></div>
+<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>إذا أعجبك اليوم شيء عند أحد، فادعُ له بالبركة.</p><p class="src">الآية ٥، وسنن ابن ماجه ٣٥٠٩، صحّحه الألباني</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
 </section>`]])

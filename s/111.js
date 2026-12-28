@@ -17,6 +17,7 @@ surahPages(111,[
 <p>آياتها ٥</p>
 <p>رقم ١١١ في المصحف</p>
 </div>
+<p class="src">صحيح البخاري ٤٧٧٠، والتفسير الميسر، وابن كثير</p>
 </section>`],
 ["السياق","sky","#1C090F","#3B2A2F","#1E0A10","#1B090E",`<section class="pg scene s1 " data-part="السياق" data-kind="sky" data-bar="#1C090F" data-chip="#3B2A2F" style="--top:#1E0A10;--bot:#1B090E;--box:rgba(28,6,12,.52);--shade:rgba(16,5,8,0.66);background:linear-gradient(180deg,#1E0A10 0%,#4C141B 30%,#8C2A1E 56%,#DE5A29 80%,#FFBE55 99.2%,var(--bot) 0)">
 <div class="next-sky" style="background:linear-gradient(180deg,#1E0A10 0%,#43151F 30%,#7A2C27 56%,#C2582F 80%,#F5A552 99.2%,var(--bot) 0)"></div>
@@ -30,6 +31,7 @@ surahPages(111,[
 <p class="r " style="--i:4">فخرج ﷺ حتى صعد جبل الصفا، ثم نادى:</p>
 <div class="r hd " style="--i:5"><p class="m">«يَا صَبَاحَاهْ»</p><p class="ref">صحيح البخاري ٤٩٧١</p></div>
 <p class="r " style="--i:6">وهي كلمة كان العرب يصيحون بها إذا هاجمهم عدوّ، ليجتمع الناس ويستعدّوا.</p>
+<p class="r src" style="--i:7">ابن عاشور</p>
 </div>
 </section>`],
 ["السياق","sky","#1C090F","#3B2A2F","#1E0A10","#1B090E",`<section class="pg scene s2 " data-part="السياق" data-kind="sky" data-bar="#1C090F" data-chip="#3B2A2F" style="--top:#1E0A10;--bot:#1B090E;--box:rgba(28,6,12,.52);--shade:rgba(16,5,8,0.66);background:linear-gradient(180deg,#1E0A10 0%,#43151F 30%,#7A2C27 56%,#C2582F 80%,#F5A552 99.2%,var(--bot) 0)">
@@ -64,6 +66,7 @@ surahPages(111,[
 <div class="r hd " style="--i:2"><p class="m">«فَإِنِّي نَذِيرٌ لَكُمْ بَيْنَ يَدَيْ عَذَابٍ شَدِيدٍ»</p><p class="ref">صحيح البخاري ٤٧٧٠</p></div>
 <p class="r " style="--i:3">ينذرهم من عذاب الله قبل أن يأتيهم، ويدعوهم إلى النجاة منه. لكن أبا لهب قال: تبًّا لك سائر اليوم، ألهذا جمعتنا؟</p>
 <p class="r " style="--i:4">والتباب هو الخسارة والهلاك. ثم قام أبو لهب.</p>
+<p class="r src" style="--i:5">صحيح البخاري ٤٩٧١، وابن عاشور</p>
 </div>
 </section>`],
 ["السياق","sky","#1C090F","#3B2A2F","#1E0A10","#1B090E",`<section class="pg scene s5 " data-part="السياق" data-kind="sky" data-bar="#1C090F" data-chip="#3B2A2F" style="--top:#1E0A10;--bot:#1B090E;--box:rgba(28,6,12,.52);--shade:rgba(16,5,8,0.66);background:linear-gradient(180deg,#1E0A10 0%,#43111B 30%,#7E1F1E 56%,#C43C22 80%,#F47A33 99.2%,var(--bot) 0)">
@@ -76,6 +79,7 @@ surahPages(111,[
 <p class="q big r" style="--i:2"><span class="gold">تَبَّتۡ</span> يَدَآ أَبِي لَهَبࣲ <span class="gold">وَتَبَّ</span></p>
 <p class="r end" style="--i:3">هو الذي خسر، وهو الذي هلك.</p>
 <p class="r " style="--i:4">قال كلمته في ساعة ومضى، فأنزل الله فيه قرآنًا يُتلى إلى يوم القيامة.</p>
+<p class="r src" style="--i:5">صحيح البخاري ٤٧٧٠، وابن عاشور، والسعدي</p>
 </div>
 </section>`],
 ["السياق","sky","#1C090F","#3B2A2F","#1E0A10","#1B090E",`<section class="pg scene s6 " data-part="السياق" data-kind="sky" data-bar="#1C090F" data-chip="#3B2A2F" style="--top:#1E0A10;--bot:#1B090E;--box:rgba(28,6,12,.52);--shade:rgba(16,5,8,0.66);background:linear-gradient(180deg,#1E0A10 0%,#4A111A 30%,#8C211B 56%,#DE4C22 80%,#FFA63F 99.2%,var(--bot) 0)">
@@ -88,6 +92,7 @@ surahPages(111,[
 <p class="r " style="--i:2">فخاف أبو بكر أن تراه، فقال له ﷺ:</p>
 <div class="r hd " style="--i:3"><p class="m">«إِنَّهَا لَنْ تَرَانِي»</p><p class="ref">مسند الحميدي ٣٢٣، حديث حسن</p></div>
 <p class="r " style="--i:4">وقرأ قرآنًا اعتصم به. فوقفت أمام أبي بكر تكلّمه، ثم انصرفت، وما رأت النبي ﷺ.</p>
+<p class="r src" style="--i:5">المختصر، وابن كثير</p>
 </div>
 </section>`],
 ["السياق","sky","#1C090F","#3B2A2F","#1E0A10","#1B090E",`<section class="pg scene s7 last" data-part="السياق" data-kind="sky" data-bar="#1C090F" data-chip="#3B2A2F" style="--top:#1E0A10;--bot:#1B090E;--box:rgba(28,6,12,.52);--shade:rgba(16,5,8,0.66);background:linear-gradient(180deg,#1E0A10 0%,#37121D 30%,#612426 56%,#98402F 80%,#D07440 99.2%,var(--bot) 0)">
@@ -99,6 +104,7 @@ surahPages(111,[
 <p class="r " style="--i:1">ورأى طارق المحاربي رضي الله عنه النبيَّ ﷺ في السوق، يدعو الناس إلى «لا إله إلا الله» ليفلحوا، ورجل خلفه يرميه بالحجارة ويصدّ الناس عنه. فسأل: من هذا؟ قالوا: أبو لهب.</p>
 <p class="r tight-ref" style="--i:1"><span class="ref">ابن حبان ٦٥٦٢، إسناده صحيح</span></p>
 <p class="r " style="--i:2">وعاش أبو لهب بعد نزول السورة سنين، يرى الناس يدخلون في الإسلام. فما آمن هو ولا امرأته، حتى ماتا كما أخبر الله.</p>
+<p class="r src" style="--i:4">السعدي، وابن عاشور، والرازي</p>
 </div>
 </section>`],
 ["السورة","mus","","","","",`<section class="pg mus " data-part="السورة" data-kind="mus" style="--vq:80px">
@@ -111,7 +117,7 @@ surahPages(111,[
 <div class="psg c3"><p class="q">وَٱمۡرَأَتُهُۥ حَمَّالَةَ ٱلۡحَطَبِ <span class="ink3">۝٤</span> فِي جِيدِهَا حَبۡلࣱ مِّن مَّسَدِۭ <span class="ink3">۝٥</span></p><b class="mk">وامرأته</b></div>
 </div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c1 snug" data-part="التفسير" data-kind="taf" style="--k:1.07;--kv:1.02">
+["التفسير","taf","","","","",`<section class="pg taf c1 snug" data-part="التفسير" data-kind="taf" style="--k:0.98;--kv:1">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path"><b class="c1 on">خسر</b><b class="ink2">مصيره</b><b class="ink3">وامرأته</b></div>
 <h2>خسر أبو لهب</h2>
@@ -123,7 +129,7 @@ surahPages(111,[
 <div class="w c1" data-w="2"><p class="q">مَآ أَغۡنَىٰ عَنۡهُ</p><p class="means">لم ينفعه ولم يدفع عنه</p></div>
 <div class="w c1" data-w="3"><p class="q">وَمَا كَسَبَ</p><p class="means">أولاده وكل ما جمعه</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>خسر أبو لهب وضاع عمله كله، فلا ماله ولا أولاده يدفعون عنه شيئًا من عذاب الله.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>خسر أبو لهب وضاع عمله كله، فلا ماله ولا أولاده يدفعون عنه شيئًا من عذاب الله. <span class="src">التفسير الميسر، والمختصر، وابن عثيمين</span></p></div>
 <div class="extra"><p>وأبو لهب هو عمّ النبي ﷺ، واسمه عبد العُزّى. وكُني أبا لهب لإشراق وجهه. <span class="src">ابن كثير</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c2 " data-part="التفسير" data-kind="taf" style="--k:1.14;--kv:1.32">
@@ -136,10 +142,10 @@ surahPages(111,[
 <div class="w c2" data-w="1"><p class="q">ذَاتَ لَهَبࣲ</p><p class="means">مشتعلة شديدة اللهب</p></div>
 </div>
 <p class="care"><b>انتبه:</b> «سيصلى» هنا ليست من الصلاة، وإنما معناها: يدخل النار ويقاسي حرّها.</p>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>سيدخل أبو لهب يوم القيامة نارًا مشتعلة، تحيط به من كل جانب.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>سيدخل أبو لهب يوم القيامة نارًا مشتعلة، تحيط به من كل جانب. <span class="src">المختصر، والسعدي، وابن عثيمين</span></p></div>
 <div class="extra"><p>وتأمّل الكلمة: كنيته أبو لهب، وناره ذات لهب. وسيأتي بيان ذلك في صفحات الإعجاز.</p></div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c3 snug" data-part="التفسير" data-kind="taf" style="--k:0.96;--kv:1">
+["التفسير","taf","","","","",`<section class="pg taf c3 snug" data-part="التفسير" data-kind="taf" style="--k:0.94;--kv:0.86">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path"><b class="ink1">خسر</b><b class="ink2">مصيره</b><b class="c3 on">وامرأته</b></div>
 <h2>وامرأته معه</h2>
@@ -151,7 +157,7 @@ surahPages(111,[
 <div class="w c3" data-w="2"><p class="q">جِيدِهَا</p><p class="means">عنقها</p></div>
 <div class="w c3" data-w="3"><p class="q">مَّسَدِۭ</p><p class="means">ليف خشن محكم الفتل</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>وتدخل النار معه امرأته، التي كانت تحمل الشوك فتلقيه في طريق النبي ﷺ. وفي عنقها حبل خشن من ليف، تُساق به إلى النار.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>وتدخل النار معه امرأته، التي كانت تحمل الشوك فتلقيه في طريق النبي ﷺ. وفي عنقها حبل خشن من ليف، تُساق به إلى النار. <span class="src">التفسير الميسر، والمختصر، والبغوي</span></p></div>
 <div class="extra"><p><b class="ink3">*</b> وقال بعض المفسرين: كانت تمشي بين الناس بالنميمة، فتوقد بينهم العداوة كما يوقد الحطب النار. <span class="src">ابن كثير</span></p></div>
 </section>`],
 ["الإعجاز","gem","","","","",`<section class="pg gem" data-part="الإعجاز" data-kind="gem">
@@ -190,9 +196,9 @@ surahPages(111,[
 </section>`],
 ["العبرة","book","","","","",`<section class="pg book" data-part="العبرة" data-kind="book">
 <div class="head"><p><span>السورة</span> <b>المسد</b></p><p><span>التاريخ</span> <b class="today"></b></p></div>
-<div class="jot"><p class="side ink1">خسر</p><p class="hand"><span class="ln" style="--i:0"><span>كان أبو لهب عمّ النبي ﷺ،</span></span><span class="ln" style="--i:1"><span><mark class="m1">فما نفعته قرابته بلا إيمان.</mark></span></span></p></div>
-<div class="jot"><p class="side ink1">ماله</p><p class="hand"><span class="ln" style="--i:2"><span>لا ينفعك مالك ولا أولادك</span></span><span class="ln" style="--i:3"><span><mark class="m1">إلا مع إيمان وعمل صالح.</mark></span></span></p></div>
-<div class="jot"><p class="side ink3">وامرأته</p><p class="hand"><span class="ln" style="--i:4"><span>أعان كلٌّ منهما صاحبه على الشرّ،</span></span><span class="ln" style="--i:5"><span><mark class="m3">فأعِن أهلك على الخير.</mark></span></span></p></div>
-<div class="jot"><p class="side ink2">الردّ</p><p class="hand"><span class="ln" style="--i:6"><span>إذا آذاك أحد وأنت على الحق،</span></span><span class="ln" style="--i:7"><span><mark class="m2">فإن الله يدافع عن المؤمنين.</mark></span></span></p></div>
-<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>أزِل اليوم من طريق الناس شيئًا يؤذيهم، فقد كانت أم جميل تلقي فيه الأذى.</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
+<div class="jot"><p class="side ink1">خسر</p><p class="hand"><span class="ln" style="--i:0"><span>كان أبو لهب عمّ النبي ﷺ،</span></span><span class="ln" style="--i:1"><span><mark class="m1">فما نفعته قرابته بلا إيمان.</mark></span></span></p><p class="src">الآيات ١ إلى ٣، والسعدي، والبخاري ٤٧٧١</p></div>
+<div class="jot"><p class="side ink1">ماله</p><p class="hand"><span class="ln" style="--i:2"><span>لا ينفعك مالك ولا أولادك</span></span><span class="ln" style="--i:3"><span><mark class="m1">إلا مع إيمان وعمل صالح.</mark></span></span></p><p class="src">الآية ٢، وسبأ ٣٧، والميسر</p></div>
+<div class="jot"><p class="side ink3">وامرأته</p><p class="hand"><span class="ln" style="--i:4"><span>أعان كلٌّ منهما صاحبه على الشرّ،</span></span><span class="ln" style="--i:5"><span><mark class="m3">فأعِن أهلك على الخير.</mark></span></span></p><p class="src">الآية ٤، والمائدة ٢، والسعدي</p></div>
+<div class="jot"><p class="side ink2">الردّ</p><p class="hand"><span class="ln" style="--i:6"><span>إذا آذاك أحد وأنت على الحق،</span></span><span class="ln" style="--i:7"><span><mark class="m2">فإن الله يدافع عن المؤمنين.</mark></span></span></p><p class="src">الآية ١، والحج ٣٨، والسعدي، وابن عاشور</p></div>
+<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>أزِل اليوم من طريق الناس شيئًا يؤذيهم، فقد كانت أم جميل تلقي فيه الأذى.</p><p class="src">الآية ٤، والمختصر، وصحيح مسلم ٣٥</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
 </section>`]])

@@ -18,6 +18,7 @@ surahPages(108,[
 <p>آياتها ٣</p>
 <p>رقم ١٠٨</p>
 </div>
+<p class="src">ابن كثير، والتفسير الميسر، وابن عاشور</p>
 </section>`],
 ["السياق","sky","#083642","#28535E","#083946","#0B3B47",`<section class="pg scene s1 " data-part="السياق" data-kind="sky" data-bar="#083642" data-chip="#28535E" style="--top:#083946;--bot:#0B3B47;--box:rgba(3,38,48,.5);--shade:rgba(6,36,44,0.66);background:linear-gradient(180deg,#083946 0%,#0D5665 30%,#217D88 56%,#82CCC6 80%,#FBF7EA 99.2%,var(--bot) 0)">
 <div class="next-sky" style="background:linear-gradient(180deg,#083946 0%,#0B4555 30%,#155B6D 56%,#38808B 80%,#86B8B8 99.2%,var(--bot) 0)"></div>
@@ -28,6 +29,7 @@ surahPages(108,[
 <p class="r " style="--i:1">رزق الله نبيّه ﷺ من خديجة رضي الله عنها ابنين: القاسم وعبد الله، ثم ماتا صغيرين.</p>
 <p class="r " style="--i:2">وكان من عادة العرب إذا مات أبناء الرجل الذكور أن يقولوا: بُتِر، أي انقطع. <span class="ref">تفسير ابن كثير</span></p>
 <p class="r " style="--i:3">فظنوا لجهلهم أن النبي ﷺ إذا مات انقطع ذِكره، لأنه لا ابن له يُعرف به من بعده.</p>
+<p class="r src" style="--i:4">زاد المعاد لابن القيم</p>
 </div>
 </section>`],
 ["السياق","sky","#083642","#28535E","#083946","#0B3B47",`<section class="pg scene s2 " data-part="السياق" data-kind="sky" data-bar="#083642" data-chip="#28535E" style="--top:#083946;--bot:#0B3B47;--box:rgba(3,38,48,.5);--shade:rgba(6,36,44,0.66);background:linear-gradient(180deg,#083946 0%,#0B4555 30%,#155B6D 56%,#38808B 80%,#86B8B8 99.2%,var(--bot) 0)">
@@ -39,6 +41,7 @@ surahPages(108,[
 <p class="r " style="--i:1">وقدم إلى مكة كعب بن الأشرف، وهو من كبار اليهود في المدينة. فقالت له قريش: ألا ترى إلى هذا المنبتر من قومه؟ يزعم أنه خير منا، ونحن نخدم البيت ونسقي الحُجّاج.</p>
 <p class="r " style="--i:2">والمنبتر هو المنقطع. فقال كعب: أنتم خير منه. وكذب، فمحمد ﷺ سيد ولد آدم. <span class="ref">صحيح ابن حبان ٦٥٧٢، وابن كثير صحّح إسناده</span></p>
 <p class="r " style="--i:3">فدافع الله عن نبيّه ﷺ، وأنزل فيه سورة هي أقصر سور القرآن.</p>
+<p class="r src" style="--i:4">صحيح مسلم ٢٢٧٨، وابن عاشور</p>
 </div>
 </section>`],
 ["السياق","sky","#083642","#28535E","#083946","#0B3B47",`<section class="pg scene s3 " data-part="السياق" data-kind="sky" data-bar="#083642" data-chip="#28535E" style="--top:#083946;--bot:#0B3B47;--box:rgba(3,38,48,.5);--shade:rgba(6,36,44,0.66);background:linear-gradient(180deg,#083946 0%,#0A3E50 30%,#144D60 56%,#336B78 80%,#7B9EA2 99.2%,var(--bot) 0)">
@@ -51,6 +54,7 @@ surahPages(108,[
 <div class="r hd " style="--i:2"><p class="m">«أُنْزِلَتْ عَلَيَّ آنِفًا سُورَةٌ»</p><p class="ref">صحيح مسلم ٤٠٠</p></div>
 <p class="r " style="--i:3">و«آنفًا» أي قبل قليل. ثم قرأ عليهم سورة الكوثر.</p>
 <p class="r fine" style="--i:4">وأنس من أهل المدينة، فلهذا قال كثير من العلماء إنها نزلت فيها. والمكتوب في بعض المصاحف أنها مكية.</p>
+<p class="r src" style="--i:5">ابن كثير، وابن عاشور</p>
 </div>
 </section>`],
 ["السياق","sky","#083642","#28535E","#083946","#0B3B47",`<section class="pg scene s4 " data-part="السياق" data-kind="sky" data-bar="#083642" data-chip="#28535E" style="--top:#083946;--bot:#0B3B47;--box:rgba(3,38,48,.5);--shade:rgba(6,36,44,0.66);background:linear-gradient(180deg,#083946 0%,#0B4656 30%,#186172 56%,#3E8792 80%,#9CC4C0 99.2%,var(--bot) 0)">
@@ -63,6 +67,7 @@ surahPages(108,[
 <div class="r hd " style="--i:2"><p class="m">«فَإِنَّهُ نَهْرٌ وَعَدَنِيهِ رَبِّي عَزَّ وَجَلَّ، عَلَيْهِ خَيْرٌ كَثِيرٌ»</p><p class="ref">صحيح مسلم ٤٠٠</p></div>
 <p class="r " style="--i:3">وقد رآه ﷺ ليلة عُرج به إلى السماء، فوصفه: على حافتيه قباب من اللؤلؤ المجوّف، وطينه مسك، وماؤه أبيض من الثلج وأحلى من العسل. <span class="ref">البخاري ٤٩٦٤ و٦٥٨١، والترمذي ٣٣٦١</span></p>
 <p class="r fine" style="--i:4">وفي الجنة ما لم تره عين. فلهذا نذكر النهر كما وصفه ﷺ، ولا نرسمه.</p>
+<p class="r src" style="--i:5">صحيح البخاري ٣٢٤٤</p>
 </div>
 </section>`],
 ["السياق","sky","#083642","#28535E","#083946","#0B3B47",`<section class="pg scene s5 " data-part="السياق" data-kind="sky" data-bar="#083642" data-chip="#28535E" style="--top:#083946;--bot:#0B3B47;--box:rgba(3,38,48,.5);--shade:rgba(6,36,44,0.66);background:linear-gradient(180deg,#083946 0%,#093B4C 30%,#114F63 56%,#28707F 80%,#5F9FA6 99.2%,var(--bot) 0)">
@@ -75,6 +80,7 @@ surahPages(108,[
 <div class="r hd " style="--i:2"><p class="m">«مَاؤُهُ أَبْيَضُ مِنَ اللَّبَنِ، وَرِيحُهُ أَطْيَبُ مِنَ الْمِسْكِ، وَكِيزَانُهُ كَنُجُومِ السَّمَاءِ، مَنْ شَرِبَ مِنْهَا فَلَا يَظْمَأُ أَبَدًا»</p><p class="ref">صحيح البخاري ٦٥٧٩</p></div>
 <p class="r " style="--i:3">فأكوابه كثيرة كنجوم السماء، ومن شرب منه لم يعطش بعدها أبدًا.</p>
 <p class="r " style="--i:4">أما من غيّر في دينه بعده ﷺ، فيُمنع منه. <span class="ref">مسلم ٤٠٠</span></p>
+<p class="r src" style="--i:5">ابن كثير، وصحيح مسلم ٢٣٠٠</p>
 </div>
 </section>`],
 ["السياق","sky","#083642","#28535E","#083946","#0B3B47",`<section class="pg scene s6 " data-part="السياق" data-kind="sky" data-bar="#083642" data-chip="#28535E" style="--top:#083946;--bot:#0B3B47;--box:rgba(3,38,48,.5);--shade:rgba(6,36,44,0.66);background:linear-gradient(180deg,#083946 0%,#093C4F 30%,#12536A 56%,#2F7688 80%,#7FB2B4 99.2%,var(--bot) 0)">
@@ -88,6 +94,7 @@ surahPages(108,[
 <p class="r " style="--i:3">فكان ﷺ يقوم الليل حتى تتشقق قدماه. فسألته عائشة رضي الله عنها: لِمَ تصنع هذا وقد غفر الله لك؟ قال:</p>
 <div class="r hd " style="--i:4"><p class="m">«أَفَلَا أُحِبُّ أَنْ أَكُونَ عَبْدًا شَكُورًا»</p><p class="ref">صحيح البخاري ٤٨٣٧</p></div>
 <p class="r " style="--i:5">ونحر في حجته بيده ثلاثًا وستين من الإبل، وقُسّم لحمها على المساكين. <span class="ref">مسلم ١٢١٨، والبخاري ١٧١٧</span></p>
+<p class="r src" style="--i:6">السعدي، وصحيح مسلم ١٣١٧</p>
 </div>
 </section>`],
 ["السياق","sky","#083642","#28535E","#083946","#0B3B47",`<section class="pg scene s7 last" data-part="السياق" data-kind="sky" data-bar="#083642" data-chip="#28535E" style="--top:#083946;--bot:#0B3B47;--box:rgba(3,38,48,.5);--shade:rgba(6,36,44,0.66);background:linear-gradient(180deg,#083946 0%,#0A3F53 30%,#155369 56%,#3A7987 80%,#9CC3BD 99.2%,var(--bot) 0)">
@@ -102,6 +109,7 @@ surahPages(108,[
 <p class="r gl" style="--i:3"><span class="ref">الشرح ٤</span></p>
 <p class="q r big" style="--i:4">إِنَّ شَانِئَكَ هُوَ ٱلۡأَبۡتَرُ</p>
 <p class="r end" style="--i:5">فمُبغضه هو المقطوع من كل خير.</p>
+<p class="r src" style="--i:7">المختصر، والسعدي</p>
 </div>
 </section>`],
 ["السورة","mus","","","","",`<section class="pg mus " data-part="السورة" data-kind="mus" style="--vq:92px">
@@ -114,7 +122,7 @@ surahPages(108,[
 <div class="psg c3"><p class="q">إِنَّ شَانِئَكَ هُوَ ٱلۡأَبۡتَرُ <span class="ink3">۝٣</span></p><b class="mk">الردّ</b></div>
 </div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c1 " data-part="التفسير" data-kind="taf" style="--k:1.14;--kv:1.32">
+["التفسير","taf","","","","",`<section class="pg taf c1 " data-part="التفسير" data-kind="taf" style="--k:1.14;--kv:1.06">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path"><b class="c1 on">العطاء</b><b class="ink2">الشكر</b><b class="ink3">الردّ</b></div>
 <h2>العطاء</h2>
@@ -123,8 +131,8 @@ surahPages(108,[
 <div class="w c1" data-w="0"><p class="q">إِنَّآ أَعۡطَيۡنَٰكَ</p><p class="means">أعطاك الله أيها النبي</p></div>
 <div class="w c1" data-w="1"><p class="q">ٱلۡكَوۡثَرَ</p><p class="means">الخير الكثير، ومنه نهر في الجنة</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>أعطاك الله خيرًا كثيرًا في الدنيا والآخرة: النبوة، والقرآن، وكثرة من يتّبعك، ونهر الكوثر في الجنة.</p></div>
-<div class="extra"><p>سُئل ابن عباس رضي الله عنهما عن الكوثر فقال: هو الخير الذي أعطاه الله إياه. وقال تلميذه سعيد بن جبير: والنهر الذي في الجنة من هذا الخير. <span class="src">صحيح البخاري ٤٩٦٦</span></p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>أعطاك الله خيرًا كثيرًا في الدنيا والآخرة: النبوة، والقرآن، وكثرة من يتّبعك، ونهر الكوثر في الجنة. <span class="src">التفسير الميسر، وابن كثير، وابن عاشور</span></p></div>
+<div class="extra"><p>قال ابن عباس رضي الله عنهما في الكوثر: هو الخير الذي أعطاه الله إياه. وقال تلميذه سعيد بن جبير: والنهر الذي في الجنة من هذا الخير. <span class="src">صحيح البخاري ٤٩٦٦</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c2 " data-part="التفسير" data-kind="taf" style="--k:1.14;--kv:1.32">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
@@ -136,7 +144,7 @@ surahPages(108,[
 <div class="w c2" data-w="1"><p class="q">وَٱنۡحَرۡ</p><p class="means">واذبح له وعلى اسمه وحده</p></div>
 </div>
 <p class="care"><b>انتبه:</b> النحر ذبح الإبل، وكانت أنفس أموالهم. ويدخل فيه كل ما يُذبح لله، كالأضحية.</p>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>فاشكر ربك على هذا الخير، فصلِّ له وحده، واذبح له وحده.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>فاشكر ربك على هذا الخير، فصلِّ له وحده، واذبح له وحده. <span class="src">التفسير الميسر، وابن عثيمين، والرازي</span></p></div>
 <div class="extra"><p>وكان المشركون على خلاف ذلك، يسجدون لغير الله، ويذبحون على غير اسمه. <span class="src">ابن كثير</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c3 " data-part="التفسير" data-kind="taf" style="--k:1.14;--kv:1.32">
@@ -148,7 +156,7 @@ surahPages(108,[
 <div class="w c3" data-w="0"><p class="q">شَانِئَكَ</p><p class="means">مُبغضك</p></div>
 <div class="w c3" data-w="1"><p class="q">هُوَ ٱلۡأَبۡتَرُ</p><p class="means">هو المقطوع من كل خير</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>إن الذي يُبغضك ويُبغض ما جئت به هو المقطوع من كل خير، ولا يُذكر إلا بسوء.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>إن الذي يُبغضك ويُبغض ما جئت به هو المقطوع من كل خير، ولا يُذكر إلا بسوء. <span class="src">التفسير الميسر، والمختصر</span></p></div>
 <div class="extra"><p>أما هو ﷺ، فقد رفع الله ذِكره، وكثّر أنصاره وأتباعه. <span class="src">السعدي</span></p></div>
 </section>`],
 ["الإعجاز","gem","","","","",`<section class="pg gem" data-part="الإعجاز" data-kind="gem">
@@ -191,9 +199,9 @@ surahPages(108,[
 </section>`],
 ["العبرة","book","","","","",`<section class="pg book" data-part="العبرة" data-kind="book">
 <div class="head"><p><span>السورة</span> <b>الكوثر</b></p><p><span>التاريخ</span> <b class="today"></b></p></div>
-<div class="jot"><p class="side ink1">العطاء</p><p class="hand"><span class="ln" style="--i:0"><span>إذا آلمك كلام الناس عنك،</span></span><span class="ln" style="--i:1"><span><mark class="m1">فما عند الله خير لك وأبقى.</mark></span></span></p></div>
-<div class="jot"><p class="side ink1">الحوض</p><p class="hand"><span class="ln" style="--i:2"><span>إن أردت أن تشرب من حوضه ﷺ،</span></span><span class="ln" style="--i:3"><span><mark class="m1">فاتّبع سنّته ولا تغيّر فيها.</mark></span></span></p></div>
-<div class="jot"><p class="side ink2">الشكر</p><p class="hand"><span class="ln" style="--i:4"><span>إذا زادك الله من نعمه،</span></span><span class="ln" style="--i:5"><span><mark class="m2">فزِد من صلاتك وصدقتك.</mark></span></span></p></div>
-<div class="jot"><p class="side ink3">الأبتر</p><p class="hand"><span class="ln" style="--i:6"><span>من أبغض النبي ﷺ فهو الخاسر،</span></span><span class="ln" style="--i:7"><span><mark class="m3">فلا يحزنك ما يقول.</mark></span></span></p></div>
-<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>تذكّر نعمة عظيمة أنعم الله بها عليك، وتصدّق بشيء شكرًا له.</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
+<div class="jot"><p class="side ink1">العطاء</p><p class="hand"><span class="ln" style="--i:0"><span>إذا آلمك كلام الناس عنك،</span></span><span class="ln" style="--i:1"><span><mark class="m1">فما عند الله خير لك وأبقى.</mark></span></span></p><p class="src">الآية ١، والقصص ٦٠، وابن عاشور</p></div>
+<div class="jot"><p class="side ink1">الحوض</p><p class="hand"><span class="ln" style="--i:2"><span>إن أردت أن تشرب من حوضه ﷺ،</span></span><span class="ln" style="--i:3"><span><mark class="m1">فاتّبع سنّته ولا تغيّر فيها.</mark></span></span></p><p class="src">الآية ١، ومسلم ٤٠٠، وابن عثيمين</p></div>
+<div class="jot"><p class="side ink2">الشكر</p><p class="hand"><span class="ln" style="--i:4"><span>إذا زادك الله من نعمه،</span></span><span class="ln" style="--i:5"><span><mark class="m2">فزِد من صلاتك وصدقتك.</mark></span></span></p><p class="src">الآيتان ١ و٢، والسعدي</p></div>
+<div class="jot"><p class="side ink3">الأبتر</p><p class="hand"><span class="ln" style="--i:6"><span>من أبغض النبي ﷺ فهو الخاسر،</span></span><span class="ln" style="--i:7"><span><mark class="m3">فلا يحزنك ما يقول.</mark></span></span></p><p class="src">الآية ٣، ويس ٧٦، والسعدي</p></div>
+<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>تذكّر نعمة عظيمة أنعم الله بها عليك، وتصدّق بشيء شكرًا له.</p><p class="src">الآية ٢، والسعدي</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
 </section>`]])

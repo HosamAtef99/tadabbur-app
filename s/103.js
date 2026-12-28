@@ -16,6 +16,7 @@ surahPages(103,[
 <p>آياتها ٣</p>
 <p>رقم ١٠٣</p>
 </div>
+<p class="src">السعدي، والرازي، وابن عاشور</p>
 </section>`],
 ["السياق","sky","#271908","#463928","#2A1B08","#2C1E0E",`<section class="pg scene s1  dim" data-part="السياق" data-kind="sky" data-bar="#271908" data-chip="#463928" style="--top:#2A1B08;--bot:#2C1E0E;--box:rgba(28,17,4,.5);--shade:rgba(27,18,8,0.66);--dim:0.5;background:linear-gradient(180deg,#2A1B08 0%,#6A4412 30%,#B4761C 56%,#EDB23C 80%,#FFEFB0 99.2%,var(--bot) 0)">
 <div class="next-sky" style="background:linear-gradient(180deg,#2A1B08 0%,#5E3F16 30%,#A0702A 56%,#DBA94E 80%,#FBE8B8 99.2%,var(--bot) 0)"></div>
@@ -52,6 +53,7 @@ surahPages(103,[
 <p class="r " style="--i:4">وكم من إنسان يضيّعه وهو لا يشعر! قال النبي ﷺ:</p>
 <div class="r hd " style="--i:5"><p class="m">«نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ، الصِّحَّةُ وَالْفَرَاغُ»</p><p class="ref">صحيح البخاري ٦٤١٢</p></div>
 <p class="r fine" style="--i:6">والمغبون هو من خسر في بيعه، فباع الغالي بالرخيص.</p>
+<p class="r src" style="--i:7">ابن كثير، وابن عثيمين</p>
 </div>
 </section>`],
 ["السياق","sky","#271908","#463928","#2A1B08","#2C1E0E",`<section class="pg scene s4 " data-part="السياق" data-kind="sky" data-bar="#271908" data-chip="#463928" style="--top:#2A1B08;--bot:#2C1E0E;--box:rgba(28,17,4,.5);--shade:rgba(27,18,8,0.66);background:linear-gradient(180deg,#2A1B08 0%,#5C3A12 30%,#A5681C 56%,#E69D32 80%,#FFE29E 99.2%,var(--bot) 0)">
@@ -63,6 +65,7 @@ surahPages(103,[
 <p class="r " style="--i:1">وشبّه النبي ﷺ سعي الناس في كل صباح بالبيع، فقال:</p>
 <div class="r hd " style="--i:2"><p class="m">«كُلُّ النَّاسِ يَغْدُو فَبَائِعٌ نَفْسَهُ فَمُعْتِقُهَا أَوْ مُوبِقُهَا»</p><p class="ref">صحيح مسلم ٢٢٣</p></div>
 <p class="r " style="--i:3">فمنهم من يبيع نفسه لله بطاعته، فيُعتقها من العذاب. ومنهم من يبيعها لهواه، فيُهلكها.</p>
+<p class="r src" style="--i:4">شرح النووي على صحيح مسلم</p>
 </div>
 </section>`],
 ["السياق","sky","#271908","#463928","#2A1B08","#2C1E0E",`<section class="pg scene s5  dim" data-part="السياق" data-kind="sky" data-bar="#271908" data-chip="#463928" style="--top:#2A1B08;--bot:#2C1E0E;--box:rgba(28,17,4,.5);--shade:rgba(27,18,8,0.66);--dim:0.5;background:linear-gradient(180deg,#2A1B08 0%,#50391B 30%,#8E6B38 56%,#D0AC66 80%,#F9E8BE 99.2%,var(--bot) 0)">
@@ -77,6 +80,7 @@ surahPages(103,[
 <p class="q r " style="--i:4">وَتَوَاصَوۡاْ بِٱلۡحَقِّ</p>
 <p class="q r " style="--i:5">وَتَوَاصَوۡاْ بِٱلصَّبۡرِ</p>
 <p class="r " style="--i:6">آمن بالله، وعمل صالحًا، وأوصى غيره بالحق، وأوصاه بالصبر عليه.</p>
+<p class="r src" style="--i:7">المختصر، والسعدي</p>
 </div>
 </section>`],
 ["السياق","sky","#271908","#463928","#2A1B08","#2C1E0E",`<section class="pg scene s6 " data-part="السياق" data-kind="sky" data-bar="#271908" data-chip="#463928" style="--top:#2A1B08;--bot:#2C1E0E;--box:rgba(28,17,4,.5);--shade:rgba(27,18,8,0.66);background:linear-gradient(180deg,#2A1B08 0%,#41290F 30%,#74471A 56%,#B0702A 80%,#EEB35C 99.2%,var(--bot) 0)">
@@ -88,6 +92,7 @@ surahPages(103,[
 <p class="r " style="--i:1">لمّا اشتدّ أذى المشركين على المسلمين في مكة، شكا خبّاب رضي الله عنه وأصحابه إلى النبي ﷺ وهو في ظل الكعبة، وقالوا: ألا تدعو الله لنا؟</p>
 <p class="r " style="--i:2">فصبّرهم بأن المؤمن ممن قبلهم كان يُشقّ بالمنشار، فلا يترك دينه. وبشّرهم بأن الله سيُتمّ هذا الدين، حتى يسير الراكب من صنعاء إلى حضرموت لا يخاف إلا الله:</p>
 <div class="r hd " style="--i:3"><p class="m">«وَلَكِنَّكُمْ تَسْتَعْجِلُونَ»</p><p class="ref">صحيح البخاري ٣٦١٢</p></div>
+<p class="r src" style="--i:4">صحيح البخاري ٣٨٥٢</p>
 </div>
 </section>`],
 ["السياق","sky","#271908","#463928","#2A1B08","#2C1E0E",`<section class="pg scene s7  dim" data-part="السياق" data-kind="sky" data-bar="#271908" data-chip="#463928" style="--top:#2A1B08;--bot:#2C1E0E;--box:rgba(28,17,4,.5);--shade:rgba(27,18,8,0.66);--dim:0.5;background:linear-gradient(180deg,#2A1B08 0%,#5E451C 30%,#A88039 56%,#DFBB6C 80%,#FFF3CC 99.2%,var(--bot) 0)">
@@ -99,6 +104,7 @@ surahPages(103,[
 <p class="r " style="--i:1">وضرب النبي ﷺ مثلًا لأمته وللأمم قبلها، بعمّال عمل بعضهم إلى الظهر بقيراط من الأجر، وعمل بعضهم إلى العصر بقيراط، ثم قال:</p>
 <div class="r hd " style="--i:2"><p class="m">«ثُمَّ أَنْتُمْ تَعْمَلُونَ مِنَ الْعَصْرِ إِلَى الْمَغْرِبِ بِقِيرَاطَيْنِ قِيرَاطَيْنِ»</p><p class="ref">صحيح البخاري ٥٠٢١</p></div>
 <p class="r " style="--i:3">فوقتنا أقصر، وأجرنا ضعف أجرهم، فضلًا من الله علينا.</p>
+<p class="r src" style="--i:4">صحيح البخاري ٢٢٦٨</p>
 </div>
 </section>`],
 ["السياق","sky","#271908","#463928","#2A1B08","#2C1E0E",`<section class="pg scene s8 last" data-part="السياق" data-kind="sky" data-bar="#271908" data-chip="#463928" style="--top:#2A1B08;--bot:#2C1E0E;--box:rgba(28,17,4,.5);--shade:rgba(27,18,8,0.66);background:linear-gradient(180deg,#2A1B08 0%,#63390F 30%,#B2661A 56%,#EE9634 80%,#FFD688 99.2%,var(--bot) 0)">
@@ -122,7 +128,7 @@ surahPages(103,[
 <div class="psg c2"><p class="q">إِلَّا ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّـٰلِحَٰتِ وَتَوَاصَوۡاْ بِٱلۡحَقِّ وَتَوَاصَوۡاْ بِٱلصَّبۡرِ <span class="ink2">۝٣</span></p><b class="mk">الربح</b></div>
 </div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c1 snug" data-part="التفسير" data-kind="taf" style="--k:0.98;--kv:1">
+["التفسير","taf","","","","",`<section class="pg taf c1 snug" data-part="التفسير" data-kind="taf" style="--k:0.94;--kv:1">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path"><b class="c1 on">الخسارة</b><b class="ink2">الربح</b></div>
 <h2>الإنسان في خسارة</h2>
@@ -134,7 +140,7 @@ surahPages(103,[
 <div class="w c1" data-w="2"><p class="q">لَفِي خُسۡرٍ</p><p class="means">في خسارة ونقصان</p></div>
 </div>
 <p class="care"><b>انتبه:</b> «العصر» هنا هو الزمن كله عند أكثر المفسرين، وليس وقت الصلاة المعروف.</p>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>أقسم الله بالزمن على أن كل إنسان في خسارة، لأن عمره يمضي ولا يعود.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>أقسم الله بالزمن على أن كل إنسان في خسارة، لأن عمره يمضي ولا يعود. <span class="src">ابن القيم، والبغوي، والرازي</span></p></div>
 <div class="extra"><p>وفي الزمن تقع أعمال الناس كلها، من خير وشر، ولهذا أقسم الله به. <span class="src">ابن كثير، والسعدي</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c2 snug" data-part="التفسير" data-kind="taf" style="--k:1.01;--kv:1">
@@ -177,9 +183,9 @@ surahPages(103,[
 </section>`],
 ["العبرة","book","","","","",`<section class="pg book" data-part="العبرة" data-kind="book">
 <div class="head"><p><span>السورة</span> <b>العصر</b></p><p><span>التاريخ</span> <b class="today"></b></p></div>
-<div class="jot"><p class="side ink1">الوقت</p><p class="hand"><span class="ln" style="--i:0"><span>كل يوم يمضي ينقص من عمرك،</span></span><span class="ln" style="--i:1"><span><mark class="m1">فاعمل فيه ما يبقى لك عند الله.</mark></span></span></p></div>
-<div class="jot"><p class="side ink2">نفسك</p><p class="hand"><span class="ln" style="--i:2"><span>ابدأ بنفسك قبل غيرك،</span></span><span class="ln" style="--i:3"><span><mark class="m2">فقوِّ إيمانك، واعمل به.</mark></span></span></p></div>
-<div class="jot"><p class="side ink2">الحق</p><p class="hand"><span class="ln" style="--i:4"><span>إذا رأيت صاحبك على خطأ،</span></span><span class="ln" style="--i:5"><span><mark class="m2">فانصحه برفق، بينك وبينه.</mark></span></span></p></div>
-<div class="jot"><p class="side ink2">الصبر</p><p class="hand"><span class="ln" style="--i:6"><span>وإذا رأيت من يحمل همًّا ثقيلًا،</span></span><span class="ln" style="--i:7"><span><mark class="m2">فقل له كلمة تصبّره.</mark></span></span></p></div>
-<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>إذا لقيت اليوم من تحب، فاقرأ عليه سورة العصر قبل أن تفترقا.</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
+<div class="jot"><p class="side ink1">الوقت</p><p class="hand"><span class="ln" style="--i:0"><span>كل يوم يمضي ينقص من عمرك،</span></span><span class="ln" style="--i:1"><span><mark class="m1">فاعمل فيه ما يبقى لك عند الله.</mark></span></span></p><p class="src">الآيتان ١ و٢، والرازي</p></div>
+<div class="jot"><p class="side ink2">نفسك</p><p class="hand"><span class="ln" style="--i:2"><span>ابدأ بنفسك قبل غيرك،</span></span><span class="ln" style="--i:3"><span><mark class="m2">فقوِّ إيمانك، واعمل به.</mark></span></span></p><p class="src">الآية ٣، والسعدي</p></div>
+<div class="jot"><p class="side ink2">الحق</p><p class="hand"><span class="ln" style="--i:4"><span>إذا رأيت صاحبك على خطأ،</span></span><span class="ln" style="--i:5"><span><mark class="m2">فانصحه برفق، بينك وبينه.</mark></span></span></p><p class="src">الآية ٣، وابن عثيمين، ومسلم ٢٥٩٤</p></div>
+<div class="jot"><p class="side ink2">الصبر</p><p class="hand"><span class="ln" style="--i:6"><span>وإذا رأيت من يحمل همًّا ثقيلًا،</span></span><span class="ln" style="--i:7"><span><mark class="m2">فقل له كلمة تصبّره.</mark></span></span></p><p class="src">الآية ٣، وابن عثيمين</p></div>
+<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>إذا لقيت اليوم من تحب، فاقرأ عليه سورة العصر قبل أن تفترقا.</p><p class="src">الأوسط للطبراني ٥١٢٤، صحّح الألباني إسناده</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
 </section>`]])

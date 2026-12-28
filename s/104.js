@@ -17,6 +17,7 @@ surahPages(104,[
 <p>آياتها ٩</p>
 <p>رقم ١٠٤ في المصحف</p>
 </div>
+<p class="src">المختصر، والسعدي، وابن كثير</p>
 </section>`],
 ["السياق","sky","#151419","#343339","#16151B","#1D1B21",`<section class="pg scene s1 " data-part="السياق" data-kind="sky" data-bar="#151419" data-chip="#343339" style="--top:#16151B;--bot:#1D1B21;--box:rgba(10,9,13,.5);--shade:rgba(17,16,20,0.66);background:linear-gradient(180deg,#16151B 0%,#322F3A 30%,#664E57 56%,#B97256 80%,#F5C596 99.2%,var(--bot) 0)">
 <div class="next-sky" style="background:linear-gradient(180deg,#16151B 0%,#35323C 30%,#6E5A5E 56%,#BC8868 80%,#F2D0A6 99.2%,var(--bot) 0)"></div>
@@ -55,6 +56,7 @@ surahPages(104,[
 <p class="q r " style="--i:3">يَحۡسَبُ أَنَّ مَالَهُۥٓ أَخۡلَدَهُۥ</p>
 <p class="r " style="--i:4">تتوعّد من يعيب الناس ويسخر منهم، قد شغله جمع المال وعدّه، حتى ظن أنه لن يموت.</p>
 <p class="r fine" style="--i:5">وذُكرت أسماء فيمن نزلت فيه، منها أمية. والصحيح أنها عامة في كل من كانت هذه صفته. <span class="ref">الطبري</span></p>
+<p class="r src" style="--i:6">البغوي</p>
 </div>
 </section>`],
 ["السياق","sky","#151419","#343339","#16151B","#1D1B21",`<section class="pg scene s4 " data-part="السياق" data-kind="sky" data-bar="#151419" data-chip="#343339" style="--top:#16151B;--bot:#1D1B21;--box:rgba(10,9,13,.5);--shade:rgba(17,16,20,0.66);background:linear-gradient(180deg,#16151B 0%,#2D2931 30%,#564247 56%,#9A6A4C 80%,#DDA871 99.2%,var(--bot) 0)">
@@ -67,6 +69,7 @@ surahPages(104,[
 <p class="r " style="--i:2">فلما كان يوم بدر، ألحّ عليه أبو جهل أن يخرج معهم، حتى قال:</p>
 <div class="r hd " style="--i:3"><p class="m">«لَأَشْتَرِيَنَّ أَجْوَدَ بَعِيرٍ بِمَكَّةَ»</p><p class="ref">صحيح البخاري ٣٩٥٠</p></div>
 <p class="r " style="--i:4">أراد أن يشتري أسرع بعير، ليهرب عليه إذا خاف.</p>
+<p class="r src" style="--i:5">فتح الباري لابن حجر</p>
 </div>
 </section>`],
 ["السياق","sky","#151419","#343339","#16151B","#1D1B21",`<section class="pg scene s5 " data-part="السياق" data-kind="sky" data-bar="#151419" data-chip="#343339" style="--top:#16151B;--bot:#1D1B21;--box:rgba(10,9,13,.5);--shade:rgba(17,16,20,0.66);background:linear-gradient(180deg,#16151B 0%,#23242F 30%,#393B4C 56%,#5B5B70 80%,#9A8F98 99.2%,var(--bot) 0)">
@@ -80,6 +83,7 @@ surahPages(104,[
 <p class="r " style="--i:3">وكان بلال رضي الله عنه يومئذ في جيش المسلمين، فلما رأى الذي كان يعذّبه، قال:</p>
 <div class="r hd " style="--i:4"><p class="m">«لَا نَجَوْتُ إِنْ نَجَا أُمَيَّةُ»</p><p class="ref">صحيح البخاري ٢٣٠١</p></div>
 <p class="r " style="--i:5">اشترى أمية أجود بعير بمكة، لكن المال لا يشتري ساعة من العمر.</p>
+<p class="r src" style="--i:6">الآيتان ٣ و٤، وفتح الباري لابن حجر</p>
 </div>
 </section>`],
 ["السياق","sky","#151419","#343339","#16151B","#1D1B21",`<section class="pg scene s6 " data-part="السياق" data-kind="sky" data-bar="#151419" data-chip="#343339" style="--top:#16151B;--bot:#1D1B21;--box:rgba(10,9,13,.5);--shade:rgba(17,16,20,0.66);background:linear-gradient(180deg,#16151B 0%,#393439 30%,#775F5A 56%,#BC8A66 80%,#EFCB9C 99.2%,var(--bot) 0)">
@@ -93,6 +97,7 @@ surahPages(104,[
 <p class="q r " style="--i:2">نَارُ ٱللَّهِ ٱلۡمُوقَدَةُ <span class="g">۝٦</span><br>ٱلَّتِي تَطَّلِعُ عَلَى ٱلۡأَفۡـِٔدَةِ</p>
 <p class="r " style="--i:3">يبلغ ألمها القلوب، وأبوابها مغلقة عليهم بأعمدة طويلة:</p>
 <p class="q r " style="--i:4">إِنَّهَا عَلَيۡهِم مُّؤۡصَدَةࣱ <span class="g">۝٨</span><br>فِي عَمَدࣲ مُّمَدَّدَةِۭ</p>
+<p class="r src" style="--i:6">التفسير الميسر، والمختصر، والبغوي</p>
 </div>
 </section>`],
 ["السياق","sky","#151419","#343339","#16151B","#1D1B21",`<section class="pg scene s7 " data-part="السياق" data-kind="sky" data-bar="#151419" data-chip="#343339" style="--top:#16151B;--bot:#1D1B21;--box:rgba(10,9,13,.5);--shade:rgba(17,16,20,0.66);background:linear-gradient(180deg,#16151B 0%,#2E1C1D 30%,#5C261E 56%,#A33E20 80%,#EE8538 99.2%,var(--bot) 0)">
@@ -105,6 +110,7 @@ surahPages(104,[
 <div class="r hd " style="--i:2"><p class="m">«لَقَدْ قُلْتِ كَلِمَةً لَوْ مُزِجَتْ بِمَاءِ الْبَحْرِ لَمَزَجَتْهُ»</p><p class="ref">سنن أبي داود ٤٨٧٥، صحّحه الألباني</p></div>
 <p class="r " style="--i:3">أي لو خُلطت بماء البحر على كثرته، لغيّرته.</p>
 <p class="r " style="--i:4">فإذا كانت هذه كلمة واحدة، فكيف بمن اعتاد السخرية من الناس؟</p>
+<p class="r src" style="--i:5">ابن عاشور، وشرح رياض الصالحين لابن عثيمين</p>
 </div>
 </section>`],
 ["السياق","sky","#151419","#343339","#16151B","#1D1B21",`<section class="pg scene s8 last" data-part="السياق" data-kind="sky" data-bar="#151419" data-chip="#343339" style="--top:#16151B;--bot:#1D1B21;--box:rgba(10,9,13,.5);--shade:rgba(17,16,20,0.66);background:linear-gradient(180deg,#16151B 0%,#2A3037 30%,#4B5B65 56%,#82949A 80%,#D2CEC0 99.2%,var(--bot) 0)">
@@ -129,7 +135,7 @@ surahPages(104,[
 <div class="psg c2 wq"><p class="q">كَلَّاۖ لَيُنۢبَذَنَّ فِي ٱلۡحُطَمَةِ <span class="ink2">۝٤</span> وَمَآ أَدۡرَىٰكَ مَا ٱلۡحُطَمَةُ <span class="ink2">۝٥</span> نَارُ ٱللَّهِ ٱلۡمُوقَدَةُ <span class="ink2">۝٦</span> ٱلَّتِي تَطَّلِعُ عَلَى ٱلۡأَفۡـِٔدَةِ <span class="ink2">۝٧</span> إِنَّهَا عَلَيۡهِم مُّؤۡصَدَةࣱ <span class="ink2">۝٨</span> فِي عَمَدࣲ مُّمَدَّدَةِۭ <span class="ink2">۝٩</span></p><b class="mk">الحطمة</b></div>
 </div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c1 " data-part="التفسير" data-kind="taf" style="--k:1.13;--kv:1">
+["التفسير","taf","","","","",`<section class="pg taf c1 " data-part="التفسير" data-kind="taf" style="--k:1.03;--kv:1">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path"><b class="c1 on">المغرور</b><b class="ink2">الحطمة</b></div>
 <h2>يعيب الناس ويسخر منهم</h2>
@@ -140,10 +146,10 @@ surahPages(104,[
 <div class="w c1" data-w="2"><p class="q">لُّمَزَةٍ</p><p class="means">من يعيبهم بلسانه</p></div>
 </div>
 <p class="care"><b>انتبه:</b> هذا الوزن في اللغة لمن صار الفعل عادة له، لا لمن وقع فيه مرة.</p>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>العذاب الشديد لمن اعتاد أن يعيب الناس ويسخر منهم، بإشارة أو بكلمة.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>العذاب الشديد لمن اعتاد أن يعيب الناس ويسخر منهم، بإشارة أو بكلمة. <span class="src">التفسير الميسر، والسعدي، وابن عاشور</span></p></div>
 <div class="extra"><p><b class="ink1">*</b> وقال بعض العلماء العكس: الهمز باللسان، واللمز بالإشارة. وكلاهما محرّم. <span class="src">ابن كثير</span></p></div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c1 " data-part="التفسير" data-kind="taf" style="--k:1.07;--kv:1.18">
+["التفسير","taf","","","","",`<section class="pg taf c1 " data-part="التفسير" data-kind="taf" style="--k:1.03;--kv:1">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path"><b class="c1 on">المغرور</b><b class="ink2">الحطمة</b></div>
 <h2>غرّه ماله</h2>
@@ -154,7 +160,7 @@ surahPages(104,[
 <div class="w c1" data-w="1"><p class="q">يَحۡسَبُ</p><p class="means">يظن</p></div>
 <div class="w c1" data-w="2"><p class="q">أَخۡلَدَهُۥ</p><p class="means">يُبقيه في الدنيا لا يموت</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>لا همّ له إلا أن يجمع المال ويعدّه، ويظن أن هذا المال سيمنعه من الموت.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>لا همّ له إلا أن يجمع المال ويعدّه، ويظن أن هذا المال سيمنعه من الموت. <span class="src">المختصر، وابن عثيمين، والرازي</span></p></div>
 <div class="extra"><p>وليس العيب في المال نفسه. قال النبي ﷺ: <b class="ink1">«نِعْمَ الْمَالُ الصَّالِحُ لِلْمَرْءِ الصَّالِحِ»</b>. إنما العيب أن يغترّ به صاحبه، فيتكبّر على الناس. <span class="src">الأدب المفرد ٢٩٩، صحّحه الألباني</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c2 snug" data-part="التفسير" data-kind="taf" style="--k:0.96;--kv:1">
@@ -170,9 +176,9 @@ surahPages(104,[
 <div class="w c2" data-w="2"><p class="q">ٱلۡحُطَمَةِ</p><p class="means">نار تحطم كل ما يُلقى فيها</p></div>
 <div class="w c2" data-w="3"><p class="q">ٱلۡمُوقَدَةُ</p><p class="means">المشتعلة الشديدة اللهب</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>لن يُبقيه ماله كما ظن، بل سيُرمى في نار تحطم كل ما يُلقى فيها. ولا يقدر أحد أن يتصوّر شدتها.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>لن يُبقيه ماله كما ظن، بل سيُرمى في نار تحطم كل ما يُلقى فيها. ولا يقدر أحد أن يتصوّر شدتها. <span class="src">التفسير الميسر، وابن عاشور</span></p></div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c2 snug" data-part="التفسير" data-kind="taf" style="--k:0.98;--kv:1">
+["التفسير","taf","","","","",`<section class="pg taf c2 snug" data-part="التفسير" data-kind="taf" style="--k:0.97;--kv:1">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path"><b class="ink1">المغرور</b><b class="c2 on">الحطمة</b></div>
 <h2>مغلقة عليهم</h2>
@@ -185,7 +191,7 @@ surahPages(104,[
 <div class="w c2" data-w="2"><p class="q">عَمَدࣲ</p><p class="means">أعمدة</p></div>
 <div class="w c2" data-w="3"><p class="q">مُّمَدَّدَةِۭ</p><p class="means">طويلة</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>تنفذ هذه النار من أجسامهم إلى قلوبهم، وهي مغلقة عليهم بأعمدة طويلة، فلا يخرجون منها. نسأل الله العافية.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>تنفذ هذه النار من أجسامهم إلى قلوبهم، وهي مغلقة عليهم بأعمدة طويلة، فلا يخرجون منها. نسأل الله العافية. <span class="src">المختصر، والسعدي، والبغوي</span></p></div>
 </section>`],
 ["الإعجاز","gem","","","","",`<section class="pg gem" data-part="الإعجاز" data-kind="gem">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
@@ -215,9 +221,9 @@ surahPages(104,[
 </section>`],
 ["العبرة","book","","","","",`<section class="pg book" data-part="العبرة" data-kind="book">
 <div class="head"><p><span>السورة</span> <b>الهمزة</b></p><p><span>التاريخ</span> <b class="today"></b></p></div>
-<div class="jot"><p class="side ink1">اللسان</p><p class="hand"><span class="ln" style="--i:0"><span>إذا هممت أن تعيب هيئة أحد،</span></span><span class="ln" style="--i:1"><span><mark class="m1">فاسكت، فإن الكلمة تجرح.</mark></span></span></p></div>
-<div class="jot"><p class="side ink1">الإشارة</p><p class="hand"><span class="ln" style="--i:2"><span>الغمز وتقليد الناس سخرية</span></span><span class="ln" style="--i:3"><span><mark class="m1">يُكتبان عليك كالكلام.</mark></span></span></p></div>
-<div class="jot"><p class="side ink1">المال</p><p class="hand"><span class="ln" style="--i:4"><span>لن يزيد المال في عمرك يومًا،</span></span><span class="ln" style="--i:5"><span><mark class="m1">فاجعله في يدك لا في قلبك.</mark></span></span></p></div>
-<div class="jot"><p class="side ink2">القلب</p><p class="hand"><span class="ln" style="--i:6"><span>أصل السخرية كِبر في القلب،</span></span><span class="ln" style="--i:7"><span><mark class="m2">فطهّر قلبك منه.</mark></span></span></p></div>
-<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>تذكّر إنسانًا سخرت منه، فاعتذر إليه، أو ادعُ له بخير.</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
+<div class="jot"><p class="side ink1">اللسان</p><p class="hand"><span class="ln" style="--i:0"><span>إذا هممت أن تعيب هيئة أحد،</span></span><span class="ln" style="--i:1"><span><mark class="m1">فاسكت، فإن الكلمة تجرح.</mark></span></span></p><p class="src">الآية ١، وابن عاشور، والبخاري ٦٠١٨</p></div>
+<div class="jot"><p class="side ink1">الإشارة</p><p class="hand"><span class="ln" style="--i:2"><span>الغمز وتقليد الناس سخرية</span></span><span class="ln" style="--i:3"><span><mark class="m1">يُكتبان عليك كالكلام.</mark></span></span></p><p class="src">الآية ١، والرازي</p></div>
+<div class="jot"><p class="side ink1">المال</p><p class="hand"><span class="ln" style="--i:4"><span>لن يزيد المال في عمرك يومًا،</span></span><span class="ln" style="--i:5"><span><mark class="m1">فاجعله في يدك لا في قلبك.</mark></span></span></p><p class="src">الآية ٣، والسعدي، وابن عثيمين</p></div>
+<div class="jot"><p class="side ink2">القلب</p><p class="hand"><span class="ln" style="--i:6"><span>أصل السخرية كِبر في القلب،</span></span><span class="ln" style="--i:7"><span><mark class="m2">فطهّر قلبك منه.</mark></span></span></p><p class="src">الآية ٧، والرازي، ومسلم ٩١</p></div>
+<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>تذكّر إنسانًا سخرت منه، فاعتذر إليه، أو ادعُ له بخير.</p><p class="src">صحيح البخاري ٢٤٤٩، وابن القيم</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
 </section>`]])

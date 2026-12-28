@@ -17,6 +17,7 @@ surahPages(110,[
 <p>آياتها ٣</p>
 <p>رقم ١١٠ في المصحف</p>
 </div>
+<p class="src">السعدي، وصحيح مسلم ٤٨٤، وابن كثير</p>
 </section>`],
 ["السياق","sky","#0A213E","#2B405B","#0B2342","#102A44",`<section class="pg scene s1 " data-part="السياق" data-kind="sky" data-bar="#0A213E" data-chip="#2B405B" style="--top:#0B2342;--bot:#102A44;--box:rgba(5,20,42,.46);--shade:rgba(9,26,42,0.66);background:linear-gradient(180deg,#0B2342 0%,#14497A 30%,#276F9B 56%,#8CC7DC 80%,#FFF1C2 99.2%,var(--bot) 0)">
 <div class="next-sky" style="background:linear-gradient(180deg,#0B2342 0%,#113C69 30%,#1E5D8A 56%,#4A8DAF 80%,#98BFCB 99.2%,var(--bot) 0)"></div>
@@ -28,6 +29,7 @@ surahPages(110,[
 <p class="r " style="--i:2">وكان ﷺ يحبها حبًّا شديدًا، فقال لها:</p>
 <div class="r hd " style="--i:3"><p class="m">«مَا أَطْيَبَكِ مِنْ بَلَدٍ وَأَحَبَّكِ إِلَيَّ، وَلَوْلَا أَنَّ قَوْمِي أَخْرَجُونِي مِنْكِ مَا سَكَنْتُ غَيْرَكِ»</p><p class="ref">سنن الترمذي ٣٩٢٦، صحّحه الألباني</p></div>
 <p class="r " style="--i:4">ثم مضت السنون وهو في المدينة، ومكة في يد قريش.</p>
+<p class="r src" style="--i:5">زاد المعاد لابن القيم، وصحيح البخاري ٣٩٠٢</p>
 </div>
 </section>`],
 ["السياق","sky","#0A213E","#2B405B","#0B2342","#102A44",`<section class="pg scene s2 " data-part="السياق" data-kind="sky" data-bar="#0A213E" data-chip="#2B405B" style="--top:#0B2342;--bot:#102A44;--box:rgba(5,20,42,.46);--shade:rgba(9,26,42,0.66);background:linear-gradient(180deg,#0B2342 0%,#113C69 30%,#1E5D8A 56%,#4A8DAF 80%,#98BFCB 99.2%,var(--bot) 0)">
@@ -63,6 +65,7 @@ surahPages(110,[
 <div class="r hd " style="--i:2"><p class="m">«جَاءَ الْحَقُّ وَزَهَقَ الْبَاطِلُ»</p><p class="ref">صحيح البخاري ٤٢٨٧</p></div>
 <p class="r " style="--i:3">أي ذهب الباطل وزال. وعاد البيت الحرام لعبادة الله وحده، كما بناه إبراهيم عليه السلام.</p>
 <p class="r " style="--i:4">وهكذا رجع ﷺ منصورًا إلى البلد الذي أخرجه منه قومه.</p>
+<p class="r src" style="--i:5">الحج ٢٦، وابن عثيمين</p>
 </div>
 </section>`],
 ["السياق","sky","#0A213E","#2B405B","#0B2342","#102A44",`<section class="pg scene s5 " data-part="السياق" data-kind="sky" data-bar="#0A213E" data-chip="#2B405B" style="--top:#0B2342;--bot:#102A44;--box:rgba(5,20,42,.46);--shade:rgba(9,26,42,0.66);background:linear-gradient(180deg,#0B2342 0%,#134474 30%,#26709B 56%,#7FBDD4 80%,#FBE9BC 99.2%,var(--bot) 0)">
@@ -76,6 +79,7 @@ surahPages(110,[
 <p class="r " style="--i:3">أسرع كل قوم إلى الإسلام جماعات، بعد أن كان الرجل يُسلم وحده، وربما أخفى إسلامه.</p>
 <p class="r " style="--i:4">وفي هذا نزلت سورة النصر. قال ابن عباس رضي الله عنهما إنها آخر سورة نزلت كاملة. <span class="ref">صحيح مسلم ٣٠٢٤</span></p>
 <p class="r fine" style="--i:5">والفتح المذكور فيها هو فتح مكة. <span class="ref">ابن كثير</span></p>
+<p class="r src" style="--i:6">ابن عثيمين</p>
 </div>
 </section>`],
 ["السياق","sky","#0A213E","#2B405B","#0B2342","#102A44",`<section class="pg scene s6 " data-part="السياق" data-kind="sky" data-bar="#0A213E" data-chip="#2B405B" style="--top:#0B2342;--bot:#102A44;--box:rgba(5,20,42,.46);--shade:rgba(9,26,42,0.66);background:linear-gradient(180deg,#0B2342 0%,#164D80 30%,#28739F 56%,#96CDDF 80%,#FFF0C0 99.2%,var(--bot) 0)">
@@ -111,7 +115,7 @@ surahPages(110,[
 <div class="psg c2 wq"><p class="q">فَسَبِّحۡ بِحَمۡدِ رَبِّكَ وَٱسۡتَغۡفِرۡهُۚ إِنَّهُۥ كَانَ تَوَّابَۢا <span class="ink2">۝٣</span></p><b class="mk">الأمر</b></div>
 </div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c1 snug" data-part="التفسير" data-kind="taf" style="--k:0.95;--kv:0.86">
+["التفسير","taf","","","","",`<section class="pg taf c1 snug" data-part="التفسير" data-kind="taf" style="--k:0.94;--kv:0.86">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path"><b class="c1 on">العلامة</b><b class="ink2">الأمر</b></div>
 <h2>العلامة</h2>
@@ -123,7 +127,7 @@ surahPages(110,[
 <div class="w c1" data-w="2"><p class="q">فِي دِينِ ٱللَّهِ</p><p class="means">في الإسلام</p></div>
 <div class="w c1" data-w="3"><p class="q">أَفۡوَاجࣰا</p><p class="means">جماعات بعد جماعات</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>إذا نصرك الله على قريش، وفُتحت لك مكة، ورأيت الناس يدخلون في الإسلام جماعات، فتلك علامة على أن ما بُعثت به قد قارب تمامه.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>إذا نصرك الله على قريش، وفُتحت لك مكة، ورأيت الناس يدخلون في الإسلام جماعات، فتلك علامة على أن ما بُعثت به قد قارب تمامه. <span class="src">التفسير الميسر، والمختصر</span></p></div>
 <div class="extra"><p>وأقبلت القبائل على النبي ﷺ في المدينة من كل ناحية، حتى سُمّيت السنة التاسعة عام الوفود. <span class="src">ابن عثيمين</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c2 snug" data-part="التفسير" data-kind="taf" style="--k:0.97;--kv:0.95">
@@ -137,7 +141,7 @@ surahPages(110,[
 <div class="w c2" data-w="2"><p class="q">وَٱسۡتَغۡفِرۡهُ</p><p class="means">اطلب منه المغفرة</p></div>
 <div class="w c2" data-w="3"><p class="q">تَوَّابَۢا</p><p class="means">كثير القبول لتوبة عباده</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>فسبّح ربك واحمده شكرًا على هذا النصر، واستغفره، وتهيّأ للقائه. إنه سبحانه كثير القبول لتوبة عباده.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>فسبّح ربك واحمده شكرًا على هذا النصر، واستغفره، وتهيّأ للقائه. إنه سبحانه كثير القبول لتوبة عباده. <span class="src">التفسير الميسر، والمختصر، والرازي</span></p></div>
 <div class="extra"><p>وفي هذا تعليم للأمة كلها: يُشكر النصر بالتسبيح والاستغفار، لا بالتفاخر.</p></div>
 </section>`],
 ["الإعجاز","gem","","","","",`<section class="pg gem" data-part="الإعجاز" data-kind="gem">
@@ -167,9 +171,9 @@ surahPages(110,[
 </section>`],
 ["العبرة","book","","","","",`<section class="pg book" data-part="العبرة" data-kind="book">
 <div class="head"><p><span>السورة</span> <b>النصر</b></p><p><span>التاريخ</span> <b class="today"></b></p></div>
-<div class="jot"><p class="side ink1">النصر</p><p class="hand"><span class="ln" style="--i:0"><span>إذا نجحت فلا تُعجب بنفسك،</span></span><span class="ln" style="--i:1"><span><mark class="m1">فالتوفيق من عند الله.</mark></span></span></p></div>
-<div class="jot"><p class="side ink1">أفواجًا</p><p class="hand"><span class="ln" style="--i:2"><span>أسلموا أول الأمر فردًا بعد فرد،</span></span><span class="ln" style="--i:3"><span><mark class="m1">ثم جاؤوا أفواجًا. فاصبر.</mark></span></span></p></div>
-<div class="jot"><p class="side ink2">سبّح</p><p class="hand"><span class="ln" style="--i:4"><span>من الناس من يتكبّر إذا انتصر،</span></span><span class="ln" style="--i:5"><span><mark class="m2">أما المؤمن فيسبّح ويحمد ربه.</mark></span></span></p></div>
-<div class="jot"><p class="side ink2">استغفر</p><p class="hand"><span class="ln" style="--i:6"><span>إذا أتممت عملًا صالحًا فاستغفر،</span></span><span class="ln" style="--i:7"><span><mark class="m2">فلعلك قصّرت في شيء منه.</mark></span></span></p></div>
-<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>قل في سجودك: سبحانك اللهم ربنا وبحمدك، اللهم اغفر لي.</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
+<div class="jot"><p class="side ink1">النصر</p><p class="hand"><span class="ln" style="--i:0"><span>إذا نجحت فلا تُعجب بنفسك،</span></span><span class="ln" style="--i:1"><span><mark class="m1">فالتوفيق من عند الله.</mark></span></span></p><p class="src">الآية ١، وهود ٨٨، والرازي، والقرطبي</p></div>
+<div class="jot"><p class="side ink1">أفواجًا</p><p class="hand"><span class="ln" style="--i:2"><span>أسلموا أول الأمر فردًا بعد فرد،</span></span><span class="ln" style="--i:3"><span><mark class="m1">ثم جاؤوا أفواجًا. فاصبر.</mark></span></span></p><p class="src">الآية ٢، والروم ٦٠، وابن عثيمين</p></div>
+<div class="jot"><p class="side ink2">سبّح</p><p class="hand"><span class="ln" style="--i:4"><span>من الناس من يتكبّر إذا انتصر،</span></span><span class="ln" style="--i:5"><span><mark class="m2">أما المؤمن فيسبّح ويحمد ربه.</mark></span></span></p><p class="src">الآية ٣، والسعدي</p></div>
+<div class="jot"><p class="side ink2">استغفر</p><p class="hand"><span class="ln" style="--i:6"><span>إذا أتممت عملًا صالحًا فاستغفر،</span></span><span class="ln" style="--i:7"><span><mark class="m2">فلعلك قصّرت في شيء منه.</mark></span></span></p><p class="src">الآية ٣، والسعدي، والرازي</p></div>
+<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>قل في سجودك: سبحانك اللهم ربنا وبحمدك، اللهم اغفر لي.</p><p class="src">الآية ٣، وصحيح مسلم ٤٨٤</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
 </section>`]])

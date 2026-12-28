@@ -1,4 +1,6 @@
 // سورة الكهف: خاتمة السورة، الآيات 99 إلى 110
+// الغلاف: التفسير الميسر، والمختصر
+// السياق: السعدي
 // التفسير ٩٩: التفسير الميسر، وابن كثير، والسعدي
 // التفسير ١٠٠-١٠١: التفسير الميسر، والسعدي
 // التفسير ١٠٢: السعدي، والتفسير الميسر
@@ -19,6 +21,7 @@ surahPages("18_11",[
 <div class="facts">
 <p>الآيات ٩٩ إلى ١١٠</p>
 </div>
+<p class="src">التفسير الميسر، والمختصر</p>
 </section>`],
 ["السياق","sky","#121B27","#323A46","#131D2A","#1B2624",`<section class="pg scene s1 more last" data-part="السياق" data-kind="sky" data-bar="#121B27" data-chip="#323A46" style="--top:#131D2A;--bot:#1B2624;--box:rgba(9,17,25,.52);--shade:rgba(16,23,22,0.66);background:linear-gradient(180deg,#131D2A 0%,#1A2A4A 30%,#2F4A74 56%,#6883A4 80%,#D9C7B4 99.2%,var(--bot) 0)">
 <div class="next-sky" style="background:linear-gradient(180deg,#131D2A 0%,#232F50 30%,#454F78 56%,#8F85A0 80%,#E6BE9E 99.2%,var(--bot) 0)"></div>
@@ -35,6 +38,7 @@ surahPages("18_11",[
 <p class="q r " style="--i:6">قُل لَّوۡ كَانَ ٱلۡبَحۡرُ مِدَادࣰا لِّكَلِمَٰتِ رَبِّي لَنَفِدَ ٱلۡبَحۡرُ</p>
 <p class="ref r" style="--i:6">الآية ١٠٩</p>
 <p class="r " style="--i:7">فمهما كثر علم الناس، فهو قليلٌ أمام علم الله.</p>
+<p class="r src" style="--i:8">السعدي</p>
 </div>
 </section>`],
 ["السورة","mus","","","","",`<section class="pg mus rest" data-part="السورة" data-kind="mus" style="--vq:65px">
@@ -181,9 +185,9 @@ surahPages("18_11",[
 </section>`],
 ["العبرة","book","","","","",`<section class="pg book" data-part="العبرة" data-kind="book">
 <div class="head"><p><span>السورة</span> <b>الكهف</b></p><p><span>التاريخ</span> <b class="today"></b></p></div>
-<div class="jot"><p class="side ink1">سمعا</p><p class="hand"><span class="ln" style="--i:0"><span>استمع إلى القرآن بقلبك.</span></span><span class="ln" style="--i:1"><span><mark class="m1">ولا تجعل بينك وبينه غطاء.</mark></span></span></p></div>
-<div class="jot"><p class="side ink2">سعيهم</p><p class="hand"><span class="ln" style="--i:2"><span>تعلّم ما يرضي الله قبل أن تعمل.</span></span><span class="ln" style="--i:3"><span><mark class="m2">فليس كل تعبٍ ينفع صاحبه.</mark></span></span></p></div>
-<div class="jot"><p class="side ink3">الفردوس</p><p class="hand"><span class="ln" style="--i:4"><span>إذا سألت الله الجنة، فاسأله الفردوس.</span></span><span class="ln" style="--i:5"><span><mark class="m3">فهو أعلى الجنة.</mark></span></span></p></div>
-<div class="jot"><p class="side ink4">ولا يشرك</p><p class="hand"><span class="ln" style="--i:6"><span>اعمل الخير لله، لا ليمدحك الناس.</span></span><span class="ln" style="--i:7"><span><mark class="m4">فالله لا يقبل إلا ما كان له.</mark></span></span></p></div>
-<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>اعمل خيرًا لا يعلم به إلا الله،<br>ثم اسأله الفردوس الأعلى.</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
+<div class="jot"><p class="side ink1">سمعا</p><p class="hand"><span class="ln" style="--i:0"><span>استمع إلى القرآن بقلبك.</span></span><span class="ln" style="--i:1"><span><mark class="m1">ولا تجعل بينك وبينه غطاء.</mark></span></span></p><p class="src">الآية ١٠١، والسعدي، والمختصر</p></div>
+<div class="jot"><p class="side ink2">سعيهم</p><p class="hand"><span class="ln" style="--i:2"><span>تعلّم ما يرضي الله قبل أن تعمل.</span></span><span class="ln" style="--i:3"><span><mark class="m2">فليس كل تعبٍ ينفع صاحبه.</mark></span></span></p><p class="src">الآية ١٠٤، وابن كثير، والمختصر</p></div>
+<div class="jot"><p class="side ink3">الفردوس</p><p class="hand"><span class="ln" style="--i:4"><span>إذا سألت الله الجنة، فاسأله الفردوس.</span></span><span class="ln" style="--i:5"><span><mark class="m3">فهو أعلى الجنة.</mark></span></span></p><p class="src">الآية ١٠٧، والبخاري ٢٧٩٠</p></div>
+<div class="jot"><p class="side ink4">ولا يشرك</p><p class="hand"><span class="ln" style="--i:6"><span>اعمل الخير لله، لا ليمدحك الناس.</span></span><span class="ln" style="--i:7"><span><mark class="m4">فالله لا يقبل إلا ما كان له.</mark></span></span></p><p class="src">الآية ١١٠، والسعدي، ومسلم ٢٩٨٥</p></div>
+<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>اعمل خيرًا لا يعلم به إلا الله،<br>ثم اسأله الفردوس الأعلى.</p><p class="src">الآية ١١٠، وصحيح البخاري ٦٦٠ و٢٧٩٠</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
 </section>`]])

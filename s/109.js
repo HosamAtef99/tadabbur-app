@@ -19,6 +19,7 @@ surahPages(109,[
 <p>آياتها ٦</p>
 <p>رقم ١٠٩ في المصحف</p>
 </div>
+<p class="src">ابن كثير، والسعدي</p>
 </section>`],
 ["السياق","sky","#270E2B","#462E49","#2A0F2E","#33162F",`<section class="pg scene s1  dim" data-part="السياق" data-kind="sky" data-bar="#270E2B" data-chip="#462E49" style="--top:#2A0F2E;--bot:#33162F;--box:rgba(30,6,30,.5);--shade:rgba(31,13,29,0.66);background:linear-gradient(180deg,#2A0F2E 0%,#5A2350 30%,#983C66 56%,#DE7F70 80%,#FFE2C0 99.2%,var(--bot) 0)">
 <div class="next-sky" style="background:linear-gradient(180deg,#2A0F2E 0%,#672852 30%,#AC4A64 56%,#EE9A6E 80%,#FFEBC4 99.2%,var(--bot) 0)"></div>
@@ -41,6 +42,7 @@ surahPages(109,[
 <p class="r " style="--i:1">فلما رأوا ثباته، جاءه بعض كبرائهم يعرضون عليه أن يعبد آلهتهم سنة، ويعبدوا إلهه سنة. <span class="ref">تفسير الطبري وابن كثير</span></p>
 <p class="r " style="--i:2">كان ظاهر العرض صلحًا بين الفريقين. أما حقيقته فهي أن يُعبد مع الله غيره، وهذا ما بُعث ﷺ ليهدمه.</p>
 <p class="r fine" style="--i:3">هذه الروايات في أسانيدها ضعف، لكن يقوّي بعضها بعضًا، ومعناها موافق للقرآن.</p>
+<p class="r src" style="--i:4">الإسلام سؤال وجواب ١٣٢٠٩٩</p>
 </div>
 </section>`],
 ["السياق","sky","#270E2B","#462E49","#2A0F2E","#33162F",`<section class="pg scene s3 " data-part="السياق" data-kind="sky" data-bar="#270E2B" data-chip="#462E49" style="--top:#2A0F2E;--bot:#33162F;--box:rgba(30,6,30,.5);--shade:rgba(31,13,29,0.66);background:linear-gradient(180deg,#2A0F2E 0%,#4A1D47 30%,#7A335F 56%,#B25C71 80%,#E8AC92 99.2%,var(--bot) 0)">
@@ -53,6 +55,7 @@ surahPages(109,[
 <p class="q r big" style="--i:2">وَدُّواْ لَوۡ تُدۡهِنُ فَيُدۡهِنُونَ</p>
 <p class="r " style="--i:3">أي تمنّوا أن تلين لهم في دينك بعض اللين، فيلينوا لك. <span class="ref">القلم ٩</span></p>
 <p class="r " style="--i:4">أرادوا أن يلتقي التوحيد والشرك في منتصف الطريق. والحق لا يختلط بالباطل.</p>
+<p class="r src" style="--i:5">الطبري، والتفسير الميسر</p>
 </div>
 </section>`],
 ["السياق","sky","#270E2B","#462E49","#2A0F2E","#33162F",`<section class="pg scene s4 " data-part="السياق" data-kind="sky" data-bar="#270E2B" data-chip="#462E49" style="--top:#2A0F2E;--bot:#33162F;--box:rgba(30,6,30,.5);--shade:rgba(31,13,29,0.66);background:linear-gradient(180deg,#2A0F2E 0%,#3E1941 30%,#672B57 56%,#984868 80%,#C98284 99.2%,var(--bot) 0)">
@@ -65,6 +68,7 @@ surahPages(109,[
 <p class="q r big" style="--i:2">قُلۡ يَـٰٓأَيُّهَا ٱلۡكَٰفِرُونَ</p>
 <p class="q r big" style="--i:3">لَآ أَعۡبُدُ مَا تَعۡبُدُونَ</p>
 <p class="r " style="--i:4">ثم جاءت بعدها ثلاث آيات تؤكد هذا المعنى: لا هو يعبد ما عبدوا، ولا هم يعبدون الله الذي يعبده.</p>
+<p class="r src" style="--i:5">الآيات ١ إلى ٥، والسعدي، وابن كثير</p>
 </div>
 </section>`],
 ["السياق","sky","#270E2B","#462E49","#2A0F2E","#33162F",`<section class="pg scene s5 " data-part="السياق" data-kind="sky" data-bar="#270E2B" data-chip="#462E49" style="--top:#2A0F2E;--bot:#33162F;--box:rgba(30,6,30,.5);--shade:rgba(31,13,29,0.66);background:linear-gradient(180deg,#2A0F2E 0%,#3A173F 30%,#602A58 56%,#96486D 80%,#E0A08F 99.2%,var(--bot) 0)">
@@ -77,6 +81,7 @@ surahPages(109,[
 <p class="q r big" style="--i:2">لَكُمۡ دِينُكُمۡ وَلِيَ دِينِ</p>
 <p class="r " style="--i:3">لهم دينهم الذي اختاروه لأنفسهم، وله ﷺ دينه الذي أنزله الله عليه.</p>
 <p class="r fine" style="--i:4">وليس معناها أن الدينين سواء. بيّن ابن القيم أنها براءة من الشرك، لا إقرار لهم عليه.</p>
+<p class="r src" style="--i:5">الآية ٦، والمختصر، وابن القيم</p>
 </div>
 </section>`],
 ["السياق","sky","#270E2B","#462E49","#2A0F2E","#33162F",`<section class="pg scene s6 " data-part="السياق" data-kind="sky" data-bar="#270E2B" data-chip="#462E49" style="--top:#2A0F2E;--bot:#33162F;--box:rgba(30,6,30,.5);--shade:rgba(31,13,29,0.66);background:linear-gradient(180deg,#2A0F2E 0%,#58234F 30%,#96406A 56%,#DC7F75 80%,#FFDFB6 99.2%,var(--bot) 0)">
@@ -88,6 +93,7 @@ surahPages(109,[
 <p class="r " style="--i:1">ولم تكن السورة جوابًا ليوم واحد، بل ظل النبي ﷺ يقرؤها في صلاته. يقول ابن عمر رضي الله عنهما:</p>
 <div class="r hd " style="--i:2"><p class="m">«رَمَقْتُ رَسُولَ اللَّهِ ﷺ عِشْرِينَ مَرَّةً يَقْرَأُ فِي الرَّكْعَتَيْنِ بَعْدَ الْمَغْرِبِ وَفِي الرَّكْعَتَيْنِ قَبْلَ الْفَجْرِ»</p><p class="ref">سنن النسائي ٩٩٢، حسّنه الألباني</p></div>
 <p class="r " style="--i:3">أي كان ينظر إليه، فسمعه يقرأ فيهما الكافرون والإخلاص. فكان ﷺ يفتتح نهاره بالتوحيد، ويفتتح به ليله.</p>
+<p class="r src" style="--i:4">ابن القيم</p>
 </div>
 </section>`],
 ["السياق","sky","#270E2B","#462E49","#2A0F2E","#33162F",`<section class="pg scene s7 " data-part="السياق" data-kind="sky" data-bar="#270E2B" data-chip="#462E49" style="--top:#2A0F2E;--bot:#33162F;--box:rgba(30,6,30,.5);--shade:rgba(31,13,29,0.66);background:linear-gradient(180deg,#2A0F2E 0%,#432052 30%,#704079 56%,#B2728F 80%,#F6CBA8 99.2%,var(--bot) 0)">
@@ -99,6 +105,7 @@ surahPages(109,[
 <p class="r " style="--i:1">وفي حجة الوداع، طاف النبي ﷺ بالكعبة، ثم صلّى ركعتين عند مقام إبراهيم، فقرأ فيهما الكافرون والإخلاص. <span class="ref">صحيح مسلم ١٢١٨</span></p>
 <p class="r " style="--i:2">قرأها عند الكعبة، حيث كانت قريش تريده يومًا أن يعبد أصنامها.</p>
 <p class="r end" style="--i:3">فذهبت الأصنام، وبقي التوحيد.</p>
+<p class="r src" style="--i:4">ابن عاشور، وصحيح البخاري ٤٢٨٧</p>
 </div>
 </section>`],
 ["السياق","sky","#270E2B","#462E49","#2A0F2E","#33162F",`<section class="pg scene s8 last" data-part="السياق" data-kind="sky" data-bar="#270E2B" data-chip="#462E49" style="--top:#2A0F2E;--bot:#33162F;--box:rgba(30,6,30,.5);--shade:rgba(31,13,29,0.66);background:linear-gradient(180deg,#2A0F2E 0%,#5C2A55 30%,#A2526E 56%,#E9A183 80%,#FFEDCB 99.2%,var(--bot) 0)">
@@ -111,6 +118,7 @@ surahPages(109,[
 <div class="r hd " style="--i:2"><p class="m">«اقْرَأْ: قُلْ يَا أَيُّهَا الْكَافِرُونَ، ثُمَّ نَمْ عَلَى خَاتِمَتِهَا، فَإِنَّهَا بَرَاءَةٌ مِنَ الشِّرْكِ»</p><p class="ref">سنن أبي داود ٥٠٥٥، صحّحه الألباني</p></div>
 <p class="r " style="--i:3">فتختم بها يومك، ثم تنام على التوحيد.</p>
 <p class="r " style="--i:4">نزلت جوابًا لقريش، ثم صارت آيات ينام عليها المؤمن كل ليلة.</p>
+<p class="r src" style="--i:5">سنن الترمذي ٣٤٠٣، صحّحه الألباني</p>
 </div>
 </section>`],
 ["فضل السورة","fad","","","","",`<section class="pg fad" data-part="فضل السورة" data-kind="fad" style="--k:1.03">
@@ -132,7 +140,7 @@ surahPages(109,[
 <div class="psg c3"><p class="q">لَكُمۡ دِينُكُمۡ وَلِيَ دِينِ <span class="ink3">۝٦</span></p><b class="mk">الفصل</b></div>
 </div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c1 snug" data-part="التفسير" data-kind="taf" style="--k:0.99;--kv:1">
+["التفسير","taf","","","","",`<section class="pg taf c1 snug" data-part="التفسير" data-kind="taf" style="--k:0.97;--kv:0.86">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path"><b class="c1 on">قل لهم</b><b class="c2 on">الرفض</b><b class="ink3">الفصل</b></div>
 <h2>لا أعبد ما تعبدون</h2>
@@ -145,7 +153,7 @@ surahPages(109,[
 <div class="w c2" data-w="2"><p class="q">مَآ أَعۡبُدُ</p><p class="means">الله وحده</p></div>
 </div>
 <p class="care"><b>انتبه:</b> كانوا يعبدون الله، ويعبدون معه الأصنام. والعبادة التي يخالطها الشرك لا تُسمّى عبادة.</p>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>قل لهم: لا أعبد الأصنام التي تعبدونها، ولا أنتم تعبدون الله وحده كما أعبده.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>قل لهم: لا أعبد الأصنام التي تعبدونها، ولا أنتم تعبدون الله وحده كما أعبده. <span class="src">التفسير الميسر، والمختصر، والسعدي</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c2 " data-part="التفسير" data-kind="taf" style="--k:1.14;--kv:1.2">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
@@ -170,7 +178,7 @@ surahPages(109,[
 <div class="w c3" data-w="1"><p class="q">وَلِيَ دِينِ</p><p class="means">ولي ديني الذي أنزله الله</p></div>
 </div>
 <p class="care"><b>انتبه:</b> ليس معناها أن الأديان كلها سواء. إنما هي براءة من الشرك.</p>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>فلا أشارككم فيما تعبدون، ولا تشاركونني فيما أعبد. ولا يلتقي الدينان أبدًا.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>فلا أشارككم فيما تعبدون، ولا تشاركونني فيما أعبد. ولا يلتقي الدينان أبدًا. <span class="src">التفسير الميسر، والمختصر، وابن عثيمين</span></p></div>
 <div class="extra"><p>وأصل «دين» هنا «ديني»، حُذفت الياء للتخفيف، وبقيت الكسرة تدلّ عليها. <span class="src">ابن عاشور</span></p></div>
 </section>`],
 ["الإعجاز","gem","","","","",`<section class="pg gem" data-part="الإعجاز" data-kind="gem">
@@ -210,9 +218,9 @@ surahPages(109,[
 </section>`],
 ["العبرة","book","","","","",`<section class="pg book" data-part="العبرة" data-kind="book">
 <div class="head"><p><span>السورة</span> <b>الكافرون</b></p><p><span>التاريخ</span> <b class="today"></b></p></div>
-<div class="jot"><p class="side ink1">قل لهم</p><p class="hand"><span class="ln" style="--i:0"><span>لا تخجل من دينك أمام أحد،</span></span><span class="ln" style="--i:1"><span><mark class="m1">وقل الحق بأدب ووضوح.</mark></span></span></p></div>
-<div class="jot"><p class="side ink2">لا تنازل</p><p class="hand"><span class="ln" style="--i:2"><span>قد تتنازل عن مالك وحقك،</span></span><span class="ln" style="--i:3"><span><mark class="m2">أما عبادة الله فلا تنازل فيها.</mark></span></span></p></div>
-<div class="jot"><p class="side ink2">كل يوم</p><p class="hand"><span class="ln" style="--i:4"><span>كان النبي ﷺ يفتتح بها نهاره،</span></span><span class="ln" style="--i:5"><span><mark class="m2">فجدّد توحيدك كل صباح.</mark></span></span></p></div>
-<div class="jot"><p class="side ink3">لكم دينكم</p><p class="hand"><span class="ln" style="--i:6"><span>هداية الناس بيد الله،</span></span><span class="ln" style="--i:7"><span><mark class="m3">فبلّغ بالحسنى، واثبت على دينك.</mark></span></span></p></div>
-<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>اقرأها الليلة في فراشك، ونم عليها كما علّمنا النبي ﷺ.</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
+<div class="jot"><p class="side ink1">قل لهم</p><p class="hand"><span class="ln" style="--i:0"><span>لا تخجل من دينك أمام أحد،</span></span><span class="ln" style="--i:1"><span><mark class="m1">وقل الحق بأدب ووضوح.</mark></span></span></p><p class="src">الآية ١، والنحل ١٢٥، والسعدي</p></div>
+<div class="jot"><p class="side ink2">لا تنازل</p><p class="hand"><span class="ln" style="--i:2"><span>قد تتنازل عن مالك وحقك،</span></span><span class="ln" style="--i:3"><span><mark class="m2">أما عبادة الله فلا تنازل فيها.</mark></span></span></p><p class="src">الآيات ٢ إلى ٥، والميسر</p></div>
+<div class="jot"><p class="side ink2">كل يوم</p><p class="hand"><span class="ln" style="--i:4"><span>كان النبي ﷺ يفتتح بها نهاره،</span></span><span class="ln" style="--i:5"><span><mark class="m2">فجدّد توحيدك كل صباح.</mark></span></span></p><p class="src">الآيات ١ إلى ٦، ومسلم ٧٢٦، وابن القيم</p></div>
+<div class="jot"><p class="side ink3">لكم دينكم</p><p class="hand"><span class="ln" style="--i:6"><span>هداية الناس بيد الله،</span></span><span class="ln" style="--i:7"><span><mark class="m3">فبلّغ بالحسنى، واثبت على دينك.</mark></span></span></p><p class="src">الآية ٦، والقصص ٥٦، والميسر</p></div>
+<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>اقرأها الليلة في فراشك، ونم عليها كما علّمنا النبي ﷺ.</p><p class="src">سنن أبي داود ٥٠٥٥، صحّحه الألباني</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
 </section>`]])

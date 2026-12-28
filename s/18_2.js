@@ -1,4 +1,5 @@
 // سورة الكهف: الفتية يلجؤون إلى الكهف، الآيات 9 إلى 16
+// الغلاف: السعدي، وابن كثير
 // التفسير ٩: التفسير الميسر، والسعدي
 // التفسير ١٠: السعدي، وابن عاشور، والتفسير الميسر
 // التفسير ١١-١٢: السعدي، والتفسير الميسر
@@ -17,6 +18,7 @@ surahPages("18_2",[
 <div class="facts">
 <p>الآيات ٩ إلى ١٦</p>
 </div>
+<p class="src">السعدي، وابن كثير</p>
 </section>`],
 ["السورة","mus","","","","",`<section class="pg mus rest" data-part="السورة" data-kind="mus" style="--vq:62px">
 <svg class="band" width="1080" height="1620" viewBox="0 0 1080 1620" aria-hidden="true"><use href="#band"/></svg>
@@ -133,9 +135,9 @@ surahPages("18_2",[
 </section>`],
 ["العبرة","book","","","","",`<section class="pg book" data-part="العبرة" data-kind="book">
 <div class="head"><p><span>السورة</span> <b>الكهف</b></p><p><span>التاريخ</span> <b class="today"></b></p></div>
-<div class="jot"><p class="side ink1">آياتنا</p><p class="hand"><span class="ln" style="--i:0"><span>تفكّر في السماء والأرض وما فيهما.</span></span><span class="ln" style="--i:1"><span><mark class="m1">فآيات الله حولك في كل مكان.</mark></span></span></p></div>
-<div class="jot"><p class="side ink2">ربنا آتنا</p><p class="hand"><span class="ln" style="--i:2"><span>اعمل ما تقدر عليه، ثم ادعُ ربّك.</span></span><span class="ln" style="--i:3"><span><mark class="m2">فالفتية سعَوا ودعَوا معًا.</mark></span></span></p></div>
-<div class="jot"><p class="side ink3">قلوبهم</p><p class="hand"><span class="ln" style="--i:4"><span>اسأل الله أن يثبّت قلبك على الحق.</span></span><span class="ln" style="--i:5"><span><mark class="m3">فهو الذي ثبّت قلوب الفتية.</mark></span></span></p></div>
-<div class="jot"><p class="side ink4">من رحمته</p><p class="hand"><span class="ln" style="--i:6"><span>إذا تركت شيئًا لله، فلا تحزن عليه.</span></span><span class="ln" style="--i:7"><span><mark class="m4">فالله يعوّضك خيرًا منه.</mark></span></span></p></div>
-<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>احفظ دعاء الفتية في الآية ١٠،<br>وادعُ به قبل أن تنام.</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
+<div class="jot"><p class="side ink1">آياتنا</p><p class="hand"><span class="ln" style="--i:0"><span>تفكّر في السماء والأرض وما فيهما.</span></span><span class="ln" style="--i:1"><span><mark class="m1">فآيات الله حولك في كل مكان.</mark></span></span></p><p class="src">الآية ٩، والسعدي، وابن كثير</p></div>
+<div class="jot"><p class="side ink2">ربنا آتنا</p><p class="hand"><span class="ln" style="--i:2"><span>اعمل ما تقدر عليه، ثم ادعُ ربّك.</span></span><span class="ln" style="--i:3"><span><mark class="m2">فالفتية سعَوا ودعَوا معًا.</mark></span></span></p><p class="src">الآية ١٠، والسعدي</p></div>
+<div class="jot"><p class="side ink3">قلوبهم</p><p class="hand"><span class="ln" style="--i:4"><span>اسأل الله أن يثبّت قلبك على الحق.</span></span><span class="ln" style="--i:5"><span><mark class="m3">فهو الذي ثبّت قلوب الفتية.</mark></span></span></p><p class="src">الآية ١٤، وابن عثيمين</p></div>
+<div class="jot"><p class="side ink4">من رحمته</p><p class="hand"><span class="ln" style="--i:6"><span>إذا تركت شيئًا لله، فلا تحزن عليه.</span></span><span class="ln" style="--i:7"><span><mark class="m4">فالله يعوّضك خيرًا منه.</mark></span></span></p><p class="src">الآية ١٦، وابن عثيمين</p></div>
+<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>احفظ دعاء الفتية في الآية ١٠،<br>وادعُ به قبل أن تنام.</p><p class="src">الآيتان ١٠ و١١، والسعدي</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
 </section>`]])

@@ -18,6 +18,7 @@ surahPages(93,[
 <p>آياتها ١١</p>
 <p>رقم ٩٣ في المصحف</p>
 </div>
+<p class="src">التفسير الميسر، وابن كثير</p>
 </section>`],
 ["السياق","sky","","","#141A3A","#1A1F45",`<section class="pg scene s1" data-part="السياق" data-kind="sky" style="--top:#141A3A;--bot:#1A1F45;--shade:rgba(16,19,42,0.66);background:linear-gradient(180deg,#141A3A 0%,#2F2F66 30%,#84406D 56%,#DE7C4B 80%,#F8C76D 99.2%,var(--bot) 0)">
 <div class="next-sky" style="background:linear-gradient(180deg,#141A3A 0%,#25285C 30%,#4A3168 56%,#80466E 80%,#AE606E 99.2%,var(--bot) 0)"></div>
@@ -28,6 +29,7 @@ surahPages(93,[
 <p class="r " style="--i:1">في أول الدعوة، كان جبريل عليه السلام ينزل على النبي ﷺ بالقرآن شيئًا بعد شيء، فيثبّت الله به قلبه.</p>
 <p class="r " style="--i:2">وكان ﷺ يحب أن يكثر جبريل من زيارته، حتى قال له:</p>
 <div style="--i:3" class="r hd "><p class="m">«مَا يَمْنَعُكَ أَنْ تَزُورَنَا أَكْثَرَ مِمَّا تَزُورُنَا؟»</p><p class="ref">صحيح البخاري ٤٧٣١</p></div>
+<p class="r src" style="--i:4">الفرقان ٣٢، والمختصر، وابن عاشور</p>
 </div>
 </section>`],
 ["السياق","sky","","","#141A3A","#1A1F45",`<section class="pg scene s2" data-part="السياق" data-kind="sky" style="--top:#141A3A;--bot:#1A1F45;--shade:rgba(16,19,42,0.66);background:linear-gradient(180deg,#141A3A 0%,#25285C 30%,#4A3168 56%,#80466E 80%,#AE606E 99.2%,var(--bot) 0)">
@@ -40,6 +42,7 @@ surahPages(93,[
 <p class="r " style="--i:2">بهذا أمره الله في سورة المزمل:</p>
 <p class="q r" style="--i:3">قُمِ ٱلَّيۡلَ إِلَّا قَلِيلࣰا</p>
 <p class="r " style="--i:4">أي قم للصلاة الليل كله إلا قليلًا منه. <span class="ref">المزمل ٢</span></p>
+<p class="r src" style="--i:5">صحيح البخاري ١١٥٥، وصحيح مسلم ٧٤٦، والمختصر</p>
 </div>
 </section>`],
 ["السياق","sky","","","#141A3A","#1A1F45",`<section class="pg scene s3" data-part="السياق" data-kind="sky" style="--top:#141A3A;--bot:#1A1F45;--shade:rgba(16,19,42,0.66);background:linear-gradient(180deg,#13183A 0%,#1F2354 30%,#352F60 56%,#553A6B 80%,#70466E 99.2%,var(--bot) 0)">
@@ -63,6 +66,7 @@ surahPages(93,[
 <p class="r " style="--i:2">أي تأخّر عنه ولم ينزل. وما كان جبريل عليه السلام ينزل من عند نفسه. فحين سأله النبي ﷺ أن يكثر من زيارته، كان الجواب:</p>
 <p class="q r" style="--i:3">وَمَا نَتَنَزَّلُ إِلَّا بِأَمۡرِ رَبِّكَ</p>
 <p class="r " style="--i:4">أي لا ننزل إلا إذا أمرنا الله. <span class="ref">مريم ٦٤</span></p>
+<p class="r src" style="--i:5">صحيح البخاري ٤٧٣١، والمختصر</p>
 </div>
 </section>`],
 ["السياق","sky","","","#141A3A","#1A1F45",`<section class="pg scene s5" data-part="السياق" data-kind="sky" style="--top:#141A3A;--bot:#1A1F45;--shade:rgba(16,19,42,0.66);background:linear-gradient(180deg,#13173A 0%,#241F50 30%,#48295C 56%,#74375F 80%,#96465E 99.2%,var(--bot) 0)">
@@ -87,6 +91,7 @@ surahPages(93,[
 <p class="r " style="--i:2">ذكر ابن حجر أنها أم جميل، امرأة أبي لهب، التي كانت تلقي الشوك في طريقه. وفيها نزل قول الله تعالى:</p>
 <p class="q r" style="--i:3">وَٱمۡرَأَتُهُۥ حَمَّالَةَ ٱلۡحَطَبِ</p>
 <p class="r " style="--i:4">فاجتمع عليه ﷺ المرض، وتأخّر الوحي، وكلام من يشمت به.</p>
+<p class="r src" style="--i:5">فتح الباري لابن حجر، والمسد ٤، والمختصر</p>
 </div>
 </section>`],
 ["السياق","sky","","","#141A3A","#1A1F45",`<section class="pg scene s7 last" data-part="السياق" data-kind="sky" style="--top:#141A3A;--bot:#1A1F45;--shade:rgba(16,19,42,0.66);background:linear-gradient(180deg,#141A3A 0%,#33306A 30%,#85406E 56%,#E07E4B 80%,#FBCB72 99.2%,var(--bot) 0)">
@@ -98,6 +103,7 @@ surahPages(93,[
 <p class="r " style="--i:1">فأنزل الله سورة الضحى، وفيها الردّ على الكلمة التي قالوها:</p>
 <p class="q big r" style="--i:2">مَا <span class="gold">وَدَّعَكَ</span> رَبُّكَ وَمَا قَلَىٰ</p>
 <p class="r end" style="--i:3">ما تركك ربك، وما أبغضك.</p>
+<p class="r src" style="--i:4">الآية ٣، وصحيح مسلم ١٧٩٧، والمختصر</p>
 </div>
 </section>`],
 ["السورة","mus","","","","",`<section class="pg mus " data-part="السورة" data-kind="mus" style="--vq:56px">
@@ -123,9 +129,9 @@ surahPages(93,[
 <div class="w c1" data-w="2"><p class="q">مَا وَدَّعَكَ</p><p class="means">ما تركك</p></div>
 <div class="w c1" data-w="3"><p class="q">وَمَا قَلَىٰ</p><p class="means">وما أبغضك</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>أقسم الله بضوء النهار وسكون الليل أنه ما ترك نبيّه ﷺ وما أبغضه. وهذا ردّ على المشركين الذين قالوا ذلك حين تأخّر الوحي.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>أقسم الله بضوء النهار وسكون الليل أنه ما ترك نبيّه ﷺ وما أبغضه. وهذا ردّ على المشركين الذين قالوا ذلك حين تأخّر الوحي. <span class="src">المختصر، والسعدي</span></p></div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c2 snug" data-part="التفسير" data-kind="taf" style="--k:0.97;--kv:0.86">
+["التفسير","taf","","","","",`<section class="pg taf c2 snug" data-part="التفسير" data-kind="taf" style="--k:0.89;--kv:1">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path"><b class="ink1">طمأنه</b><b class="c2 on">وعده</b><b class="ink3">ذكّره</b><b class="ink4">وصّاه</b></div>
 <h2>وللآخرة خير لك</h2>
@@ -137,10 +143,10 @@ surahPages(93,[
 <div class="w c2" data-w="2"><p class="q">وَلَسَوۡفَ</p><p class="means">وعد من الله سيتحقق</p></div>
 <div class="w c2" data-w="3"><p class="q">فَتَرۡضَىٰٓ</p><p class="means">حتى ترضى</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>والدار الآخرة خير لك من الدنيا، وسيعطيك الله من الثواب لك ولأمتك حتى ترضى.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>والدار الآخرة خير لك من الدنيا، وسيعطيك الله من الثواب لك ولأمتك حتى ترضى. <span class="src">المختصر، وابن عاشور</span></p></div>
 <div class="extra"><p>ودعا النبي ﷺ لأمته وبكى، فأرسل الله إليه جبريل يبشّره: <b class="ink2">«إِنَّا سَنُرْضِيكَ فِي أُمَّتِكَ وَلَا نَسُوءُكَ»</b>. <span class="src">صحيح مسلم ٢٠٢</span><br><b class="ink2">*</b> وقال بعض المفسرين: كل حال تأتيك خير لك مما قبلها. <span class="src">السعدي</span></p></div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c3 " data-part="التفسير" data-kind="taf" style="--k:0.97;--kv:0.95">
+["التفسير","taf","","","","",`<section class="pg taf c3 " data-part="التفسير" data-kind="taf" style="--k:0.95;--kv:0.95">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path"><b class="ink1">طمأنه</b><b class="ink2">وعده</b><b class="c3 on">ذكّره</b><b class="ink4">وصّاه</b></div>
 <h2>ثلاث نعم ذكّره الله بها</h2>
@@ -149,8 +155,9 @@ surahPages(93,[
 </div>
 <div class="card"><p class="q">وَوَجَدَكَ عَآئِلࣰا فَأَغۡنَىٰ <span class="ink3">۝٨</span></p><p class="tell">وكان فقيرًا، فرزقه الله، وملأ نفسه رضا وقناعة.</p><p class="care"><b>انتبه:</b> «عائلًا» أي فقيرًا، سواء كان له عيال أو لم يكن.</p>
 </div>
+<p class="src">ابن كثير، وابن عاشور، وزاد المسير</p>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c4 " data-part="التفسير" data-kind="taf" style="--k:1.14;--kv:1.32">
+["التفسير","taf","","","","",`<section class="pg taf c4 " data-part="التفسير" data-kind="taf" style="--k:1.14;--kv:1.28">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path"><b class="ink1">طمأنه</b><b class="ink2">وعده</b><b class="ink3">ذكّره</b><b class="c4 on">وصّاه</b></div>
 <h2>وثلاث وصايا أوصاه بها</h2>
@@ -158,6 +165,7 @@ surahPages(93,[
 <div class="card"><p class="q">وَأَمَّا ٱلسَّآئِلَ فَلَا تَنۡهَرۡ <span class="ink4">۝١٠</span></p><p class="tell">ولا تزجر من يسألك بصوت مرتفع أو كلمة قاسية، بل أعطه، أو ردّه بكلام طيب.</p><p class="care"><b>انتبه:</b> «السائل» من يطلب المال، ومن يسأل ليتعلّم كذلك.</p>
 </div>
 <div class="card"><p class="q">وَأَمَّا بِنِعۡمَةِ رَبِّكَ فَحَدِّثۡ <span class="ink4">۝١١</span></p><p class="tell">واشكر نعم الله عليك، وتحدّث بها.</p></div>
+<p class="src">المختصر، والسعدي</p>
 </section>`],
 ["الإعجاز","gem","","","","",`<section class="pg gem" data-part="الإعجاز" data-kind="gem">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
@@ -199,9 +207,9 @@ surahPages(93,[
 </section>`],
 ["العبرة","book","","","","",`<section class="pg book" data-part="العبرة" data-kind="book">
 <div class="head"><p><span>السورة</span> <b>الضحى</b></p><p><span>التاريخ</span> <b class="today"></b></p></div>
-<div class="jot"><p class="side ink1">طمأنه</p><p class="hand"><span class="ln" style="--i:0"><span>إذا تأخّر عنك الفرج، فلا تظن</span></span><span class="ln" style="--i:1"><span><mark class="m1">أن الله قد تركك.</mark></span></span></p></div>
-<div class="jot"><p class="side ink2">وعده</p><p class="hand"><span class="ln" style="--i:2"><span>وإذا ضاقت بك الدنيا،</span></span><span class="ln" style="--i:3"><span><mark class="m2">فالآخرة خير وأبقى.</mark></span></span></p></div>
-<div class="jot"><p class="side ink3">ذكّره</p><p class="hand"><span class="ln" style="--i:4"><span>وإذا خفت من الغد، فتذكّر</span></span><span class="ln" style="--i:5"><span><mark class="m3">كم أنعم الله عليك من قبل.</mark></span></span></p></div>
-<div class="jot"><p class="side ink4">وصّاه</p><p class="hand"><span class="ln" style="--i:6"><span>وكما أحسن الله إليك، <mark class="m4">فأحسن</mark></span></span><span class="ln" style="--i:7"><span>إلى اليتيم والمحتاج ومن يسألك.</span></span></p></div>
-<div class="sticky"><i class="tape"></i><h3>عملُ اليوم</h3><p>أول من يسألك اليوم عن شيء، فأجبه بلطف.</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
+<div class="jot"><p class="side ink1">طمأنه</p><p class="hand"><span class="ln" style="--i:0"><span>إذا تأخّر عنك الفرج، فلا تظن</span></span><span class="ln" style="--i:1"><span><mark class="m1">أن الله قد تركك.</mark></span></span></p><p class="src">الآية ٣، والميسر، والسعدي</p></div>
+<div class="jot"><p class="side ink2">وعده</p><p class="hand"><span class="ln" style="--i:2"><span>وإذا ضاقت بك الدنيا،</span></span><span class="ln" style="--i:3"><span><mark class="m2">فالآخرة خير وأبقى.</mark></span></span></p><p class="src">الآية ٤، والأعلى ١٧، والمختصر</p></div>
+<div class="jot"><p class="side ink3">ذكّره</p><p class="hand"><span class="ln" style="--i:4"><span>وإذا خفت من الغد، فتذكّر</span></span><span class="ln" style="--i:5"><span><mark class="m3">كم أنعم الله عليك من قبل.</mark></span></span></p><p class="src">الآيات ٦ إلى ٨، والسعدي</p></div>
+<div class="jot"><p class="side ink4">وصّاه</p><p class="hand"><span class="ln" style="--i:6"><span>وكما أحسن الله إليك، <mark class="m4">فأحسن</mark></span></span><span class="ln" style="--i:7"><span>إلى اليتيم والمحتاج ومن يسألك.</span></span></p><p class="src">الآيتان ٩ و١٠، وابن كثير</p></div>
+<div class="sticky"><i class="tape"></i><h3>عملُ اليوم</h3><p>أول من يسألك اليوم عن شيء، فأجبه بلطف.</p><p class="src">الآية ١٠، والسعدي</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
 </section>`]])

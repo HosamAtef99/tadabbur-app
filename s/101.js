@@ -16,6 +16,7 @@ surahPages(101,[
 <p>آياتها ١١</p>
 <p>رقم ١٠١ في المصحف</p>
 </div>
+<p class="src">التفسير الميسر، والسعدي، وابن كثير</p>
 </section>`],
 ["السياق","sky","#13181B","#33373A","#14191D","#1B2023",`<section class="pg scene s1  dim" data-part="السياق" data-kind="sky" data-bar="#13181B" data-chip="#33373A" style="--top:#14191D;--bot:#1B2023;--box:rgba(10,14,17,.5);--shade:rgba(16,19,21,0.66);--dim:0.5;background:linear-gradient(180deg,#14191D 0%,#333D43 30%,#68757A 56%,#A9ABA2 80%,#E8DDC6 99.2%,var(--bot) 0)">
 <div class="next-sky" style="background:linear-gradient(180deg,#14191D 0%,#222A31 30%,#3A454E 56%,#5D6A73 80%,#93A0A5 99.2%,var(--bot) 0)"></div>
@@ -27,6 +28,7 @@ surahPages(101,[
 <p class="r " style="--i:2">والقرع هو الضرب الشديد الذي له صوت. ومنه جاءت «القارعة»، اسم من أسماء يوم القيامة، لأنها تقرع القلوب بأهوالها:</p>
 <p class="q r " style="--i:3">ٱلۡقَارِعَةُ <span class="g">۝١</span> مَا ٱلۡقَارِعَةُ <span class="g">۝٢</span><br>وَمَآ أَدۡرَىٰكَ مَا ٱلۡقَارِعَةُ</p>
 <p class="r fine" style="--i:4">ولم يثبت للسورة سبب نزول، فحديثها كله عن ذلك اليوم.</p>
+<p class="r src" style="--i:5">ابن عاشور، والتفسير الميسر</p>
 </div>
 </section>`],
 ["السياق","sky","#13181B","#33373A","#14191D","#1B2023",`<section class="pg scene s2 " data-part="السياق" data-kind="sky" data-bar="#13181B" data-chip="#33373A" style="--top:#14191D;--bot:#1B2023;--box:rgba(10,14,17,.5);--shade:rgba(16,19,21,0.66);background:linear-gradient(180deg,#14191D 0%,#222A31 30%,#3A454E 56%,#5D6A73 80%,#93A0A5 99.2%,var(--bot) 0)">
@@ -52,6 +54,7 @@ surahPages(101,[
 <p class="r " style="--i:3">وقد شبّه النبي ﷺ نفسه برجل أوقد نارًا، فأخذ الفراش يقع فيها وهو يمنعه، ثم قال لأمته:</p>
 <div class="r hd " style="--i:4"><p class="m">«فَأَنَا آخُذُ بِحُجَزِكُمْ عَنِ النَّارِ»</p><p class="ref">صحيح البخاري ٦٤٨٣</p></div>
 <p class="r " style="--i:5">أي أُمسك بكم من أوساطكم لأبعدكم عنها.</p>
+<p class="r src" style="--i:6">السعدي، وابن عثيمين</p>
 </div>
 </section>`],
 ["السياق","sky","#13181B","#33373A","#14191D","#1B2023",`<section class="pg scene s4 " data-part="السياق" data-kind="sky" data-bar="#13181B" data-chip="#33373A" style="--top:#14191D;--bot:#1B2023;--box:rgba(10,14,17,.5);--shade:rgba(16,19,21,0.66);background:linear-gradient(180deg,#14191D 0%,#38383D 30%,#716C6D 56%,#B0A294 80%,#EDD9BA 99.2%,var(--bot) 0)">
@@ -63,6 +66,7 @@ surahPages(101,[
 <p class="q r " style="--i:1">وَتَكُونُ ٱلۡجِبَالُ كَٱلۡعِهۡنِ ٱلۡمَنفُوشِ</p>
 <p class="r " style="--i:2">العهن هو الصوف، والمنفوش ما فُرّق حتى صار خفيفًا. فالجبال التي لا يحرّكها شيء، تصير يومئذ ضعيفة متفرّقة، تطير بها أدنى ريح. <span class="ref">السعدي</span></p>
 <p class="r " style="--i:3">هذا حال الجبال الصلبة. فكيف يكون حال الإنسان؟</p>
+<p class="r src" style="--i:4">ابن عثيمين، والرازي</p>
 </div>
 </section>`],
 ["السياق","sky","#13181B","#33373A","#14191D","#1B2023",`<section class="pg scene s5  dim" data-part="السياق" data-kind="sky" data-bar="#13181B" data-chip="#33373A" style="--top:#14191D;--bot:#1B2023;--box:rgba(10,14,17,.5);--shade:rgba(16,19,21,0.66);--dim:0.4;background:linear-gradient(180deg,#14191D 0%,#36434A 30%,#788890 56%,#B9C1BD 80%,#F5EEDC 99.2%,var(--bot) 0)">
@@ -86,6 +90,7 @@ surahPages(101,[
 <p class="r " style="--i:1">كان ابن مسعود رضي الله عنه يجني سواكًا من شجر الأراك، وكان دقيق الساقين، فجعلت الريح تُميله. فضحك القوم، فسألهم النبي ﷺ: ممّ تضحكون؟ قالوا: من دقة ساقيه. فقال:</p>
 <div class="r hd " style="--i:2"><p class="m">«وَالَّذِي نَفْسِي بِيَدِهِ، لَهُمَا أَثْقَلُ فِي الْمِيزَانِ مِنْ أُحُدٍ»</p><p class="ref">مسند أحمد ٣٩٩١، حسّنه الألباني</p></div>
 <p class="r " style="--i:3">فالذي يُثقل ميزان العبد إيمانه وعمله، لا هيئته ولا جسمه.</p>
+<p class="r src" style="--i:4">صحيح البخاري ٤٧٢٩، والمختصر</p>
 </div>
 </section>`],
 ["السياق","sky","#13181B","#33373A","#14191D","#1B2023",`<section class="pg scene s7  dim" data-part="السياق" data-kind="sky" data-bar="#13181B" data-chip="#33373A" style="--top:#14191D;--bot:#1B2023;--box:rgba(10,14,17,.5);--shade:rgba(16,19,21,0.66);--dim:0.5;background:linear-gradient(180deg,#14191D 0%,#3A4041 30%,#7A7B72 56%,#BBAA8C 80%,#F4E1BA 99.2%,var(--bot) 0)">
@@ -99,6 +104,7 @@ surahPages(101,[
 <p class="q r " style="--i:3">وَمَآ أَدۡرَىٰكَ مَا هِيَهۡ <span class="g">۝١٠</span><br>نَارٌ حَامِيَةُۢ</p>
 <p class="r " style="--i:4">وأخبر النبي ﷺ أن نار الدنيا كلها جزء من ٧٠ جزءًا منها. <span class="ref">البخاري ٣٢٦٥</span></p>
 <p class="r " style="--i:5">نعوذ بالله منها.</p>
+<p class="r src" style="--i:6">ابن كثير</p>
 </div>
 </section>`],
 ["السياق","sky","#13181B","#33373A","#14191D","#1B2023",`<section class="pg scene s8 last" data-part="السياق" data-kind="sky" data-bar="#13181B" data-chip="#33373A" style="--top:#14191D;--bot:#1B2023;--box:rgba(10,14,17,.5);--shade:rgba(16,19,21,0.66);background:linear-gradient(180deg,#14191D 0%,#2B1F1F 30%,#5A2820 56%,#A34621 80%,#F0903F 99.2%,var(--bot) 0)">
@@ -123,7 +129,7 @@ surahPages(101,[
 <div class="psg c3"><p class="q">فَأَمَّا مَن ثَقُلَتۡ مَوَٰزِينُهُۥ <span class="ink3">۝٦</span> فَهُوَ فِي عِيشَةࣲ رَّاضِيَةࣲ <span class="ink3">۝٧</span> وَأَمَّا مَنۡ خَفَّتۡ مَوَٰزِينُهُۥ <span class="ink3">۝٨</span> فَأُمُّهُۥ هَاوِيَةࣱ <span class="ink3">۝٩</span> وَمَآ أَدۡرَىٰكَ مَا هِيَهۡ <span class="ink3">۝١٠</span> نَارٌ حَامِيَةُۢ <span class="ink3">۝١١</span></p><b class="mk">الميزان</b></div>
 </div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c1 snug" data-part="التفسير" data-kind="taf" style="--k:0.99;--kv:1.12">
+["التفسير","taf","","","","",`<section class="pg taf c1 snug" data-part="التفسير" data-kind="taf" style="--k:0.96;--kv:1">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path"><b class="c1 on">القارعة</b><b class="ink2">حال الناس</b><b class="ink3">الميزان</b></div>
 <h2>ما القارعة؟</h2>
@@ -135,7 +141,7 @@ surahPages(101,[
 <div class="w c1" data-w="1"><p class="q">مَا</p><p class="means">سؤال لتعظيم شأنها</p></div>
 <div class="w c1" data-w="2"><p class="q">وَمَآ أَدۡرَىٰكَ</p><p class="means">وما الذي أعلمك بشدتها؟</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>بدأ الله باسمها، ثم سأل عنها مرتين، ليعظم شأنها في قلوب السامعين.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>بدأ الله باسمها، ثم سأل عنها مرتين، ليعظم شأنها في قلوب السامعين. <span class="src">المختصر، وابن عثيمين، وابن عاشور</span></p></div>
 <div class="extra"><p>قال سفيان بن عيينة: ما كان في القرآن «ما أدراك»، فقد أعلمه الله به. أي أعلم نبيّه ﷺ. <span class="src">صحيح البخاري، باب فضل ليلة القدر</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c2 snug" data-part="التفسير" data-kind="taf" style="--k:0.99;--kv:0.95">
@@ -150,7 +156,7 @@ surahPages(101,[
 <div class="w c2" data-w="2"><p class="q">كَٱلۡعِهۡنِ</p><p class="means">الصوف المصبوغ بألوان</p></div>
 <div class="w c2" data-w="3"><p class="q">ٱلۡمَنفُوشِ</p><p class="means">المفرّق حتى صار خفيفًا</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>في ذلك اليوم يكون الناس كالفراش المنتشر من حيرتهم وفزعهم، وتكون الجبال كالصوف المنفوش من خفّتها.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>في ذلك اليوم يكون الناس كالفراش المنتشر من حيرتهم وفزعهم، وتكون الجبال كالصوف المنفوش من خفّتها. <span class="src">التفسير الميسر، والمختصر، وابن كثير</span></p></div>
 <div class="extra"><p>وفي سورة القمر شبّههم الله بالجراد المنتشر. فالفراش لحيرتهم، والجراد لكثرتهم. <span class="src">المعنى من الرازي</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c3 " data-part="التفسير" data-kind="taf" style="--k:1.14;--kv:1.32">
@@ -163,10 +169,10 @@ surahPages(101,[
 <div class="w c3" data-w="0"><p class="q">ثَقُلَتۡ مَوَٰزِينُهُۥ</p><p class="means">رجحت حسناته على سيئاته</p></div>
 <div class="w c3" data-w="1"><p class="q">عِيشَةࣲ رَّاضِيَةࣲ</p><p class="means">حياة يرضاها، في الجنة</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>فمن رجحت حسناته على سيئاته، فهو في الجنة في عيش يرضاه، لا تعب فيه ولا حزن.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>فمن رجحت حسناته على سيئاته، فهو في الجنة في عيش يرضاه، لا تعب فيه ولا حزن. <span class="src">البغوي، وابن عثيمين</span></p></div>
 <div class="extra"><p>وقد يُثقل الميزان ذِكرٌ يسير. قال النبي ﷺ: <b class="ink3">«وَالْحَمْدُ لِلَّهِ تَمْلَأُ الْمِيزَانَ»</b>. <span class="src">صحيح مسلم ٢٢٣</span></p></div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c3 " data-part="التفسير" data-kind="taf" style="--k:1.13;--kv:1">
+["التفسير","taf","","","","",`<section class="pg taf c3 " data-part="التفسير" data-kind="taf" style="--k:1.1;--kv:1.18">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path"><b class="ink1">القارعة</b><b class="ink2">حال الناس</b><b class="c3 on">الميزان</b></div>
 <h2>ومن خفّت موازينه</h2>
@@ -178,7 +184,7 @@ surahPages(101,[
 <div class="w c3" data-w="2"><p class="q">هَاوِيَةࣱ</p><p class="means">جهنم، يهوي فيها</p></div>
 </div>
 <p class="care"><b>انتبه:</b> «أمّه» هنا معناها مأواه، لأنه يأوي إلى النار كما يأوي الطفل إلى أمه.</p>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>ومن رجحت سيئاته على حسناته، فمأواه ومسكنه جهنم.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>ومن رجحت سيئاته على حسناته، فمأواه ومسكنه جهنم. <span class="src">السعدي، وابن كثير، وابن عاشور</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c3 snug" data-part="التفسير" data-kind="taf" style="--k:0.98;--kv:1">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
@@ -192,7 +198,7 @@ surahPages(101,[
 <div class="w c3" data-w="2"><p class="q">حَامِيَةُۢ</p><p class="means">شديدة الحرارة</p></div>
 </div>
 <p class="care"><b>انتبه:</b> الهاء في آخر «هيه» تُسمّى هاء السكت، وأصل الكلمة «هي».</p>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>هذه الهاوية نار شديدة الحرارة، لا تشبهها نار من نيران الدنيا.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>هذه الهاوية نار شديدة الحرارة، لا تشبهها نار من نيران الدنيا. <span class="src">المختصر، والسعدي، وابن عاشور</span></p></div>
 <div class="extra"><p>قال النبي ﷺ: <b class="ink3">«نَارُكُمْ جُزْءٌ مِنْ سَبْعِينَ جُزْءًا مِنْ نَارِ جَهَنَّمَ»</b>. <span class="src">صحيح البخاري ٣٢٦٥</span></p></div>
 </section>`],
 ["الإعجاز","gem","","","","",`<section class="pg gem" data-part="الإعجاز" data-kind="gem">
@@ -224,9 +230,9 @@ surahPages(101,[
 </section>`],
 ["العبرة","book","","","","",`<section class="pg book" data-part="العبرة" data-kind="book">
 <div class="head"><p><span>السورة</span> <b>القارعة</b></p><p><span>التاريخ</span> <b class="today"></b></p></div>
-<div class="jot"><p class="side ink1">القارعة</p><p class="hand"><span class="ln" style="--i:0"><span>لا يعلم وقتها إلا الله،</span></span><span class="ln" style="--i:1"><span><mark class="m1">فاستعدّ لها قبل أن تأتي.</mark></span></span></p></div>
-<div class="jot"><p class="side ink2">الجبال</p><p class="hand"><span class="ln" style="--i:2"><span>الجبال الصلبة تصير كالصوف،</span></span><span class="ln" style="--i:3"><span><mark class="m2">فلا تعتمد إلا على الله.</mark></span></span></p></div>
-<div class="jot"><p class="side ink3">الذِّكر</p><p class="hand"><span class="ln" style="--i:4"><span>رُبّ كلمة خفيفة على لسانك،</span></span><span class="ln" style="--i:5"><span><mark class="m3">هي ثقيلة في ميزانك.</mark></span></span></p></div>
-<div class="jot"><p class="side ink3">الخُلق</p><p class="hand"><span class="ln" style="--i:6"><span>ما من شيء أثقل في الميزان</span></span><span class="ln" style="--i:7"><span>من حُسن الخلق، <mark class="m3">فأحسن إلى الناس.</mark></span></span></p></div>
-<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>قل وأنت في طريقك: سبحان الله وبحمده، سبحان الله العظيم.</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
+<div class="jot"><p class="side ink1">القارعة</p><p class="hand"><span class="ln" style="--i:0"><span>لا يعلم وقتها إلا الله،</span></span><span class="ln" style="--i:1"><span><mark class="m1">فاستعدّ لها قبل أن تأتي.</mark></span></span></p><p class="src">الآية ٤، والأعراف ١٨٧، وابن عاشور</p></div>
+<div class="jot"><p class="side ink2">الجبال</p><p class="hand"><span class="ln" style="--i:2"><span>الجبال الصلبة تصير كالصوف،</span></span><span class="ln" style="--i:3"><span><mark class="m2">فلا تعتمد إلا على الله.</mark></span></span></p><p class="src">الآية ٥، والفرقان ٥٨، والسعدي</p></div>
+<div class="jot"><p class="side ink3">الذِّكر</p><p class="hand"><span class="ln" style="--i:4"><span>رُبّ كلمة خفيفة على لسانك،</span></span><span class="ln" style="--i:5"><span><mark class="m3">هي ثقيلة في ميزانك.</mark></span></span></p><p class="src">الآية ٦، والبخاري ٧٥٦٣</p></div>
+<div class="jot"><p class="side ink3">الخُلق</p><p class="hand"><span class="ln" style="--i:6"><span>ما من شيء أثقل في الميزان</span></span><span class="ln" style="--i:7"><span>من حُسن الخلق، <mark class="m3">فأحسن إلى الناس.</mark></span></span></p><p class="src">الآية ٦، وأبو داود ٤٧٩٩، صحيح</p></div>
+<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>قل وأنت في طريقك: سبحان الله وبحمده، سبحان الله العظيم.</p><p class="src">صحيح البخاري ٧٥٦٣</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
 </section>`]])

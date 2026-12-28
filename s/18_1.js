@@ -8,6 +8,7 @@ surahPages("18_1",[
 <div class="facts">
 <p>الآيات ١ إلى ٨</p>
 </div>
+<p class="src">السعدي، وابن كثير</p>
 </section>`],
 ["السورة","mus","","","","",`<section class="pg mus " data-part="السورة" data-kind="mus" style="--vq:59px">
 <svg class="band" width="1080" height="1620" viewBox="0 0 1080 1620" aria-hidden="true"><use href="#band"/></svg>
@@ -48,7 +49,7 @@ surahPages("18_1",[
 <div class="w c1" data-w="2"><p class="q">مِّن لَّدُنۡهُ</p><p class="means">من عنده</p></div>
 <div class="w c1" data-w="3"><p class="q">مَّـٰكِثِينَ فِيهِ</p><p class="means">باقين فيه</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>والقرآن كتابٌ مستقيم، لا يخالف بعضه بعضًا. ينذر الكافرين عذابًا شديدًا، ويبشّر المؤمنين الذين يعملون الصالحات بالجنة، يبقون فيها أبدًا.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>والقرآن كتابٌ مستقيم، لا يخالف بعضه بعضًا. ينذر الكافرين عذابًا شديدًا، ويبشّر المؤمنين الذين يعملون الصالحات بالجنة، يبقون فيها أبدًا. <span class="src">التفسير الميسر، وابن كثير</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c2 " data-part="التفسير" data-kind="taf" style="--k:1.14;--kv:1.32">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
@@ -61,7 +62,7 @@ surahPages("18_1",[
 <div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>وينذر القرآن أيضًا الذين قالوا إن لله ولدًا، سبحانه. ومنهم مشركو مكة، الذين زعموا أن الملائكة بنات الله.</p></div>
 <div class="extra"><p>وإنما الملائكة عبادٌ لله، أكرمهم ربّهم. قال تعالى: <span class="q" style="font-size:1.28em;line-height:1;white-space:nowrap">عِبَادࣱ مُّكۡرَمُونَ</span>. <span class="ref">الأنبياء ٢٦</span> <span class="src">ابن كثير، والتفسير الميسر</span></p></div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c2 long" data-part="التفسير" data-kind="taf" style="--k:0.97;--kv:0.9">
+["التفسير","taf","","","","",`<section class="pg taf c2 long" data-part="التفسير" data-kind="taf" style="--k:0.91;--kv:0.95">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path four"><b class="ink1">أعظم نعمة</b><b class="c2 on">لا ولد لله</b><b class="ink3">الهداية</b><b class="ink4">الزينة</b></div>
 <h2>انقطعت حجّتهم</h2>
@@ -71,10 +72,10 @@ surahPages("18_1",[
 <div class="w c2" data-w="1"><p class="q">كَبُرَتۡ كَلِمَةࣰ</p><p class="means">عظُمت في القبح</p></div>
 <div class="w c2" data-w="2"><p class="q">إِن يَقُولُونَ إِلَّا كَذِبࣰا</p><p class="means">ما يقولون إلا كذبًا</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>قالوا كلمتهم هذه بلا علم، وما هي إلا كذب.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>قالوا كلمتهم هذه بلا علم، وما هي إلا كذب. <span class="src">المختصر، والتفسير الميسر</span></p></div>
 <div class="extra"><p>وكانوا يحتجّون بآبائهم، فيقولون: <span class="q" style="font-size:1.28em;line-height:1;white-space:nowrap">إِنَّا وَجَدۡنَآ ءَابَآءَنَا عَلَىٰٓ أُمَّةࣲ</span>، أي على طريقة. <span class="ref">الزخرف ٢٢</span> فجاء الجواب: <span class="q" style="font-size:1.28em;line-height:1;white-space:nowrap">وَلَا لِأٓبَآئِهِمۡ</span>. فآباؤهم مثلهم، لم يكن عندهم علم. فلم تبقَ لهم حجّة. <span class="src">ابن عاشور</span></p></div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c3 " data-part="التفسير" data-kind="taf" style="--k:0.96;--kv:1">
+["التفسير","taf","","","","",`<section class="pg taf c3 " data-part="التفسير" data-kind="taf" style="--k:0.95;--kv:1">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path four"><b class="ink1">أعظم نعمة</b><b class="ink2">لا ولد لله</b><b class="c3 on">الهداية</b><b class="ink4">الزينة</b></div>
 <h2>والهداية بيد الله</h2>
@@ -85,7 +86,7 @@ surahPages("18_1",[
 <div class="w c3" data-w="2"><p class="q">بِهَٰذَا ٱلۡحَدِيثِ</p><p class="means">بهذا القرآن</p></div>
 <div class="w c3" data-w="3"><p class="q">أَسَفًا</p><p class="means">حزنًا شديدًا</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>كان النبي ﷺ يحزن حزنًا شديدًا، لأن قومه لم يؤمنوا بالقرآن. فخفّف الله عنه بهذه الآية، ونهاه أن يحزن عليهم حزنًا يُهلكه.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>كان النبي ﷺ يحزن حزنًا شديدًا، لأن قومه لم يؤمنوا بالقرآن. فخفّف الله عنه بهذه الآية، ونهاه أن يحزن عليهم حزنًا يُهلكه. <span class="src">التفسير الميسر، وابن كثير</span></p></div>
 <div class="extra"><p>فعليه أن يبلّغهم، فإذا بلّغهم فقد أدّى ما عليه. أمّا الهداية فبيد الله. <span class="src">ابن عثيمين</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c4 " data-part="التفسير" data-kind="taf" style="--k:1.02;--kv:1">
@@ -98,7 +99,7 @@ surahPages("18_1",[
 <div class="w c4" data-w="1"><p class="q">لِنَبۡلُوَهُمۡ</p><p class="means">لنختبرهم</p></div>
 <div class="w c4" data-w="2"><p class="q">أَحۡسَنُ عَمَلࣰا</p><p class="means">أطوع لله، وأخلص له</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>زيّن الله الأرض بالأشجار والأنهار، والزروع والثمار. وجعل هذه الزينة اختبارًا للناس: أيّهم أحسن عملًا.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>زيّن الله الأرض بالأشجار والأنهار، والزروع والثمار. وجعل هذه الزينة اختبارًا للناس: أيّهم أحسن عملًا. <span class="src">التفسير الميسر، والسعدي، وابن عاشور</span></p></div>
 <div class="extra"><p>وانظر كيف جاءت الآية: <span class="q" style="font-size:1.28em;line-height:1;white-space:nowrap">أَحۡسَنُ عَمَلࣰا</span>، ولم تأتِ: أكثر عملًا. قال ابن عثيمين: العبرة بالأحسن لا بالأكثر. والله يعلم أعمالنا قبل أن نعملها، ثم يجزينا بها.</p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c4 " data-part="التفسير" data-kind="taf" style="--k:1.12;--kv:1.04">
@@ -111,7 +112,7 @@ surahPages("18_1",[
 <div class="w c4" data-w="1"><p class="q">صَعِيدࣰا</p><p class="means">ترابًا</p></div>
 <div class="w c4" data-w="2"><p class="q">جُرُزًا</p><p class="means">لا نبات فيه</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>لن تدوم هذه الزينة. فإذا انتهت الدنيا زالت كلّها، وصارت الأرض ترابًا لا نبات فيه.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>لن تدوم هذه الزينة. فإذا انتهت الدنيا زالت كلّها، وصارت الأرض ترابًا لا نبات فيه. <span class="src">التفسير الميسر، وابن عاشور</span></p></div>
 <div class="extra"><p>وهذا تخفيفٌ آخر عن النبي ﷺ، بعد الذي قرأناه في الآية ٦. فما على الأرض سيزول، والناس راجعون إلى الله، فيجزي كلَّ واحدٍ بعمله. <span class="src">ابن إسحاق في تفسير القرطبي</span></p></div>
 </section>`],
 ["الإعجاز","gem","","","","",`<section class="pg gem" data-part="الإعجاز" data-kind="gem">
@@ -155,9 +156,9 @@ surahPages("18_1",[
 </section>`],
 ["العبرة","book","","","","",`<section class="pg book" data-part="العبرة" data-kind="book">
 <div class="head"><p><span>السورة</span> <b>الكهف</b></p><p><span>التاريخ</span> <b class="today"></b></p></div>
-<div class="jot"><p class="side ink1">الحمد لله</p><p class="hand"><span class="ln" style="--i:0"><span>القرآن نعمةٌ عظيمة من ربّك.</span></span><span class="ln" style="--i:1"><span><mark class="m1">فاحمد الله عليها، واقرأ منه كل يوم.</mark></span></span></p></div>
-<div class="jot"><p class="side ink2">مِن عِلم</p><p class="hand"><span class="ln" style="--i:2"><span>لا تقل في دين الله ما لا تعلم.</span></span><span class="ln" style="--i:3"><span><mark class="m2">وإذا لم تعلم، فاسأل من يعلم.</mark></span></span></p></div>
-<div class="jot"><p class="side ink3">أسفًا</p><p class="hand"><span class="ln" style="--i:4"><span>انصح من تحبّ برفق، وادعُ له.</span></span><span class="ln" style="--i:5"><span><mark class="m3">فعليك أن تنصح، والهداية بيد الله.</mark></span></span></p></div>
-<div class="jot"><p class="side ink4">زينة</p><p class="hand"><span class="ln" style="--i:6"><span>استمتع بجمال الأرض، ولا تنسَ ربّك.</span></span><span class="ln" style="--i:7"><span><mark class="m4">فالزينة تزول، والعمل الصالح يبقى.</mark></span></span></p></div>
-<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>اعمل عملًا صالحًا واحدًا،<br>ولو كان صغيرًا، وأحسِنه لله.</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
+<div class="jot"><p class="side ink1">الحمد لله</p><p class="hand"><span class="ln" style="--i:0"><span>القرآن نعمةٌ عظيمة من ربّك.</span></span><span class="ln" style="--i:1"><span><mark class="m1">فاحمد الله عليها، واقرأ منه كل يوم.</mark></span></span></p><p class="src">الآيتان ١ و٢٧، والسعدي، والبخاري ٦٤٦٥</p></div>
+<div class="jot"><p class="side ink2">مِن عِلم</p><p class="hand"><span class="ln" style="--i:2"><span>لا تقل في دين الله ما لا تعلم.</span></span><span class="ln" style="--i:3"><span><mark class="m2">وإذا لم تعلم، فاسأل من يعلم.</mark></span></span></p><p class="src">الآية ٥، والنحل ٤٣، والسعدي</p></div>
+<div class="jot"><p class="side ink3">أسفًا</p><p class="hand"><span class="ln" style="--i:4"><span>انصح من تحبّ برفق، وادعُ له.</span></span><span class="ln" style="--i:5"><span><mark class="m3">فعليك أن تنصح، والهداية بيد الله.</mark></span></span></p><p class="src">الآية ٦، والسعدي، ومسلم ٢٤٩١</p></div>
+<div class="jot"><p class="side ink4">زينة</p><p class="hand"><span class="ln" style="--i:6"><span>استمتع بجمال الأرض، ولا تنسَ ربّك.</span></span><span class="ln" style="--i:7"><span><mark class="m4">فالزينة تزول، والعمل الصالح يبقى.</mark></span></span></p><p class="src">الآيات ٧ و٨ و٤٦، والسعدي</p></div>
+<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>اعمل عملًا صالحًا واحدًا،<br>ولو كان صغيرًا، وأحسِنه لله.</p><p class="src">الآية ٧، وابن عثيمين، وصحيح مسلم ٢٦٢٦</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
 </section>`]])

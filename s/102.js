@@ -16,6 +16,7 @@ surahPages(102,[
 <p>آياتها ٨</p>
 <p>رقم ١٠٢</p>
 </div>
+<p class="src">المختصر، والسعدي، وابن كثير، وابن عاشور</p>
 </section>`],
 ["السياق","sky","#0A2117","#2B4036","#0B2318","#10241A",`<section class="pg scene s1  dim" data-part="السياق" data-kind="sky" data-bar="#0A2117" data-chip="#2B4036" style="--top:#0B2318;--bot:#10241A;--box:rgba(4,20,12,.5);--shade:rgba(9,22,16,0.66);background:linear-gradient(180deg,#0B2318 0%,#14492F 30%,#2F7A4B 56%,#93B95E 80%,#F5EBA6 99.2%,var(--bot) 0)">
 <div class="next-sky" style="background:linear-gradient(180deg,#0B2318 0%,#17502F 30%,#40854A 56%,#B2C062 80%,#FFF2AC 99.2%,var(--bot) 0)"></div>
@@ -27,6 +28,7 @@ surahPages(102,[
 <div class="r hd " style="--i:2"><p class="m">«لَوْ أَنَّ لِابْنِ آدَمَ وَادِيًا مِنْ ذَهَبٍ أَحَبَّ أَنْ يَكُونَ لَهُ وَادِيَانِ، وَلَنْ يَمْلَأَ فَاهُ إِلَّا التُّرَابُ، وَيَتُوبُ اللَّهُ عَلَى مَنْ تَابَ»</p><p class="ref">صحيح البخاري ٦٤٣٩</p></div>
 <p class="r " style="--i:3">فلا يزال يطلب المزيد حتى يموت، ويصير إلى تراب قبره.</p>
 <p class="r " style="--i:4">ومع ذلك فباب التوبة مفتوح لمن تاب.</p>
+<p class="r src" style="--i:5">ابن عثيمين</p>
 </div>
 </section>`],
 ["السياق","sky","#0A2117","#2B4036","#0B2318","#10241A",`<section class="pg scene s2 " data-part="السياق" data-kind="sky" data-bar="#0A2117" data-chip="#2B4036" style="--top:#0B2318;--bot:#10241A;--box:rgba(4,20,12,.5);--shade:rgba(9,22,16,0.66);background:linear-gradient(180deg,#0B2318 0%,#17502F 30%,#40854A 56%,#B2C062 80%,#FFF2AC 99.2%,var(--bot) 0)">
@@ -39,6 +41,7 @@ surahPages(102,[
 <p class="q r big" style="--i:2">أَلۡهَىٰكُمُ ٱلتَّكَاثُرُ</p>
 <p class="q r " style="--i:3">حَتَّىٰ زُرۡتُمُ ٱلۡمَقَابِرَ</p>
 <p class="r " style="--i:4">أي شغلكم هذا السباق عن طاعة الله، حتى جاءكم الموت وأنتم فيه.</p>
+<p class="r src" style="--i:5">المختصر، والسعدي، وابن كثير</p>
 </div>
 </section>`],
 ["السياق","sky","#0A2117","#2B4036","#0B2318","#10241A",`<section class="pg scene s3 " data-part="السياق" data-kind="sky" data-bar="#0A2117" data-chip="#2B4036" style="--top:#0B2318;--bot:#10241A;--box:rgba(4,20,12,.5);--shade:rgba(9,22,16,0.66);background:linear-gradient(180deg,#0B2318 0%,#16472F 30%,#3A7550 56%,#8DAF74 80%,#EFE6B0 99.2%,var(--bot) 0)">
@@ -62,6 +65,7 @@ surahPages(102,[
 <p class="r " style="--i:1">وجاء عبد الله بن الشخّير رضي الله عنه إلى النبي ﷺ وهو يقرأ هذه السورة، فسمعه يقول: يقول ابن آدم: مالي، مالي!</p>
 <div class="r hd " style="--i:2"><p class="m">«وَهَلْ لَكَ يَا ابْنَ آدَمَ مِنْ مَالِكَ إِلَّا مَا أَكَلْتَ فَأَفْنَيْتَ أَوْ لَبِسْتَ فَأَبْلَيْتَ أَوْ تَصَدَّقْتَ فَأَمْضَيْتَ»</p><p class="ref">صحيح مسلم ٢٩٥٨</p></div>
 <p class="r " style="--i:3">فليس لك من مالك كله إلا هذه الثلاثة، ولا يبقى منها إلا الصدقة.</p>
+<p class="r src" style="--i:4">ابن عثيمين</p>
 </div>
 </section>`],
 ["السياق","sky","#0A2117","#2B4036","#0B2318","#10241A",`<section class="pg scene s5 " data-part="السياق" data-kind="sky" data-bar="#0A2117" data-chip="#2B4036" style="--top:#0B2318;--bot:#10241A;--box:rgba(4,20,12,.5);--shade:rgba(9,22,16,0.66);background:linear-gradient(180deg,#0B2318 0%,#173D2C 30%,#3F6A4A 56%,#8AA067 80%,#E2DAA4 99.2%,var(--bot) 0)">
@@ -86,6 +90,7 @@ surahPages(102,[
 <p class="r " style="--i:3">فما كان الناس يسمعون عنه في الدنيا، سيرونه أمامهم يوم القيامة:</p>
 <p class="q r " style="--i:4">لَتَرَوُنَّ ٱلۡجَحِيمَ <span class="g">۝٦</span><br>ثُمَّ لَتَرَوُنَّهَا عَيۡنَ ٱلۡيَقِينِ</p>
 <p class="r " style="--i:5">يرونها بأعينهم، فلا يبقى مكان لشك.</p>
+<p class="r src" style="--i:6">المختصر، والسعدي، وابن كثير</p>
 </div>
 </section>`],
 ["السياق","sky","#0A2117","#2B4036","#0B2318","#10241A",`<section class="pg scene s7 " data-part="السياق" data-kind="sky" data-bar="#0A2117" data-chip="#2B4036" style="--top:#0B2318;--bot:#10241A;--box:rgba(4,20,12,.5);--shade:rgba(9,22,16,0.66);background:linear-gradient(180deg,#0B2318 0%,#28291C 30%,#5A3E22 56%,#AE5F2A 80%,#F6A64C 99.2%,var(--bot) 0)">
@@ -123,7 +128,7 @@ surahPages(102,[
 <div class="psg c3"><p class="q">ثُمَّ لَتُسۡـَٔلُنَّ يَوۡمَئِذٍ عَنِ ٱلنَّعِيمِ <span class="ink3">۝٨</span></p><b class="mk">السؤال</b></div>
 </div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c1 snug" data-part="التفسير" data-kind="taf" style="--k:0.95;--kv:0.86">
+["التفسير","taf","","","","",`<section class="pg taf c1 snug" data-part="التفسير" data-kind="taf" style="--k:0.88;--kv:0.86">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path"><b class="c1 on">السباق</b><b class="ink2">اليقين</b><b class="ink3">السؤال</b></div>
 <h2>شغلكم التكاثر</h2>
@@ -135,10 +140,10 @@ surahPages(102,[
 <div class="w c1" data-w="2"><p class="q">زُرۡتُمُ ٱلۡمَقَابِرَ</p><p class="means">متّم ودُفنتم</p></div>
 </div>
 <p class="care"><b>انتبه:</b> المقصود بـ«زرتم المقابر» هنا الموت والدفن، لا زيارة القبور المعروفة.</p>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>شغلكم التفاخر بكثرة الأموال والأولاد عن طاعة الله، حتى جاءكم الموت وأنتم على ذلك.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>شغلكم التفاخر بكثرة الأموال والأولاد عن طاعة الله، حتى جاءكم الموت وأنتم على ذلك. <span class="src">التفسير الميسر، والمختصر</span></p></div>
 <div class="extra"><p>قرأها عمر بن عبد العزيز رحمه الله، ثم قال: ما أرى المقابر إلا زيارة، ولا بد للزائر أن يرجع إلى منزله. أي إلى الجنة أو النار. <span class="src">ابن كثير</span></p></div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c2 snug" data-part="التفسير" data-kind="taf" style="--k:0.99;--kv:1">
+["التفسير","taf","","","","",`<section class="pg taf c2 snug" data-part="التفسير" data-kind="taf" style="--k:0.97;--kv:0.86">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path"><b class="ink1">السباق</b><b class="c2 on">اليقين</b><b class="ink3">السؤال</b></div>
 <h2>سوف تعلمون</h2>
@@ -151,9 +156,9 @@ surahPages(102,[
 <div class="w c2" data-w="2"><p class="q">عِلۡمَ ٱلۡيَقِينِ</p><p class="means">علمًا لا شك فيه</p></div>
 </div>
 <p class="care"><b>انتبه:</b> قف عند آخر الآية ٥، لأن ما بعدها كلام جديد، ووصلهما يغيّر المعنى. (ابن عثيمين)</p>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>تحذير بعد تحذير. ولو علمتم علم اليقين ما ينتظركم في الآخرة، ما ألهاكم عنها شيء.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>تحذير بعد تحذير. ولو علمتم علم اليقين ما ينتظركم في الآخرة، ما ألهاكم عنها شيء. <span class="src">التفسير الميسر، والمختصر، وابن كثير</span></p></div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c2 " data-part="التفسير" data-kind="taf" style="--k:1.14;--kv:1.2">
+["التفسير","taf","","","","",`<section class="pg taf c2 " data-part="التفسير" data-kind="taf" style="--k:1.1;--kv:1">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path"><b class="ink1">السباق</b><b class="c2 on">اليقين</b><b class="ink3">السؤال</b></div>
 <h2>سترونها بأعينكم</h2>
@@ -164,10 +169,10 @@ surahPages(102,[
 <div class="w c2" data-w="1"><p class="q">ٱلۡجَحِيمَ</p><p class="means">النار</p></div>
 <div class="w c2" data-w="2"><p class="q">عَيۡنَ ٱلۡيَقِينِ</p><p class="means">رؤية بالعين، لا شك فيها</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>يُقسم الله أن الناس سيشاهدون النار يوم القيامة، ثم يؤكد ذلك: سيشاهدونها بأعينهم، فلا يبقى لأحد شك.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>يُقسم الله أن الناس سيشاهدون النار يوم القيامة، ثم يؤكد ذلك: سيشاهدونها بأعينهم، فلا يبقى لأحد شك. <span class="src">المختصر، والسعدي، وابن عثيمين</span></p></div>
 <div class="extra"><p>نسأل الله أن ينجّينا منها برحمته.</p></div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c3 " data-part="التفسير" data-kind="taf" style="--k:1.14;--kv:1.26">
+["التفسير","taf","","","","",`<section class="pg taf c3 " data-part="التفسير" data-kind="taf" style="--k:1.11;--kv:1.26">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path"><b class="ink1">السباق</b><b class="ink2">اليقين</b><b class="c3 on">السؤال</b></div>
 <h2>السؤال عن النعيم</h2>
@@ -177,7 +182,7 @@ surahPages(102,[
 <div class="w c3" data-w="1"><p class="q">يَوۡمَئِذٍ</p><p class="means">يوم القيامة</p></div>
 <div class="w c3" data-w="2"><p class="q">ٱلنَّعِيمِ</p><p class="means">كل نعمة: كالصحة، والأمن، والطعام، والماء</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>ثم يسألكم الله في ذلك اليوم عن نعمه: هل شكرتموها؟ وفيمَ استعملتموها؟</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>ثم يسألكم الله في ذلك اليوم عن نعمه: هل شكرتموها؟ وفيمَ استعملتموها؟ <span class="src">المختصر، والسعدي، وابن كثير</span></p></div>
 <div class="extra"><p>ويُسأل الإنسان عن ماله سؤالين. قال النبي ﷺ: <b class="ink3">«وَعَنْ مَالِهِ مِنْ أَيْنَ اكْتَسَبَهُ وَفِيمَا أَنْفَقَهُ»</b>. فانظر من أين تكسبه، وفيمَ تنفقه. <span class="src">الترمذي ٢٤١٧، صحّحه الألباني</span></p></div>
 </section>`],
 ["الإعجاز","gem","","","","",`<section class="pg gem" data-part="الإعجاز" data-kind="gem">
@@ -209,9 +214,9 @@ surahPages(102,[
 </section>`],
 ["العبرة","book","","","","",`<section class="pg book" data-part="العبرة" data-kind="book">
 <div class="head"><p><span>السورة</span> <b>التكاثر</b></p><p><span>التاريخ</span> <b class="today"></b></p></div>
-<div class="jot"><p class="side ink1">المقارنة</p><p class="hand"><span class="ln" style="--i:0"><span>لا تنشغل بمن يملك أكثر منك،</span></span><span class="ln" style="--i:1"><span><mark class="m1">فهذا السباق آخره القبر.</mark></span></span></p></div>
-<div class="jot"><p class="side ink1">المال</p><p class="hand"><span class="ln" style="--i:2"><span>مالك الذي يبقى لك حقًّا،</span></span><span class="ln" style="--i:3"><span><mark class="m1">هو ما قدّمته لله.</mark></span></span></p></div>
-<div class="jot"><p class="side ink2">اليقين</p><p class="hand"><span class="ln" style="--i:4"><span>لو رأيت الآخرة أمامك الآن،</span></span><span class="ln" style="--i:5"><span><mark class="m2">فبأيّ عمل تبدأ؟ ابدأ به.</mark></span></span></p></div>
-<div class="jot"><p class="side ink3">النعمة</p><p class="hand"><span class="ln" style="--i:6"><span>إذا شربت اليوم ماءً باردًا،</span></span><span class="ln" style="--i:7"><span><mark class="m3">فاحمد الله، فإنك مسؤول عنه.</mark></span></span></p></div>
-<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>تصدّق اليوم ولو بشيء يسير، ولا تخبر به أحدًا.</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
+<div class="jot"><p class="side ink1">المقارنة</p><p class="hand"><span class="ln" style="--i:0"><span>لا تنشغل بمن يملك أكثر منك،</span></span><span class="ln" style="--i:1"><span><mark class="m1">فهذا السباق آخره القبر.</mark></span></span></p><p class="src">الآيتان ١ و٢، وابن عثيمين</p></div>
+<div class="jot"><p class="side ink1">المال</p><p class="hand"><span class="ln" style="--i:2"><span>مالك الذي يبقى لك حقًّا،</span></span><span class="ln" style="--i:3"><span><mark class="m1">هو ما قدّمته لله.</mark></span></span></p><p class="src">الآية ١، والبخاري ٦٤٤٢، ومسلم ٢٩٥٨</p></div>
+<div class="jot"><p class="side ink2">اليقين</p><p class="hand"><span class="ln" style="--i:4"><span>لو رأيت الآخرة أمامك الآن،</span></span><span class="ln" style="--i:5"><span><mark class="m2">فبأيّ عمل تبدأ؟ ابدأ به.</mark></span></span></p><p class="src">الآية ٥، والسعدي</p></div>
+<div class="jot"><p class="side ink3">النعمة</p><p class="hand"><span class="ln" style="--i:6"><span>إذا شربت اليوم ماءً باردًا،</span></span><span class="ln" style="--i:7"><span><mark class="m3">فاحمد الله، فإنك مسؤول عنه.</mark></span></span></p><p class="src">الآية ٨، والترمذي ٣٣٥٨، صحيح</p></div>
+<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>تصدّق اليوم ولو بشيء يسير، ولا تخبر به أحدًا.</p><p class="src">البقرة ٢٧١، وصحيح البخاري ١٤١٧</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
 </section>`]])

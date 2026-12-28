@@ -19,6 +19,7 @@ surahPages(114,[
 <p>رقم ١١٤، آخر المصحف</p>
 <p>نزلت مع الفلق</p>
 </div>
+<p class="src">الأعراف ٢٧، والتفسير الميسر، وصحيح مسلم ٨١٤</p>
 </section>`],
 ["السياق","sky","#16122E","#35324C","#171331","#1B1740",`<section class="pg scene s1 " data-part="السياق" data-kind="sky" data-bar="#16122E" data-chip="#35324C" style="--top:#171331;--bot:#1B1740;--box:rgba(13,16,46,.5);--shade:rgba(16,14,39,0.66);background:linear-gradient(180deg,#171331 0%,#2C2459 30%,#4E3B86 56%,#8568B8 80%,#CDB2EA 99.2%,var(--bot) 0)">
 <div class="next-sky" style="background:linear-gradient(180deg,#171331 0%,#292156 30%,#453479 56%,#7357A5 80%,#A98BCB 99.2%,var(--bot) 0)"></div>
@@ -30,6 +31,7 @@ surahPages(114,[
 <p class="r " style="--i:2">ومرّ رجلان من الأنصار، فلما رأياه أسرعا، فقال لهما: «عَلَى رِسْلِكُمَا، إِنَّهَا صَفِيَّةُ»، أي: تمهّلا. قالا: سبحان الله يا رسول الله! فقال:</p>
 <div class="r hd " style="--i:3"><p class="m">«إِنَّ الشَّيْطَانَ يَجْرِي مِنَ الْإِنْسَانِ مَجْرَى الدَّمِ»</p><p class="ref">صحيح البخاري ٣٢٨١</p></div>
 <p class="r " style="--i:4">خشي ﷺ أن يلقي الشيطان في قلبيهما سوءًا. وفي هذه السورة علّمنا الله أن نستعيذ به من شرّ هذا العدوّ.</p>
+<p class="r src" style="--i:5">صحيح البخاري ٢٠٣٥، والأعراف ٢٧</p>
 </div>
 </section>`],
 ["السياق","sky","#16122E","#35324C","#171331","#1B1740",`<section class="pg scene s2 " data-part="السياق" data-kind="sky" data-bar="#16122E" data-chip="#35324C" style="--top:#171331;--bot:#1B1740;--box:rgba(13,16,46,.5);--shade:rgba(16,14,39,0.66);background:linear-gradient(180deg,#171331 0%,#292156 30%,#453479 56%,#7357A5 80%,#A98BCB 99.2%,var(--bot) 0)">
@@ -41,6 +43,7 @@ surahPages(114,[
 <p class="r " style="--i:1">كان النبي ﷺ يستعيذ بالله من الجنّ ومن عين الإنسان، حتى نزلت عليه الفلق والناس. يقول أبو سعيد الخدري رضي الله عنه:</p>
 <div class="r hd " style="--i:2"><p class="m">«فَلَمَّا نَزَلَتَا أَخَذَ بِهِمَا وَتَرَكَ مَا سِوَاهُمَا»</p><p class="ref">سنن الترمذي ٢٠٥٨، صحّحه الألباني</p></div>
 <p class="r " style="--i:3">ففيهما، على قِصَرهما، استعاذة بالله من الشرّ كله.</p>
+<p class="r src" style="--i:4">السعدي</p>
 </div>
 </section>`],
 ["السياق","sky","#16122E","#35324C","#171331","#1B1740",`<section class="pg scene s3 " data-part="السياق" data-kind="sky" data-bar="#16122E" data-chip="#35324C" style="--top:#171331;--bot:#1B1740;--box:rgba(13,16,46,.5);--shade:rgba(16,14,39,0.66);background:linear-gradient(180deg,#171331 0%,#241E4E 30%,#3B2F6E 56%,#5D488D 80%,#8168A9 99.2%,var(--bot) 0)">
@@ -53,15 +56,17 @@ surahPages(114,[
 <div class="r hd " style="--i:2"><p class="m">«أَلَمْ تَرَ آيَاتٍ أُنْزِلَتِ اللَّيْلَةَ لَمْ يُرَ مِثْلُهُنَّ قَطُّ»</p><p class="ref">صحيح مسلم ٨١٤</p></div>
 <p class="r " style="--i:3">ثم سمّى له الفلق والناس. فما نزل في الاستعاذة بالله شيء يشبههما.</p>
 <p class="r fine" style="--i:4">والأقرب أنها كانت ليلة في المدينة، فعقبة لم يُسلم إلا بعد الهجرة. وما كُتب في بعض المصاحف من أن السورتين مكيتان، فهو قول آخر لأهل العلم.</p>
+<p class="r src" style="--i:5">ابن كثير، وأسد الغابة، وابن عاشور</p>
 </div>
 </section>`],
 ["السياق","sky","#16122E","#35324C","#171331","#1B1740",`<section class="pg scene s4 " data-part="السياق" data-kind="sky" data-bar="#16122E" data-chip="#35324C" style="--top:#171331;--bot:#1B1740;--box:rgba(13,16,46,.5);--shade:rgba(16,14,39,0.66);background:linear-gradient(180deg,#171331 0%,#221D4D 30%,#372F6D 56%,#524589 80%,#705EA4 99.2%,var(--bot) 0)">
 <div class="next-sky" style="background:linear-gradient(180deg,#171331 0%,#211B47 30%,#332B66 56%,#483D7D 80%,#5F5093 99.2%,var(--bot) 0)"></div>
-<div class="art" style="--im:url(s/114/4-af81d041.webp)"><svg class="st" width="1080" height="1620" viewBox="0 0 1080 1620" style="left:0px;top:0px;" aria-hidden="true"><g stroke="#FFF3D6" stroke-linecap="round" fill="none"><path d="M397 37h0M659 1148h0M747 54h0" stroke-width="3"></path><path d="M822 26h0M187 24h0" stroke-width="3.8"></path><path d="M1028 53h0M301 1149h0M162 1235h0M967 1145h0M63 43h0M306 17h0M753 34h0" stroke-width="4.6"></path><path d="M460 51h0M342 1209h0M122 1240h0M402 1211h0M13 1100h0M379 60h0M352 40h0M175 60h0" stroke-width="5.8"></path></g></svg><div class="px" style="left:183.2px;top:1087.2px;width:633.2px;height:169.1px" aria-hidden="true"><div class="mv twinkle t1" style=""><svg width="633.2" height="169.1" viewBox="0 0 633.2 169.1"><g stroke="#FFF3D6" stroke-linecap="round" fill="none"><path d="M8 98h0" stroke-width="3"></path><path d="M625 49h0" stroke-width="3.8"></path><path d="M204 119h0M81 8h0" stroke-width="4.6"></path><path d="M424 9h0M513 161h0M186 38h0M578 28h0" stroke-width="5.8"></path></g></svg></div></div><div class="px" style="left:8.8px;top:1090.2px;width:942px;height:159.1px" aria-hidden="true"><div class="mv twinkle t2" style=""><svg width="942" height="159.1" viewBox="0 0 942 159.1"><g stroke="#FFF3D6" stroke-linecap="round" fill="none"><path d="M481 8h0M225 151h0M785 54h0M561 30h0" stroke-width="3"></path><path d="M693 86h0M8 48h0" stroke-width="3.8"></path><path d="M610 40h0M934 125h0" stroke-width="4.6"></path></g></svg></div></div><div class="plq" style="left:610px;top:392px;--k:0"><p style="font-size:calc((54px)*var(--tz,1)*var(--ts,1))">«يَا عُقْبَةُ، قُلْ»</p></div><div class="say" style="left:76px;top:530px;--k:0"><p class="tl" style="font-size:calc((44px)*var(--tz,1)*var(--ts,1));background:#FFF1DC;color:#4A1F3F;--b:#FFF1DC">ماذا أقول يا رسول الله؟</p></div><p class="tip" style="left:390px;top:662px;--k:3;font-size:calc((42px)*var(--tz,1)*var(--ts,1));width:300px">فسكت عنه</p><div class="plq" style="left:610px;top:752px;--k:4"><p style="font-size:calc((54px)*var(--tz,1)*var(--ts,1))">«يَا عُقْبَةُ، قُلْ»</p></div><div class="say" style="left:76px;top:890px;--k:1.6"><p class="tl" style="font-size:calc((44px)*var(--tz,1)*var(--ts,1));background:#FFF1DC;color:#4A1F3F;--b:#FFF1DC">ماذا أقول يا رسول الله؟</p></div><i class="im" style="left:-6px;top:1037px;width:1092px;height:583px;background-position:0px 0px"></i><p class="tip" style="left:340px;top:1022px;--k:7;font-size:calc((42px)*var(--tz,1)*var(--ts,1));width:400px">فسكت عنه ثانيةً</p></div>
+<div class="art" style="--im:url(s/114/4-01a48bdc.webp)"><svg class="st" width="1080" height="1620" viewBox="0 0 1080 1620" style="left:0px;top:0px;" aria-hidden="true"><g stroke="#FFF3D6" stroke-linecap="round" fill="none"><path d="M397 37h0M659 1148h0M747 54h0" stroke-width="3"></path><path d="M822 26h0M187 24h0" stroke-width="3.8"></path><path d="M1028 53h0M301 1149h0M162 1235h0M967 1145h0M63 43h0M306 17h0M753 34h0" stroke-width="4.6"></path><path d="M460 51h0M342 1209h0M122 1240h0M402 1211h0M13 1100h0M379 60h0M352 40h0M175 60h0" stroke-width="5.8"></path></g></svg><div class="px" style="left:183.2px;top:1087.2px;width:633.2px;height:169.1px" aria-hidden="true"><div class="mv twinkle t1" style=""><svg width="633.2" height="169.1" viewBox="0 0 633.2 169.1"><g stroke="#FFF3D6" stroke-linecap="round" fill="none"><path d="M8 98h0" stroke-width="3"></path><path d="M625 49h0" stroke-width="3.8"></path><path d="M204 119h0M81 8h0" stroke-width="4.6"></path><path d="M424 9h0M513 161h0M186 38h0M578 28h0" stroke-width="5.8"></path></g></svg></div></div><div class="px" style="left:8.8px;top:1090.2px;width:942px;height:159.1px" aria-hidden="true"><div class="mv twinkle t2" style=""><svg width="942" height="159.1" viewBox="0 0 942 159.1"><g stroke="#FFF3D6" stroke-linecap="round" fill="none"><path d="M481 8h0M225 151h0M785 54h0M561 30h0" stroke-width="3"></path><path d="M693 86h0M8 48h0" stroke-width="3.8"></path><path d="M610 40h0M934 125h0" stroke-width="4.6"></path></g></svg></div></div><div class="plq" style="left:610px;top:476px;--k:0"><p style="font-size:calc((54px)*var(--tz,1)*var(--ts,1))">«يَا عُقْبَةُ، قُلْ»</p></div><div class="say" style="left:76px;top:606px;--k:0"><p class="tl" style="font-size:calc((44px)*var(--tz,1)*var(--ts,1));background:#FFF1DC;color:#4A1F3F;--b:#FFF1DC">ماذا أقول يا رسول الله؟</p></div><p class="tip" style="left:390px;top:732px;--k:3;font-size:calc((42px)*var(--tz,1)*var(--ts,1));width:300px">فسكت عنه</p><div class="plq" style="left:610px;top:814px;--k:4"><p style="font-size:calc((54px)*var(--tz,1)*var(--ts,1))">«يَا عُقْبَةُ، قُلْ»</p></div><div class="say" style="left:76px;top:944px;--k:1.6"><p class="tl" style="font-size:calc((44px)*var(--tz,1)*var(--ts,1));background:#FFF1DC;color:#4A1F3F;--b:#FFF1DC">ماذا أقول يا رسول الله؟</p></div><i class="im" style="left:-6px;top:1037px;width:1092px;height:583px;background-position:0px 0px"></i><p class="tip" style="left:340px;top:1064px;--k:7;font-size:calc((42px)*var(--tz,1)*var(--ts,1));width:400px">فسكت عنه ثانيةً</p></div>
 <i class="rail"></i>
 <div class="tale">
 <h2 class="r" style="--i:0">يا عقبة، قُلْ</h2>
 <p class="r " style="--i:1">وكان عقبة رضي الله عنه يمشي يومًا مع النبي ﷺ، فقال له كلمة واحدة:</p>
+<p class="r src" style="--i:2">سنن النسائي ٥٤٣٨، حسن صحيح</p>
 </div>
 </section>`],
 ["السياق","sky","#16122E","#35324C","#171331","#1B1740",`<section class="pg scene s5 " data-part="السياق" data-kind="sky" data-bar="#16122E" data-chip="#35324C" style="--top:#171331;--bot:#1B1740;--box:rgba(13,16,46,.5);--shade:rgba(16,14,39,0.66);background:linear-gradient(180deg,#171331 0%,#211B47 30%,#332B66 56%,#483D7D 80%,#5F5093 99.2%,var(--bot) 0)">
@@ -97,6 +102,7 @@ surahPages(114,[
 <div class="r hd " style="--i:2"><p class="m">«كُنْتُ أَقْرَأُ عَلَيْهِ، وَأَمْسَحُ بِيَدِهِ رَجَاءَ بَرَكَتِهَا»</p><p class="ref">صحيح البخاري ٥٠١٦</p></div>
 <p class="r " style="--i:3">تقرأ هي، ثم تمسح على جسده بيده هو ﷺ، ترجو بركتها.</p>
 <p class="r end" style="--i:4">هكذا لازم ﷺ السورتين، من ليلة نزولهما إلى مرضه الأخير.</p>
+<p class="r src" style="--i:5">صحيح البخاري ٤٤٣٩</p>
 </div>
 </section>`],
 ["فضل السورة","fad","","","","",`<section class="pg fad" data-part="فضل السورة" data-kind="fad" style="--k:0.8">
@@ -131,9 +137,9 @@ surahPages(114,[
 <div class="w c1" data-w="2"><p class="q">مَلِكِ ٱلنَّاسِ</p><p class="means">المتصرّف في كل شؤونهم</p></div>
 <div class="w c1" data-w="3"><p class="q">إِلَٰهِ ٱلنَّاسِ</p><p class="means">معبودهم الحق، لا إله غيره</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>قل: ألجأ إلى الله وحده، فهو ربّ الناس الذي خلقهم، وملكهم الذي يتصرّف في أمورهم كلها، ومعبودهم الذي لا يستحق العبادة سواه.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>قل: ألجأ إلى الله وحده، فهو ربّ الناس الذي خلقهم، وملكهم الذي يتصرّف في أمورهم كلها، ومعبودهم الذي لا يستحق العبادة سواه. <span class="src">التفسير الميسر، والمختصر، وابن عاشور</span></p></div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c2 snug" data-part="التفسير" data-kind="taf" style="--k:0.95;--kv:0.9">
+["التفسير","taf","","","","",`<section class="pg taf c2 snug" data-part="التفسير" data-kind="taf" style="--k:0.89;--kv:0.86">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path"><b class="ink1">بمَن؟</b><b class="c2 on">من ماذا؟</b><b class="ink3">مِمَّن؟</b></div>
 <h2>من ماذا تستعيذ؟</h2>
@@ -145,10 +151,10 @@ surahPages(114,[
 <div class="w c2" data-w="2"><p class="q">يُوَسۡوِسُ</p><p class="means">يزيّن الشرّ ويبثّ الشكوك</p></div>
 <div class="w c2" data-w="3"><p class="q">فِي صُدُورِ ٱلنَّاسِ</p><p class="means">في قلوبهم</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>تستعيذ بالله من شرّ الشيطان، فهو يوسوس لك إذا غفلت، فإذا ذكرت الله تأخّر عنك واختفى.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>تستعيذ بالله من شرّ الشيطان، فهو يوسوس لك إذا غفلت، فإذا ذكرت الله تأخّر عنك واختفى. <span class="src">التفسير الميسر، والمختصر، والبغوي</span></p></div>
 <div class="extra"><p>وقد يمرّ بقلبك خاطر سوء لم ترده، فلا تحزن. قال النبي ﷺ: <b class="ink2">«إِنَّ اللَّهَ تَجَاوَزَ لِي عَنْ أُمَّتِي مَا وَسْوَسَتْ بِهِ صُدُورُهَا، مَا لَمْ تَعْمَلْ أَوْ تَكَلَّمْ»</b>. فلا إثم عليك فيه ما لم تعمل به أو تنطق. <span class="src">صحيح البخاري ٢٥٢٨</span></p></div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c3 snug" data-part="التفسير" data-kind="taf" style="--k:1.01;--kv:1.32">
+["التفسير","taf","","","","",`<section class="pg taf c3 snug" data-part="التفسير" data-kind="taf" style="--k:0.98;--kv:1">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path"><b class="ink1">بمَن؟</b><b class="ink2">من ماذا؟</b><b class="c3 on">مِمَّن؟</b></div>
 <h2>مِمَّن تأتي الوسوسة؟</h2>
@@ -158,7 +164,7 @@ surahPages(114,[
 <div class="w c3" data-w="1"><p class="q">وَٱلنَّاسِ</p><p class="means">ومن الناس من يوسوس أيضًا</p></div>
 </div>
 <p class="care"><b>انتبه:</b> «الجِنّة» هنا بكسر الجيم، ومعناها الجنّ. أما «الجَنّة» بفتحها، فدار النعيم في الآخرة.</p>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>الذي يوسوس لك قد يكون شيطانًا من الجنّ لا تراه، وقد يكون إنسانًا يزيّن لك المعصية.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>الذي يوسوس لك قد يكون شيطانًا من الجنّ لا تراه، وقد يكون إنسانًا يزيّن لك المعصية. <span class="src">المختصر، وابن عثيمين</span></p></div>
 <div class="extra"><p>وشكا عثمان بن أبي العاص رضي الله عنه إلى النبي ﷺ أن الشيطان يلبّس عليه صلاته، فأمره إذا أحسّ به أن يستعيذ بالله منه، ويتفل على يساره ٣ مرات، أي ينفخ نفخًا معه ريق يسير. قال عثمان: «فَفَعَلْتُ ذَلِكَ فَأَذْهَبَهُ اللَّهُ عَنِّي». <span class="src">صحيح مسلم ٢٢٠٣</span></p></div>
 </section>`],
 ["الإعجاز","gem","","","","",`<section class="pg gem" data-part="الإعجاز" data-kind="gem">
@@ -198,9 +204,9 @@ surahPages(114,[
 </section>`],
 ["العبرة","book","","","","",`<section class="pg book" data-part="العبرة" data-kind="book">
 <div class="head"><p><span>السورة</span> <b>الناس</b></p><p><span>التاريخ</span> <b class="today"></b></p></div>
-<div class="jot"><p class="side ink1">بمَن؟</p><p class="hand"><span class="ln" style="--i:0"><span>إذا خفت أحدًا فالجأ إلى الله،</span></span><span class="ln" style="--i:1"><span><mark class="m1">فأمر الناس كلهم بيده.</mark></span></span></p></div>
-<div class="jot"><p class="side ink2">من ماذا؟</p><p class="hand"><span class="ln" style="--i:2"><span>الشيطان يقترب منك إذا غفلت،</span></span><span class="ln" style="--i:3"><span><mark class="m2">ويبتعد إذا ذكرت الله.</mark></span></span></p></div>
-<div class="jot"><p class="side ink2">الخاطرة</p><p class="hand"><span class="ln" style="--i:4"><span>لا تحزن إن مرّ بقلبك خاطر سوء،</span></span><span class="ln" style="--i:5"><span><mark class="m2">ما دمت لم تعمل به ولم تنطق.</mark></span></span></p></div>
-<div class="jot"><p class="side ink3">مِمَّن؟</p><p class="hand"><span class="ln" style="--i:6"><span>من الناس من يوسوس كالشيطان،</span></span><span class="ln" style="--i:7"><span><mark class="m3">فاختر من تصاحب.</mark></span></span></p></div>
-<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>قبل نومك، اجمع كفّيك وانفث فيهما، واقرأ الإخلاص والفلق والناس، ثم امسح بهما جسدك، ٣ مرات.</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
+<div class="jot"><p class="side ink1">بمَن؟</p><p class="hand"><span class="ln" style="--i:0"><span>إذا خفت أحدًا فالجأ إلى الله،</span></span><span class="ln" style="--i:1"><span><mark class="m1">فأمر الناس كلهم بيده.</mark></span></span></p><p class="src">الآيات ١ إلى ٣، والسعدي، وابن عاشور</p></div>
+<div class="jot"><p class="side ink2">من ماذا؟</p><p class="hand"><span class="ln" style="--i:2"><span>الشيطان يقترب منك إذا غفلت،</span></span><span class="ln" style="--i:3"><span><mark class="m2">ويبتعد إذا ذكرت الله.</mark></span></span></p><p class="src">الآية ٤، والمختصر، والميسر</p></div>
+<div class="jot"><p class="side ink2">الخاطرة</p><p class="hand"><span class="ln" style="--i:4"><span>لا تحزن إن مرّ بقلبك خاطر سوء،</span></span><span class="ln" style="--i:5"><span><mark class="m2">ما دمت لم تعمل به ولم تنطق.</mark></span></span></p><p class="src">الآية ٥، والبخاري ٢٥٢٨</p></div>
+<div class="jot"><p class="side ink3">مِمَّن؟</p><p class="hand"><span class="ln" style="--i:6"><span>من الناس من يوسوس كالشيطان،</span></span><span class="ln" style="--i:7"><span><mark class="m3">فاختر من تصاحب.</mark></span></span></p><p class="src">الآية ٦، والسعدي، والبخاري ٢١٠١</p></div>
+<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>قبل نومك، اجمع كفّيك وانفث فيهما، واقرأ الإخلاص والفلق والناس، ثم امسح بهما جسدك، ٣ مرات.</p><p class="src">صحيح البخاري ٥٠١٧</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
 </section>`]])

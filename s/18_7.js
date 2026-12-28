@@ -1,4 +1,5 @@
 // سورة الكهف: احذروا إبليس، الآيات 50 إلى 59
+// الغلاف: الآية ٣٤، والسعدي، والتفسير الميسر
 // التفسير ٥٠ من «وإذ قلنا» إلى «أمر ربه»: التفسير الميسر، والسعدي
 // التفسير ٥٠ من «أفتتخذونه» إلى «بدلا»: السعدي، والتفسير الميسر
 // التفسير ٥١: التفسير الميسر، والسعدي
@@ -21,6 +22,7 @@ surahPages("18_7",[
 <div class="facts">
 <p>الآيات ٥٠ إلى ٥٩</p>
 </div>
+<p class="src">الآية ٣٤، والسعدي، والتفسير الميسر</p>
 </section>`],
 ["السورة","mus","","","","",`<section class="pg mus rest" data-part="السورة" data-kind="mus" style="--vq:65px">
 <svg class="band" width="1080" height="1620" viewBox="0 0 1080 1620" aria-hidden="true"><use href="#band"/></svg>
@@ -183,9 +185,9 @@ surahPages("18_7",[
 </section>`],
 ["العبرة","book","","","","",`<section class="pg book" data-part="العبرة" data-kind="book">
 <div class="head"><p><span>السورة</span> <b>الكهف</b></p><p><span>التاريخ</span> <b class="today"></b></p></div>
-<div class="jot"><p class="side ink1">عدو</p><p class="hand"><span class="ln" style="--i:0"><span>لا تسمع لوسوسة الشيطان.</span></span><span class="ln" style="--i:1"><span><mark class="m1">فهو عدوّ أبيك آدم، وعدوّك.</mark></span></span></p></div>
-<div class="jot"><p class="side ink2">جدلا</p><p class="hand"><span class="ln" style="--i:2"><span>إذا ظهر لك الحق، فاقبله.</span></span><span class="ln" style="--i:3"><span><mark class="m2">ولا تجادل لتغلب غيرك.</mark></span></span></p></div>
-<div class="jot"><p class="side ink3">فأعرض</p><p class="hand"><span class="ln" style="--i:4"><span>إذا سمعت آيةً تنصحك، فاعمل بها.</span></span><span class="ln" style="--i:5"><span><mark class="m3">ولا تُدِر لها ظهرك.</mark></span></span></p></div>
-<div class="jot"><p class="side ink3">الغفور</p><p class="hand"><span class="ln" style="--i:6"><span>إذا أخطأت، فاستغفر الله فورًا.</span></span><span class="ln" style="--i:7"><span><mark class="m3">فهو الغفور ذو الرحمة.</mark></span></span></p></div>
-<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>تذكّر خطأً وقعت فيه،<br>واستغفر الله، واعزم ألا تعود إليه.</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
+<div class="jot"><p class="side ink1">عدو</p><p class="hand"><span class="ln" style="--i:0"><span>لا تسمع لوسوسة الشيطان.</span></span><span class="ln" style="--i:1"><span><mark class="m1">فهو عدوّ أبيك آدم، وعدوّك.</mark></span></span></p><p class="src">الآية ٥٠، وابن كثير، والسعدي</p></div>
+<div class="jot"><p class="side ink2">جدلا</p><p class="hand"><span class="ln" style="--i:2"><span>إذا ظهر لك الحق، فاقبله.</span></span><span class="ln" style="--i:3"><span><mark class="m2">ولا تجادل لتغلب غيرك.</mark></span></span></p><p class="src">الآية ٥٤، وابن عثيمين، والسعدي</p></div>
+<div class="jot"><p class="side ink3">فأعرض</p><p class="hand"><span class="ln" style="--i:4"><span>إذا سمعت آيةً تنصحك، فاعمل بها.</span></span><span class="ln" style="--i:5"><span><mark class="m3">ولا تُدِر لها ظهرك.</mark></span></span></p><p class="src">الآية ٥٧، والسعدي، وابن كثير</p></div>
+<div class="jot"><p class="side ink3">الغفور</p><p class="hand"><span class="ln" style="--i:6"><span>إذا أخطأت، فاستغفر الله فورًا.</span></span><span class="ln" style="--i:7"><span><mark class="m3">فهو الغفور ذو الرحمة.</mark></span></span></p><p class="src">الآية ٥٨، والسعدي</p></div>
+<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>تذكّر خطأً وقعت فيه،<br>واستغفر الله، واعزم ألا تعود إليه.</p><p class="src">الآية ٥٨، وآل عمران ١٣٥، والسعدي</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
 </section>`]])

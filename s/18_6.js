@@ -1,4 +1,5 @@
 // سورة الكهف: مثل الدنيا ويوم الحساب، الآيات 45 إلى 49
+// الغلاف: السعدي، والتفسير الميسر
 // التفسير ٤٥: التفسير الميسر، والسعدي، وابن عاشور
 // التفسير ٤٦: السعدي، والتفسير الميسر
 // التفسير ٤٧: التفسير الميسر، والسعدي
@@ -16,6 +17,7 @@ surahPages("18_6",[
 <div class="facts">
 <p>الآيات ٤٥ إلى ٤٩</p>
 </div>
+<p class="src">السعدي، والتفسير الميسر</p>
 </section>`],
 ["السورة","mus","","","","",`<section class="pg mus rest" data-part="السورة" data-kind="mus" style="--vq:63px">
 <svg class="band" width="1080" height="1620" viewBox="0 0 1080 1620" aria-hidden="true"><use href="#band"/></svg>
@@ -115,9 +117,9 @@ surahPages("18_6",[
 </section>`],
 ["العبرة","book","","","","",`<section class="pg book" data-part="العبرة" data-kind="book">
 <div class="head"><p><span>السورة</span> <b>الكهف</b></p><p><span>التاريخ</span> <b class="today"></b></p></div>
-<div class="jot"><p class="side ink1">هشيما</p><p class="hand"><span class="ln" style="--i:0"><span>افرح بجمال الدنيا، ولا تتعلّق بها.</span></span><span class="ln" style="--i:1"><span><mark class="m1">فهي كنباتٍ يخضرّ ثم ييبس.</mark></span></span></p></div>
-<div class="jot"><p class="side ink2">والباقيات</p><p class="hand"><span class="ln" style="--i:2"><span>اجمع الأعمال الصالحة كما تجمع مالك.</span></span><span class="ln" style="--i:3"><span><mark class="m2">فهي التي تبقى معك.</mark></span></span></p></div>
-<div class="jot"><p class="side ink3">صغيرة</p><p class="hand"><span class="ln" style="--i:4"><span>لا تستصغر حسنةً ولا ذنبًا.</span></span><span class="ln" style="--i:5"><span><mark class="m3">فكل شيءٍ مكتوبٌ في كتابك.</mark></span></span></p></div>
-<div class="jot"><p class="side ink3">ولا يظلم</p><p class="hand"><span class="ln" style="--i:6"><span>لا تظلم أحدًا، ولو بكلمة.</span></span><span class="ln" style="--i:7"><span><mark class="m3">فالله لا يظلم أحدًا.</mark></span></span></p></div>
-<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>قل قبل أن تنام: سبحان الله، والحمد لله،<br>ولا إله إلا الله، والله أكبر.</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
+<div class="jot"><p class="side ink1">هشيما</p><p class="hand"><span class="ln" style="--i:0"><span>افرح بجمال الدنيا، ولا تتعلّق بها.</span></span><span class="ln" style="--i:1"><span><mark class="m1">فهي كنباتٍ يخضرّ ثم ييبس.</mark></span></span></p><p class="src">الآية ٤٥، وابن عثيمين، وابن كثير</p></div>
+<div class="jot"><p class="side ink2">والباقيات</p><p class="hand"><span class="ln" style="--i:2"><span>اجمع الأعمال الصالحة كما تجمع مالك.</span></span><span class="ln" style="--i:3"><span><mark class="m2">فهي التي تبقى معك.</mark></span></span></p><p class="src">الآية ٤٦، والسعدي</p></div>
+<div class="jot"><p class="side ink3">صغيرة</p><p class="hand"><span class="ln" style="--i:4"><span>لا تستصغر حسنةً ولا ذنبًا.</span></span><span class="ln" style="--i:5"><span><mark class="m3">فكل شيءٍ مكتوبٌ في كتابك.</mark></span></span></p><p class="src">الآية ٤٩، والسعدي، ومسلم ٢٦٢٦</p></div>
+<div class="jot"><p class="side ink3">ولا يظلم</p><p class="hand"><span class="ln" style="--i:6"><span>لا تظلم أحدًا، ولو بكلمة.</span></span><span class="ln" style="--i:7"><span><mark class="m3">فالله لا يظلم أحدًا.</mark></span></span></p><p class="src">الآية ٤٩، ومسلم ٢٥٧٧ و٢٥٨١</p></div>
+<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>قل قبل أن تنام: سبحان الله، والحمد لله،<br>ولا إله إلا الله، والله أكبر.</p><p class="src">الآية ٤٦، وابن كثير، وصحيح مسلم ٢١٣٧</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
 </section>`]])

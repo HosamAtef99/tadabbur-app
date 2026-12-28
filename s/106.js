@@ -17,6 +17,7 @@ surahPages(106,[
 <p>آياتها ٤</p>
 <p>رقم ١٠٦ في المصحف</p>
 </div>
+<p class="src">المختصر، وابن كثير</p>
 </section>`],
 ["السياق","sky","#132037","#333F54","#14223A","#232C36",`<section class="pg scene s1  dim" data-part="السياق" data-kind="sky" data-bar="#132037" data-chip="#333F54" style="--top:#14223A;--bot:#232C36;--box:rgba(10,18,32,.5);--shade:rgba(21,27,33,0.66);--dim:0.3;background:linear-gradient(180deg,#14223A 0%,#2A4361 30%,#5B7488 56%,#BDA383 80%,#F6DDB0 99.2%,var(--bot) 0)">
 <div class="next-sky" style="background:linear-gradient(180deg,#14223A 0%,#38475C 30%,#7D7C78 56%,#CDA573 80%,#F8E0B2 99.2%,var(--bot) 0)"></div>
@@ -53,6 +54,7 @@ surahPages(106,[
 <p class="q r " style="--i:3">أَوَلَمۡ يَرَوۡاْ أَنَّا جَعَلۡنَا حَرَمًا ءَامِنࣰا وَيُتَخَطَّفُ ٱلنَّاسُ مِنۡ حَوۡلِهِمۡ</p>
 <p class="r gl" style="--i:3"><span class="ref">العنكبوت ٦٧</span></p>
 <p class="r " style="--i:4">أي جعل الله الحرم آمنًا، والناس من حوله يُؤخذون ويُنهبون.</p>
+<p class="r src" style="--i:6">البغوي، والطبري</p>
 </div>
 </section>`],
 ["السياق","sky","#132037","#333F54","#14223A","#232C36",`<section class="pg scene s4 " data-part="السياق" data-kind="sky" data-bar="#132037" data-chip="#333F54" style="--top:#14223A;--bot:#232C36;--box:rgba(10,18,32,.5);--shade:rgba(21,27,33,0.66);background:linear-gradient(180deg,#14223A 0%,#1C2F4B 30%,#2E4968 56%,#56718C 80%,#A3B3BA 99.2%,var(--bot) 0)">
@@ -88,6 +90,7 @@ surahPages(106,[
 <p class="q r " style="--i:3">فَلۡيَعۡبُدُواْ رَبَّ هَٰذَا ٱلۡبَيۡتِ</p>
 <p class="q r " style="--i:4">ٱلَّذِيٓ أَطۡعَمَهُم مِّن جُوعࣲ<br>وَءَامَنَهُم مِّنۡ خَوۡفِۭ</p>
 <p class="r " style="--i:5">فليعبدوا ربّ البيت، لا الحجارة التي حوله.</p>
+<p class="r src" style="--i:6">البغوي، وابن كثير، وصحيح البخاري ٤٢٨٧</p>
 </div>
 </section>`],
 ["السياق","sky","#132037","#333F54","#14223A","#232C36",`<section class="pg scene s7 " data-part="السياق" data-kind="sky" data-bar="#132037" data-chip="#333F54" style="--top:#14223A;--bot:#232C36;--box:rgba(10,18,32,.5);--shade:rgba(21,27,33,0.66);background:linear-gradient(180deg,#14223A 0%,#2F435C 30%,#5D6E82 56%,#AC9B88 80%,#EFDAB2 99.2%,var(--bot) 0)">
@@ -101,6 +104,7 @@ surahPages(106,[
 <p class="r " style="--i:3">أي سبع سنين من القحط، كالتي كانت في زمن يوسف عليه السلام. فأصابهم الجوع حتى أكلوا الجلود والميتة.</p>
 <p class="r " style="--i:4">وجاء أبو سفيان إلى النبي ﷺ يقول: إن قومك قد هلكوا، فادعُ الله لهم.</p>
 <p class="r " style="--i:5">فمن الذي كان يطعمهم من جوع، غير الله؟</p>
+<p class="r src" style="--i:6">يوسف ٤٨، وابن عاشور</p>
 </div>
 </section>`],
 ["السياق","sky","#132037","#333F54","#14223A","#232C36",`<section class="pg scene s8 last" data-part="السياق" data-kind="sky" data-bar="#132037" data-chip="#333F54" style="--top:#14223A;--bot:#232C36;--box:rgba(10,18,32,.5);--shade:rgba(21,27,33,0.66);background:linear-gradient(180deg,#14223A 0%,#3D3E4B 30%,#7A695E 56%,#B8936E 80%,#E7C997 99.2%,var(--bot) 0)">
@@ -113,6 +117,7 @@ surahPages(106,[
 <div class="r hd " style="--i:2"><p class="m">«جَاءَ الْحَقُّ وَزَهَقَ الْبَاطِلُ»</p><p class="ref">صحيح البخاري ٤٢٨٧</p></div>
 <p class="r " style="--i:3">وأسلمت قريش، فعبدت الله وحده عند بيته.</p>
 <p class="r end" style="--i:4">فتحقّق ما أمرتهم به السورة.</p>
+<p class="r src" style="--i:5">النصر ٢، والسعدي</p>
 </div>
 </section>`],
 ["السورة","mus","","","","",`<section class="pg mus " data-part="السورة" data-kind="mus" style="--vq:85px">
@@ -137,7 +142,7 @@ surahPages(106,[
 <div class="w c1" data-w="2"><p class="q">رِحۡلَةَ ٱلشِّتَآءِ</p><p class="means">إلى اليمن</p></div>
 <div class="w c1" data-w="3"><p class="q">وَٱلصَّيۡفِ</p><p class="means">إلى الشام</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>يسّر الله لقريش رحلتين للتجارة كل عام، يذهبون فيهما ويرجعون آمنين، حتى صارتا عادة مألوفة عندهم.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>يسّر الله لقريش رحلتين للتجارة كل عام، يذهبون فيهما ويرجعون آمنين، حتى صارتا عادة مألوفة عندهم. <span class="src">المختصر، والتفسير الميسر</span></p></div>
 <div class="extra"><p><b class="ink1">*</b> وربطها كثير من المفسرين بسورة الفيل، أي أهلك الله أصحاب الفيل لتبقى قريش آمنة في بلدها. <span class="src">السعدي</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c2 " data-part="التفسير" data-kind="taf" style="--k:1.14;--kv:1.32">
@@ -150,10 +155,10 @@ surahPages(106,[
 <div class="w c2" data-w="1"><p class="q">رَبَّ</p><p class="means">خالق ومالك</p></div>
 <div class="w c2" data-w="2"><p class="q">هَٰذَا ٱلۡبَيۡتِ</p><p class="means">الكعبة</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>فليشكروا الله على هذه النعم، وليعبدوا ربّ الكعبة وحده، ويتركوا الأصنام التي وضعوها حولها.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>فليشكروا الله على هذه النعم، وليعبدوا ربّ الكعبة وحده، ويتركوا الأصنام التي وضعوها حولها. <span class="src">التفسير الميسر، وابن كثير</span></p></div>
 <div class="extra"><p>قال ابن كثير: من استجاب لهذا الأمر، جمع الله له بين أمن الدنيا وأمن الآخرة. ومن عصاه، سلبهما منه.</p></div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c3 snug" data-part="التفسير" data-kind="taf" style="--k:0.97;--kv:0.86">
+["التفسير","taf","","","","",`<section class="pg taf c3 snug" data-part="التفسير" data-kind="taf" style="--k:0.89;--kv:0.86">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path"><b class="ink1">الرحلتان</b><b class="ink2">الأمر</b><b class="c3 on">السبب</b></div>
 <h2>أطعمهم وآمنهم</h2>
@@ -164,7 +169,7 @@ surahPages(106,[
 <div class="w c3" data-w="2"><p class="q">وَءَامَنَهُم</p><p class="means">وجعلهم آمنين</p></div>
 <div class="w c3" data-w="3"><p class="q">مِّنۡ خَوۡفِۭ</p><p class="means">فلم يخافوا</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>فما هم فيه من طعام وأمن هو من عند الله وحده، ليس من أصنامهم، ولا بمهارتهم.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>فما هم فيه من طعام وأمن هو من عند الله وحده، ليس من أصنامهم، ولا بمهارتهم. <span class="src">ابن كثير، والسعدي، وابن عاشور</span></p></div>
 <div class="extra"><p>قال النبي ﷺ: <b class="ink3">«مَنْ أَصْبَحَ مِنْكُمْ آمِنًا فِي سِرْبِهِ، مُعَافًى فِي جَسَدِهِ، عِنْدَهُ قُوتُ يَوْمِهِ، فَكَأَنَّمَا حِيزَتْ لَهُ الدُّنْيَا»</b>. فمن أصبح آمنًا معافى، وعنده طعام يومه، فكأنما جُمعت له الدنيا كلها. <span class="src">الترمذي ٢٣٤٦، حسّنه الألباني</span></p></div>
 </section>`],
 ["الإعجاز","gem","","","","",`<section class="pg gem" data-part="الإعجاز" data-kind="gem">
@@ -193,9 +198,9 @@ surahPages(106,[
 </section>`],
 ["العبرة","book","","","","",`<section class="pg book" data-part="العبرة" data-kind="book">
 <div class="head"><p><span>السورة</span> <b>قريش</b></p><p><span>التاريخ</span> <b class="today"></b></p></div>
-<div class="jot"><p class="side ink1">المألوف</p><p class="hand"><span class="ln" style="--i:0"><span>نعمة ألِفتها، يتمنّاها غيرك،</span></span><span class="ln" style="--i:1"><span><mark class="m1">فانظر حولك واحمد الله.</mark></span></span></p></div>
-<div class="jot"><p class="side ink2">العبادة</p><p class="hand"><span class="ln" style="--i:2"><span>العمل سبب، والله هو الرزّاق،</span></span><span class="ln" style="--i:3"><span><mark class="m2">فاشكره بالصلاة والطاعة.</mark></span></span></p></div>
-<div class="jot"><p class="side ink3">الطعام</p><p class="hand"><span class="ln" style="--i:4"><span>إذا أكلت اليوم حتى شبعت،</span></span><span class="ln" style="--i:5"><span><mark class="m3">فقل الحمد لله من قلبك.</mark></span></span></p></div>
-<div class="jot"><p class="side ink3">الأمان</p><p class="hand"><span class="ln" style="--i:6"><span>وإذا نمت الليلة ولم تخف،</span></span><span class="ln" style="--i:7"><span><mark class="m3">فهذه نعمة حُرم منها كثيرون.</mark></span></span></p></div>
-<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>اكتب ثلاث نعم ألِفتها حتى نسيتها، واشكر الله عليها.</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
+<div class="jot"><p class="side ink1">المألوف</p><p class="hand"><span class="ln" style="--i:0"><span>نعمة ألِفتها، يتمنّاها غيرك،</span></span><span class="ln" style="--i:1"><span><mark class="m1">فانظر حولك واحمد الله.</mark></span></span></p><p class="src">الآية ١، والعنكبوت ٦٧، وابن كثير</p></div>
+<div class="jot"><p class="side ink2">العبادة</p><p class="hand"><span class="ln" style="--i:2"><span>العمل سبب، والله هو الرزّاق،</span></span><span class="ln" style="--i:3"><span><mark class="m2">فاشكره بالصلاة والطاعة.</mark></span></span></p><p class="src">الآيتان ٣ و٤، والمختصر، وابن عثيمين</p></div>
+<div class="jot"><p class="side ink3">الطعام</p><p class="hand"><span class="ln" style="--i:4"><span>إذا أكلت اليوم حتى شبعت،</span></span><span class="ln" style="--i:5"><span><mark class="m3">فقل الحمد لله من قلبك.</mark></span></span></p><p class="src">الآية ٤، والسعدي، ومسلم ٢٧٣٤</p></div>
+<div class="jot"><p class="side ink3">الأمان</p><p class="hand"><span class="ln" style="--i:6"><span>وإذا نمت الليلة ولم تخف،</span></span><span class="ln" style="--i:7"><span><mark class="m3">فهذه نعمة حُرم منها كثيرون.</mark></span></span></p><p class="src">الآية ٤، والسعدي، ومسلم ٢٧١٥</p></div>
+<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>اكتب ثلاث نعم ألِفتها حتى نسيتها، واشكر الله عليها.</p><p class="src">الآيتان ١ و٣، وابن عثيمين</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
 </section>`]])

@@ -1,4 +1,5 @@
 // سورة الكهف: موسى والخضر: الرحلة، الآيات 60 إلى 70
+// الغلاف: السعدي، وابن عثيمين
 // التفسير ٦٠: السعدي، والتفسير الميسر
 // التفسير ٦١: التفسير الميسر، وابن عاشور
 // التفسير ٦٢: السعدي
@@ -18,6 +19,7 @@ surahPages("18_8",[
 <div class="facts">
 <p>الآيات ٦٠ إلى ٧٠</p>
 </div>
+<p class="src">السعدي، وابن عثيمين</p>
 </section>`],
 ["السورة","mus","","","","",`<section class="pg mus rest" data-part="السورة" data-kind="mus" style="--vq:76px">
 <svg class="band" width="1080" height="1620" viewBox="0 0 1080 1620" aria-hidden="true"><use href="#band"/></svg>
@@ -154,9 +156,9 @@ surahPages("18_8",[
 </section>`],
 ["العبرة","book","","","","",`<section class="pg book" data-part="العبرة" data-kind="book">
 <div class="head"><p><span>السورة</span> <b>الكهف</b></p><p><span>التاريخ</span> <b class="today"></b></p></div>
-<div class="jot"><p class="side ink1">لا أبرح</p><p class="hand"><span class="ln" style="--i:0"><span>اطلب العلم، ولو تعبت من أجله.</span></span><span class="ln" style="--i:1"><span><mark class="m1">فموسى سافر طويلًا ليتعلّم.</mark></span></span></p></div>
-<div class="jot"><p class="side ink2">نسيت</p><p class="hand"><span class="ln" style="--i:2"><span>إذا نسيت أو أخطأت، فقل الحقيقة.</span></span><span class="ln" style="--i:3"><span><mark class="m2">فالصادق لا يُخفي خطأه.</mark></span></span></p></div>
-<div class="jot"><p class="side ink4">هل أتبعك</p><p class="hand"><span class="ln" style="--i:4"><span>اسأل معلّمك بأدبٍ ولطف.</span></span><span class="ln" style="--i:5"><span><mark class="m4">فهكذا سأل موسى عليه السلام.</mark></span></span></p></div>
-<div class="jot"><p class="side ink4">صابرا</p><p class="hand"><span class="ln" style="--i:6"><span>لا تستعجل الجواب، واصبر.</span></span><span class="ln" style="--i:7"><span><mark class="m4">فالعلم يأتي شيئًا بعد شيء.</mark></span></span></p></div>
-<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>تعلّم شيئًا جديدًا ممّن هو أكبر منك،<br>واشكره عليه.</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
+<div class="jot"><p class="side ink1">لا أبرح</p><p class="hand"><span class="ln" style="--i:0"><span>اطلب العلم، ولو تعبت من أجله.</span></span><span class="ln" style="--i:1"><span><mark class="m1">فموسى سافر طويلًا ليتعلّم.</mark></span></span></p><p class="src">الآية ٦٠، والسعدي</p></div>
+<div class="jot"><p class="side ink2">نسيت</p><p class="hand"><span class="ln" style="--i:2"><span>إذا نسيت أو أخطأت، فقل الحقيقة.</span></span><span class="ln" style="--i:3"><span><mark class="m2">فالصادق لا يُخفي خطأه.</mark></span></span></p><p class="src">الآية ٦٣، والقرطبي، والبخاري ٤٤١٨</p></div>
+<div class="jot"><p class="side ink4">هل أتبعك</p><p class="hand"><span class="ln" style="--i:4"><span>اسأل معلّمك بأدبٍ ولطف.</span></span><span class="ln" style="--i:5"><span><mark class="m4">فهكذا سأل موسى عليه السلام.</mark></span></span></p><p class="src">الآية ٦٦، وابن كثير</p></div>
+<div class="jot"><p class="side ink4">صابرا</p><p class="hand"><span class="ln" style="--i:6"><span>لا تستعجل الجواب، واصبر.</span></span><span class="ln" style="--i:7"><span><mark class="m4">فالعلم يأتي شيئًا بعد شيء.</mark></span></span></p><p class="src">الآية ٦٩، وابن عثيمين، والسعدي</p></div>
+<div class="sticky two"><i class="tape"></i><h3>عملُ اليوم</h3><p>تعلّم شيئًا جديدًا ممّن هو أكبر منك،<br>واشكره عليه.</p><p class="src">الآية ٦٦، وسنن الترمذي ١٩٥٤، صحّحه الألباني</p><button class="did" aria-pressed="false"><svg width="66" height="66" viewBox="0 0 66 66" aria-hidden="true"><path class="bx" d="M9 11 C24 8 44 9 57 10 C59 25 58 42 56 57 C40 58 22 59 9 56 C7 40 8 25 9 11 Z"/><path class="tk" d="M16 32 L29 47 L60 4"/></svg>فعلتُه</button></div>
 </section>`]])
