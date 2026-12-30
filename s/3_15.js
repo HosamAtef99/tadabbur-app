@@ -1,5 +1,6 @@
 // سورة آل عمران: ليسوا سواء، الآيات 113 إلى 120
 // الغلاف: السعدي، وابن عاشور
+// السياق: مسند أحمد ٣٧٦٠، وحاشية السندي عليه
 // التفسير ١١٣: المختصر، وابن كثير
 // التفسير ١١٤: التفسير الميسر، والسعدي
 // التفسير ١١٥: المختصر، والسعدي، وصحيح مسلم ٢٨٠٨
@@ -23,6 +24,18 @@ surahPages("3_15",[
 <p>الآيات ١١٣ إلى ١٢٠</p>
 </div>
 <p class="src">السعدي، وابن عاشور</p>
+</section>`],
+["السياق","sky","#1C162D","#3B354B","#1E1730","#1F1D2A",`<section class="pg scene s1 more last" data-part="السياق" data-kind="sky" data-bar="#1C162D" data-chip="#3B354B" style="--top:#1E1730;--bot:#1F1D2A;--box:rgba(20,13,34,.6);--shade:rgba(19,17,26,0.66);background:linear-gradient(180deg,#1E1730 0%,#1E2B56 30%,#3C5C8C 56%,#86AAC6 80%,#F4E2D6 99.2%,var(--bot) 0)">
+<div class="next-sky" style="background:linear-gradient(180deg,#1E1730 0%,#10183C 30%,#1B2C5A 56%,#31507F 80%,#6F8DB0 99.2%,var(--bot) 0)"></div>
+<div class="art" style="--im:url(s/3_15/1-3a72368e.webp)"><svg class="st" width="1080" height="1620" viewBox="0 0 1080 1620" style="left:0px;top:0px;" aria-hidden="true"><g stroke="#FFF3D6" stroke-linecap="round" fill="none"><path d="M66 58h0M516 1007h0M405 1054h0M692 1054h0M848 1136h0M999 1073h0M869 1001h0M792 1086h0M605 44h0M439 24h0M1010 16h0" stroke-width="3"></path><path d="M639 44h0M261 1024h0M627 1091h0M85 1099h0M803 1029h0M845 1088h0M927 1150h0M547 1007h0M1045 1091h0M196 1069h0M428 1122h0M139 1065h0M407 30h0M536 50h0" stroke-width="3.8"></path><path d="M394 37h0M681 49h0M827 1125h0M535 1144h0M157 1097h0M854 1105h0M67 27h0" stroke-width="4.6"></path><path d="M325 1147h0M851 1088h0M518 1093h0M1009 1111h0M893 51h0M525 55h0" stroke-width="5.8"></path></g></svg><div class="px" style="left:47.9px;top:994px;width:1025px;height:185px" aria-hidden="true"><div class="mv twinkle t1" style=""><svg width="1025" height="185" viewBox="0 0 1025 185"><g stroke="#FFF3D6" stroke-linecap="round" fill="none"><path d="M955 53h0M428 8h0M736 172h0" stroke-width="3"></path><path d="M840 177h0M401 149h0M145 141h0M8 45h0M619 137h0M206 110h0M324 37h0M595 161h0" stroke-width="3.8"></path><path d="M941 147h0M1017 159h0M917 29h0M795 43h0M960 159h0M149 121h0" stroke-width="4.6"></path><path d="M810 151h0M964 108h0M628 136h0M911 150h0M425 114h0M502 147h0M137 55h0M212 96h0M764 120h0" stroke-width="5.8"></path></g></svg></div></div><div class="px" style="left:3.4px;top:993px;width:1068px;height:187px" aria-hidden="true"><div class="mv twinkle t2" style=""><svg width="1068" height="187" viewBox="0 0 1068 187"><g stroke="#FFF3D6" stroke-linecap="round" fill="none"><path d="M465 50h0M214 137h0M796 56h0M275 134h0M1025 152h0M768 149h0M130 159h0M452 56h0" stroke-width="3"></path><path d="M22 20h0M1044 28h0M145 8h0" stroke-width="3.8"></path><path d="M428 21h0M409 69h0M180 65h0" stroke-width="4.6"></path><path d="M332 27h0M520 125h0M819 96h0M335 48h0M8 56h0M544 44h0M981 19h0M224 148h0M591 171h0M610 179h0M606 111h0M1061 137h0" stroke-width="5.8"></path></g></svg></div></div><i class="im" style="left:-6px;top:1144px;width:1092px;height:476px;background-position:0px 0px"></i></div>
+<i class="rail"></i>
+<div class="tale">
+<h2 class="r" style="--i:0">ينتظرون صلاة العشاء</h2>
+<p class="r " style="--i:1">قال ابن مسعود رضي الله عنه: أخّر النبي ﷺ صلاة العشاء، ثم خرج إلى المسجد، فإذا الناس ينتظرونها.</p>
+<p class="r " style="--i:2">فأخبرهم أنه ليس أحدٌ من أهل هذه الأديان يذكر الله تلك الساعة غيرهم. وأُنزلت الآيات ١١٣ إلى ١١٥. (أحمد ٣٧٦٠، حسن)</p>
+<p class="r " style="--i:3">قال السندي: لعلّها نزلت تصديقًا لنبيّنا ﷺ، فقد مدحت من آمن به من أهل الكتاب دون غيرهم.</p>
+<p class="r src" style="--i:4">مسند أحمد ٣٧٦٠، وحاشية السندي عليه</p>
+</div>
 </section>`],
 ["السورة","mus","","","","",`<section class="pg mus rest" data-part="السورة" data-kind="mus" style="--hf:m3_15;--vq:55px">
 <svg class="band" width="1080" height="1620" viewBox="0 0 1080 1620" aria-hidden="true"><use href="#band"/></svg>
