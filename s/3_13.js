@@ -66,7 +66,7 @@ surahPages("3_13",[
 <div class="w c1" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>فَٱتۡلُوهَآ</s></bdi></p><p class="means">فاقرؤوها</p></div>
 </div>
 <div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>فمن قال من اليهود غير ذلك، فليأتِ بالتوراة وليقرأها إن كان صادقًا. فهل فعلوا؟ لا، بل تحيّروا، ولم يأتوا بها!</p></div>
-<div class="extra"><p>وجاء جماعةٌ منهم يسألون النبي ﷺ: ماذا حرّم يعقوب على نفسه؟ فأخبرهم أنه مرض، فترك لحوم الإبل وألبانها. قالوا: «صَدَقْتَ» <span class="ref">الترمذي ٣١١٧</span>. <span class="src">المختصر، والترمذي ٣١١٧، صحّحه الألباني</span></p></div>
+<div class="extra"><p>وجاء جماعةٌ منهم يسألون النبي ﷺ عمّا حرّمه يعقوب عليه السلام على نفسه. فأخبرهم أنه مرض، فترك لحوم الإبل وألبانها. قالوا: «صَدَقْتَ» <span class="ref">الترمذي ٣١١٧</span>. <span class="src">المختصر، والترمذي ٣١١٧، صحّحه الألباني</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c1 " data-part="التفسير" data-kind="taf" style="--hf:m3_13;--k:0.92;--kv:0.9">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>

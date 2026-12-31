@@ -60,7 +60,7 @@ surahPages("2_32",[
 <div class="w c1" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>أُلُوفٌ</s></bdi></p><p class="means">آلافٌ كثيرة</p></div>
 <div class="w c1" data-w="2"><p class="q"><bdi class="hf" data-g=""><s>حَذَرَ </s></bdi><bdi class="hf" data-g=""><s>ٱلۡمَوۡتِ</s></bdi></p><p class="means">خوفًا من الموت</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>ألم تعلم أيها النبي قصة قومٍ خرجوا من ديارهم، وهم ألوفٌ كثيرة، خوفًا من الموت؟ فقال لهم الله: موتوا، فماتوا جميعًا! ثم أحياهم بعد مدّة، ليعلموا أن الأمر كلّه بيده.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>ألم تعلم أيها النبي ﷺ قصة قومٍ خرجوا من ديارهم، وهم ألوفٌ كثيرة، خوفًا من الموت؟ فقال لهم الله: موتوا، فماتوا جميعًا! ثم أحياهم بعد مدّة، ليعلموا أن الأمر كلّه بيده.</p></div>
 <div class="extra"><p>وفي إحيائهم دليلٌ على أن الله يحيي الناس يوم القيامة. <span class="src">التفسير الميسر، والمختصر، وابن كثير</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c1 " data-part="التفسير" data-kind="taf" style="--hf:m2_32;--k:1.03;--kv:1">
@@ -110,7 +110,7 @@ surahPages("2_32",[
 <div class="w c3" data-w="0"><p class="q"><bdi class="hf" data-g=""><s>ٱلۡمَلَإِ</s></bdi></p><p class="means">الأشراف والرؤساء</p></div>
 <div class="w c3" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>ٱبۡعَثۡ </s></bdi><bdi class="hf" data-g=""><s>لَنَا</s></bdi></p><p class="means">عيّن لنا</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>ألم تعلم أيها النبي قصة أشراف بني إسرائيل بعد زمن موسى عليه السلام؟ أتَوا نبيًّا لهم، فقالوا: عيّن لنا ملكًا يجمعنا، نقاتل معه في سبيل الله.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>ألم تعلم أيها النبي ﷺ قصة أشراف بني إسرائيل بعد زمن موسى عليه السلام؟ أتَوا نبيًّا لهم، فقالوا: عيّن لنا ملكًا يجمعنا، نقاتل معه في سبيل الله.</p></div>
 <div class="extra"><p>وأخبرنا النبي ﷺ أن الأنبياء كانت تدبّر أمور بني إسرائيل، كلّما مات نبيٌّ خلفه نبيّ <span class="ref">البخاري ٣٤٥٥</span>. <span class="src">المختصر، والسعدي، والبخاري ٣٤٥٥</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c3 " data-part="التفسير" data-kind="taf" style="--hf:m2_32;--k:0.91;--kv:0.86">

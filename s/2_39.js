@@ -52,7 +52,7 @@ surahPages("2_39",[
 <div class="w c1" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>أَجَلࣲ </s></bdi><bdi class="hf" data-g=""><s>مُّسَمࣰّى</s></bdi></p><p class="means">وقتٍ محدّد</p></div>
 <div class="w c1" data-w="2"><p class="q"><bdi class="hf" data-g=""><s>بِٱلۡعَدۡلِ</s></bdi></p><p class="means">بالحقّ والإنصاف</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>يا من آمنتم بالله واتبعتم رسوله، إذا تعاملتم بدَينٍ إلى وقتٍ محدّد، فاكتبوه حفظًا للمال ومنعًا للنزاع. وليكتبه بينكم كاتبٌ أمين، بالحقّ والإنصاف.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>يا من آمنتم بالله واتبعتم رسوله ﷺ، إذا تعاملتم بدَينٍ إلى وقتٍ محدّد، فاكتبوه حفظًا للمال ومنعًا للنزاع. وليكتبه بينكم كاتبٌ أمين، بالحقّ والإنصاف.</p></div>
 <div class="extra"><p>فالإنسان ينسى، والكتابة تحفظ مقدار الدَّين ووقته. <span class="src">المختصر، والتفسير الميسر، والسعدي، وابن كثير</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c1 " data-part="التفسير" data-kind="taf" style="--hf:m2_39;--k:1.08;--kv:0.86">

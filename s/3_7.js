@@ -92,7 +92,7 @@ surahPages("3_7",[
 <div class="w c2" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>ٱلۡمَسِيحُ</s></bdi></p><p class="means">لقبه الشريف</p></div>
 <div class="w c2" data-w="2"><p class="q"><bdi class="hf" data-g=""><s>وَجِيهࣰا</s></bdi></p><p class="means">له مكانةٌ عظيمة</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>ثم بشّرتها الملائكة بأعظم بشارة: ولدٌ يخلقه الله بقوله: كن، فيكون. اسمه المسيح عيسى ابن مريم. له مكانةٌ عظيمة في الدنيا والآخرة، وهو من عباد الله المقرّبين.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>ثم بشّرتها الملائكة بأعظم بشارة: ولدٌ يخلقه الله بقوله: كن، فيكون. اسمه المسيح عيسى ابن مريم عليه السلام. له مكانةٌ عظيمة في الدنيا والآخرة، وهو من عباد الله المقرّبين.</p></div>
 <div class="extra"><p>وعلّمنا نبيّنا ﷺ أن نشهد بأنه «عَبْدُ اللَّهِ وَرَسُولُهُ وَكَلِمَتُهُ» <span class="ref">البخاري ٣٤٣٥</span>. <span class="src">الميسر، والسعدي، والزمخشري، والبخاري ٣٤٣٥</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c2 " data-part="التفسير" data-kind="taf" style="--hf:m3_7;--k:1.08;--kv:1">
@@ -120,7 +120,7 @@ surahPages("3_7",[
 <div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>تعجّبت مريم، فسألت ربّها: كيف يأتيني ولد، ولم أتزوّج أحدًا؟ ولم تشكّ في قدرة الله. فجاءها الجواب: الله يخلق ما يشاء، إذا أراد أمرًا قال له: كن، فيكون.</p></div>
 <div class="extra"><p>فخلق الله عيسى بلا أب، كما خلق آدم بلا أبٍ ولا أمّ، عليهما السلام. <span class="src">الميسر، والمختصر، والسعدي، وابن عثيمين</span></p></div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c3 " data-part="التفسير" data-kind="taf" style="--hf:m3_7;--k:1.06;--kv:1.08">
+["التفسير","taf","","","","",`<section class="pg taf c3 " data-part="التفسير" data-kind="taf" style="--hf:m3_7;--k:1.09;--kv:1">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path four"><b class="ink1">اصطفاء مريم</b><b class="ink2">البشارة بعيسى</b><b class="c3 on">رسالة عيسى</b></div>
 <h2>علمٌ من الله</h2>
@@ -129,8 +129,8 @@ surahPages("3_7",[
 <div class="w c3" data-w="0"><p class="q"><bdi class="hf" data-g=""><s>ٱلۡكِتَٰبَ</s></bdi></p><p class="means">الكتابة</p></div>
 <div class="w c3" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>وَٱلۡحِكۡمَةَ</s></bdi></p><p class="means">والصواب قولًا وعملًا</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>ولم تنتهِ البشارة بعد: سيعلّم الله عيسى الكتابة، ويوفّقه إلى الصواب فيما يقول ويفعل. وسيعلّمه التوراة التي أنزلها على موسى عليه السلام، والإنجيل، وهو الكتاب الذي سينزّله عليه.</p></div>
-<div class="extra"><p>وقد كان عيسى عليه السلام يحفظ الكتابين معًا. فهل تحبّ أن تحفظ أنت القرآن؟ <span class="src">المختصر، والميسر، وابن كثير</span></p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>ولم تنتهِ البشارة بعد: سيعلّم الله عيسى عليه السلام الكتابة، ويوفّقه إلى الصواب فيما يقول ويفعل. وسيعلّمه التوراة التي أنزلها على موسى عليه السلام، والإنجيل، وهو الكتاب الذي سينزّله عليه.</p></div>
+<div class="extra"><p>وقد كان عيسى يحفظ الكتابين معًا. فهل تحبّ أن تحفظ أنت القرآن؟ <span class="src">المختصر، والميسر، وابن كثير</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c3 " data-part="التفسير" data-kind="taf" style="--hf:m3_7;--k:0.85;--kv:0.86">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
@@ -196,7 +196,7 @@ surahPages("3_7",[
 <h2>عُدّ معي</h2>
 <div class="twin good"><div><p class="q"><bdi class="hf" data-g=""><s>وَأُحۡيِ </s></bdi><bdi class="hf" data-g=""><s>ٱلۡمَوۡتَىٰ </s></bdi><span class="g"><bdi class="hf" data-g=""><s>بِإِذۡنِ </s></bdi><bdi class="hf" data-g=""><s>ٱللَّهِ</s></bdi></span></p></div></div>
 <p class="say2">كم مرةً تجد <span class="q bit"><bdi class="hf" data-g=""><s>بِإِذۡنِ </s></bdi><bdi class="hf" data-g=""><s>ٱللَّهِ</s></bdi></span> في هذه الآية؟ مرتين: مع الطير، ومع شفاء المرضى وإحياء الموتى. فلماذا تكرّرت؟</p>
-<p class="say2">قال ابن عاشور: ليظهر أن عيسى عبدٌ لله، وأن الله لا يشاركه أحدٌ في الخلق.</p>
+<p class="say2">قال ابن عاشور: ليظهر أن عيسى عليه السلام عبدٌ لله، وأن الله لا يشاركه أحدٌ في الخلق.</p>
 <p class="punch">المعجزة على يد عيسى عليه السلام، والقدرة لله وحده.</p>
 <p class="src">ابن عاشور، والزمخشري</p>
 </section>`],

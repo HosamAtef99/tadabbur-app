@@ -67,8 +67,8 @@ surahPages("2_7",[
 <div class="w c1" data-w="0"><p class="q"><bdi class="hf" data-g=""><s>فَرَقۡنَا </s></bdi><bdi class="hf" data-g=""><s>بِكُمُ</s></bdi></p><p class="means">شققنا من أجلكم</p></div>
 <div class="w c1" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>تَنظُرُونَ</s></bdi></p><p class="means">ترون ذلك بأعينكم</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>ولحقهم فرعون بجنوده. فأمر الله موسى أن يضرب البحر بعصاه، فانشقّ، وصار فيه طريقٌ يابس! فعبروا ونجَوا، وأغرق الله عدوّهم وهم ينظرون.</p></div>
-<div class="extra"><p>وكان ذلك يوم عاشوراء، فصامه موسى عليه السلام شكرًا لله. ولمّا رأى نبيّنا ﷺ اليهود يصومونه، قال: «أَنَا أَوْلَى بِمُوسَى مِنْهُمْ» <span class="ref">البخاري ٣٣٩٧</span>، فصامه وأمر بصيامه. <span class="src">التفسير الميسر، والمختصر، وابن كثير</span></p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>ولحقهم فرعون بجنوده. فأمر الله موسى عليه السلام أن يضرب البحر بعصاه، فانشقّ، وصار فيه طريقٌ يابس! فعبروا ونجَوا، وأغرق الله عدوّهم وهم ينظرون.</p></div>
+<div class="extra"><p>وكان ذلك يوم عاشوراء، فصامه موسى شكرًا لله. ولمّا رأى نبيّنا ﷺ اليهود يصومونه، قال: «أَنَا أَوْلَى بِمُوسَى مِنْهُمْ» <span class="ref">البخاري ٣٣٩٧</span>، فصامه وأمر بصيامه. <span class="src">التفسير الميسر، والمختصر، وابن كثير</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c2 " data-part="التفسير" data-kind="taf" style="--hf:m2_7;--k:0.83;--kv:0.78">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
@@ -84,7 +84,7 @@ surahPages("2_7",[
 <div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>ذهب موسى عليه السلام لموعد ربّه أربعين ليلة، لتنزل عليه التوراة. فلم يصبر قومٌ من بني إسرائيل حتى يرجع، وعبدوا عجلًا صُنع من الحُليّ، وهذا أعظم الظلم. ثم تابوا، فعفا الله عنهم، ليشكروه ويطيعوه.</p></div>
 <div class="extra"><p>وكان الموعد ثلاثين ليلة، ثم أتمّها الله بعشر. <span class="ref">الأعراف ١٤٢</span> <span class="src">المختصر، والسعدي، والأعراف ١٤٨</span></p></div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c2 " data-part="التفسير" data-kind="taf" style="--hf:m2_7;--k:1.14;--kv:1.24">
+["التفسير","taf","","","","",`<section class="pg taf c2 " data-part="التفسير" data-kind="taf" style="--hf:m2_7;--k:1.11;--kv:1">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path four"><b class="ink1">نجاةٌ من فرعون</b><b class="c2 on">عفوٌ وتوبة</b><b class="ink3">حياةٌ ورزق</b><b class="ink4">باب القرية</b></div>
 <h2>نعمة التوراة</h2>
@@ -93,7 +93,7 @@ surahPages("2_7",[
 <div class="w c2" data-w="0"><p class="q"><bdi class="hf" data-g=""><s>ٱلۡكِتَٰبَ</s></bdi></p><p class="means">التوراة</p></div>
 <div class="w c2" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>وَٱلۡفُرۡقَانَ</s></bdi></p><p class="means">الفارق بين الحقّ والباطل</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>ومن أعظم النعم عليهم أن الله أعطى موسى التوراة، ليعرفوا بها الحقّ من الباطل، ويهتدوا بها في حياتهم.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>ومن أعظم النعم عليهم أن الله أعطى موسى عليه السلام التوراة، ليعرفوا بها الحقّ من الباطل، ويهتدوا بها في حياتهم.</p></div>
 <div class="extra"><p>وسمّى الله القرآن فرقانًا أيضًا (<span class="ref">الفرقان ١</span>). فمن أراد الهداية، فليطلبها من كتاب الله. (ابن عثيمين) <span class="src">التفسير الميسر، والمختصر، وابن عاشور</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c2 " data-part="التفسير" data-kind="taf" style="--hf:m2_7;--k:0.84;--kv:0.86">
@@ -131,8 +131,8 @@ surahPages("2_7",[
 <div class="w c3" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>ٱلصَّـٰعِقَةُ</s></bdi></p><p class="means">عقوبةٌ مهلكة</p></div>
 <div class="w c3" data-w="2"><p class="q"><bdi class="hf" data-g=""><s>بَعَثۡنَٰكُم</s></bdi></p><p class="means">أحييناكم</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>وقالوا لموسى بجرأة: لن نصدّقك حتى نرى الله بأعيننا! فأخذتهم الصاعقة وهم ينظرون، فماتوا. ثم أحياهم الله، ليشكروه.</p></div>
-<div class="extra"><p>ولا يرى أحدٌ ربّه في الدنيا (<span class="ref">الأعراف ١٤٣</span>)، ويراه المؤمنون في الآخرة بوضوح. قال النبي ﷺ: «إِنَّكُمْ سَتَرَوْنَ رَبَّكُمْ كَمَا تَرَوْنَ هَذَا الْقَمَرَ» <span class="ref">البخاري ٥٥٤</span>. <span class="src">التفسير الميسر، والمختصر، والسعدي</span></p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>وقالوا لموسى عليه السلام: لن نصدّقك حتى نرى الله بأعيننا! فأخذتهم الصاعقة وهم ينظرون، فماتوا. ثم أحياهم الله، ليشكروه.</p></div>
+<div class="extra"><p>ولا يرى أحدٌ ربّه في الدنيا (<span class="ref">الأعراف ١٤٣</span>)، ويراه المؤمنون في الآخرة. قال النبي ﷺ: «إِنَّكُمْ سَتَرَوْنَ رَبَّكُمْ كَمَا تَرَوْنَ هَذَا الْقَمَرَ» <span class="ref">البخاري ٥٥٤</span>. <span class="src">التفسير الميسر، والمختصر، والسعدي</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c3 " data-part="التفسير" data-kind="taf" style="--hf:m2_7;--k:0.84;--kv:0.84">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>

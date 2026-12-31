@@ -93,7 +93,7 @@ surahPages("3_11",[
 <div class="w c3" data-w="0"><p class="q"><bdi class="hf" data-g=""><s>وَٱلۡأَسۡبَاطِ</s></bdi></p><p class="means">أنبياء من ولد يعقوب</p></div>
 <div class="w c3" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>أُوتِيَ</s></bdi></p><p class="means">أُعطي</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>أمر الله نبيّه ﷺ أن يقول: آمنّا بالله، وبالقرآن، وبما أنزله الله على إبراهيم وإسماعيل وإسحاق ويعقوب والأسباط، وبما أعطاه موسى وعيسى والأنبياء كلّهم.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>أمر الله نبيّه ﷺ أن يقول: آمنّا بالله، وبالقرآن، وبما أنزله الله على إبراهيم وإسماعيل وإسحاق ويعقوب والأسباط، وبما أعطاه موسى وعيسى والأنبياء كلّهم عليهم السلام.</p></div>
 <div class="extra"><p>ونحن نقولها أيضًا، فقد قال الله للمؤمنين: <span class="q bit"><bdi class="hf" data-g=""><s>قُولُوٓاْ </s></bdi><bdi class="hf" data-g=""><s>ءَامَنَّا</s></bdi></span>. (ابن عثيمين) <span class="src">الميسر، والمختصر، وابن عثيمين</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c3 " data-part="التفسير" data-kind="taf" style="--hf:m3_11;--k:1.1;--kv:1.04">

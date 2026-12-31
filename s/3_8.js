@@ -139,7 +139,7 @@ surahPages("3_8",[
 <div class="w c2" data-w="3"><p class="q"><bdi class="hf" data-g=""><s>ٱتَّبَعُوكَ</s></bdi></p><p class="means">اتّبعوا دينك الحقّ</p></div>
 </div>
 <div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>فكيف نجّاه الله؟ أخذه من الأرض سالمًا، ورفعه إليه ببدنه وروحه، وخلّصه من الذين كفروا. ووعده أن يجعل من اتّبعوا دينه الحقّ فوق الكافرين، بالدليل والعزّة، إلى يوم القيامة.</p></div>
-<div class="extra"><p>والمسلمون من أتباعه، فهم يؤمنون بعيسى وبكل الرسل. <span class="src">الميسر، والمختصر، والطبري، وابن كثير</span></p></div>
+<div class="extra"><p>والمسلمون من أتباعه، فهم يؤمنون بعيسى عليه السلام وبكل الرسل. <span class="src">الميسر، والمختصر، والطبري، وابن كثير</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c2 " data-part="التفسير" data-kind="taf" style="--hf:m3_8;--k:1.14;--kv:1.06">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
@@ -200,7 +200,7 @@ surahPages("3_8",[
 <div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>قد تسمع في أمر عيسى عليه السلام أقوالًا مختلفة، فأيّها الحقّ؟ الحقّ ما جاء في هذه الآيات، لأنه من عند الله، فلا شكّ فيه.</p></div>
 <div class="extra"><p>ولم يشكّ نبيّنا ﷺ في ذلك، وإنما ثبّته الله بهذه الكلمات وطمأنه. <span class="src">الميسر، والمختصر</span></p></div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c3 duo" data-part="التفسير" data-kind="taf" style="--hf:m3_8;--k:0.88;--kv:0.86">
+["التفسير","taf","","","","",`<section class="pg taf c3 duo" data-part="التفسير" data-kind="taf" style="--hf:m3_8;--k:0.87;--kv:0.86">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path four"><b class="ink1">أنصار الله</b><b class="ink2">رفع عيسى</b><b class="c3 on">القصص الحق</b></div>
 <h2>دعوةٌ إلى الإنصاف</h2>
@@ -211,7 +211,7 @@ surahPages("3_8",[
 <div class="w c3" data-w="2"><p class="q"><bdi class="hf" data-g=""><s>نَبۡتَهِلۡ</s></bdi></p><p class="means">نتضرّع إلى الله بالدعاء</p></div>
 <div class="w c3" data-w="3"><p class="q"><bdi class="hf" data-g=""><s>لَّعۡنَتَ </s></bdi><bdi class="hf" data-g=""><s>ٱللَّهِ</s></bdi></p><p class="means">الطرد من رحمته</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>علّم الله نبيّه ﷺ ما يقول لمن جادله في عيسى بعد ظهور الحقّ: نجتمع نحن وأنتم بأهلينا، ثم ندعو الله أن يجعل لعنته على الكاذبين. وهذه دعوةٌ منصفة، لا يدعو إليها إلا واثقٌ بالحقّ. <span class="src">الميسر، والمختصر، وابن عاشور</span></p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>علّم الله نبيّه ﷺ ما يقول لمن جادله في عيسى عليه السلام بعد ظهور الحقّ: نجتمع نحن وأنتم بأهلينا، ثم ندعو الله أن يجعل لعنته على الكاذبين. ولا يدعو إلى هذا إلا واثقٌ بالحقّ. <span class="src">الميسر، والمختصر، وابن عاشور</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c3 " data-part="التفسير" data-kind="taf" style="--hf:m3_8;--k:0.99;--kv:0.9">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>

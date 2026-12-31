@@ -178,7 +178,7 @@ surahPages("18_10",[
 <div class="twin good"><div><p class="q"><bdi class="hf" data-g=""><s>فَمَا </s></bdi><span class="g"><bdi class="hf" data-g=""><s>ٱسۡطَٰعُوٓاْ </s></bdi></span><bdi class="hf" data-g=""><s>أَن </s></bdi><bdi class="hf" data-g=""><s>يَظۡهَرُوهُ </s></bdi><bdi class="hf" data-g=""><s>وَمَا </s></bdi><span class="g"><bdi class="hf" data-g=""><s>ٱسۡتَطَٰعُواْ </s></bdi></span><bdi class="hf" data-g=""><s>لَهُۥ </s></bdi><bdi class="hf" data-g=""><s>نَقۡبࣰا</s></bdi></p></div></div>
 <p class="say2">كلمتان بمعنًى واحد، والأولى أقصر. فلماذا؟</p>
 <p class="say2">قال ابن كثير: خرق السدّ أشقّ من صعوده، فجاءت الكلمة الأخفّ مع الصعود، والأثقل مع الخرق.</p>
-<p class="punch">رأيت مثل هذا في قصة موسى والخضر: كل كلمةٍ في مكانها.</p>
+<p class="punch">رأيت مثل هذا في قصة موسى والخضر عليهما السلام: كل كلمةٍ في مكانها.</p>
 <p class="src">ابن كثير، وابن عاشور</p>
 </section>`],
 ["العبرة","book","","","","",`<section class="pg book" data-part="العبرة" data-kind="book">

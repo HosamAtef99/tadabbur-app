@@ -102,7 +102,7 @@ surahPages("2_38",[
 <div class="w c2" data-w="0"><p class="q"><bdi class="hf" data-g=""><s>وَأَقَامُواْ </s></bdi><bdi class="hf" data-g=""><s>ٱلصَّلَوٰةَ</s></bdi></p><p class="means">وأدَّوها تامّة</p></div>
 <div class="w c2" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>أَجۡرُهُمۡ</s></bdi></p><p class="means">ثوابهم</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>الذين آمنوا بالله ورسوله، وعملوا الأعمال الصالحة، وأدَّوا الصلاة تامّة، وأعطَوا الزكاة لمن يستحقّها، لهم ثوابهم العظيم عند ربهم. لا يخافون ممّا هو آتٍ، ولا يحزنون على ما فاتهم من الدنيا.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>الذين آمنوا بالله ورسوله ﷺ، وعملوا الأعمال الصالحة، وأدَّوا الصلاة تامّة، وأعطَوا الزكاة لمن يستحقّها، لهم ثوابهم العظيم عند ربهم. لا يخافون ممّا هو آتٍ، ولا يحزنون على ما فاتهم من الدنيا.</p></div>
 <div class="extra"><p>وهم الذين يقبلون موعظة ربهم، وينقادون لأمره. <span class="src">المختصر، والتفسير الميسر، والسعدي</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c3 " data-part="التفسير" data-kind="taf" style="--hf:m2_38;--k:0.98;--kv:1">
@@ -114,7 +114,7 @@ surahPages("2_38",[
 <div class="w c3" data-w="0"><p class="q"><bdi class="hf" data-g=""><s>ٱتَّقُواْ </s></bdi><bdi class="hf" data-g=""><s>ٱللَّهَ</s></bdi></p><p class="means">خافوه وأطيعوه</p></div>
 <div class="w c3" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>وَذَرُواْ</s></bdi></p><p class="means">واتركوا</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>يا من آمنتم بالله واتبعتم رسوله، خافوا الله، فافعلوا ما أمر به، واجتنبوا ما نهى عنه. واتركوا ما بقي لكم عند الناس من الربا، إن كنتم مؤمنين حقًّا.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>يا من آمنتم بالله واتبعتم رسوله ﷺ، خافوا الله، فافعلوا ما أمر به، واجتنبوا ما نهى عنه. واتركوا ما بقي لكم عند الناس من الربا، إن كنتم مؤمنين حقًّا.</p></div>
 <div class="extra"><p>قال ابن عاشور: ذُكرت تقوى الله قبل ترك الربا، لأنها أصل فعل الأوامر وترك النواهي. <span class="src">المختصر، والتفسير الميسر، وابن عاشور</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c3 " data-part="التفسير" data-kind="taf" style="--hf:m2_38;--k:0.91;--kv:0.86">
@@ -126,7 +126,7 @@ surahPages("2_38",[
 <div class="w c3" data-w="0"><p class="q"><bdi class="hf" data-g=""><s>فَأۡذَنُواْ</s></bdi></p><p class="means">فاعلموا واستيقنوا</p></div>
 <div class="w c3" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>رُءُوسُ </s></bdi><bdi class="hf" data-g=""><s>أَمۡوَٰلِكُمۡ</s></bdi></p><p class="means">المال الذي أقرضتموه</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>فإن لم تتركوا الربا، فاستيقنوا بحربٍ من الله ورسوله. وإن تبتم إلى الله وتركتموه، فلكم المال الذي أقرضتموه دون زيادة، لا تظلمون أحدًا بأخذ الزيادة، ولا يظلمكم أحدٌ بنقص أموالكم.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>فإن لم تتركوا الربا، فاستيقنوا بحربٍ من الله ورسوله ﷺ. وإن تبتم إلى الله وتركتموه، فلكم المال الذي أقرضتموه دون زيادة، لا تظلمون أحدًا بأخذ الزيادة، ولا يظلمكم أحدٌ بنقص أموالكم.</p></div>
 <div class="extra"><p>وهذا وعيدٌ شديدٌ لمن استمرّ على الربا بعد الإنذار. <span class="src">المختصر، والتفسير الميسر، وابن كثير</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c4 " data-part="التفسير" data-kind="taf" style="--hf:m2_38;--k:0.88;--kv:0.95">

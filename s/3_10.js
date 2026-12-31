@@ -10,7 +10,7 @@
 // التفسير ٧٨ من «وإن منهم لفريقا» إلى «وما هو من عند الله»: الميسر، والمختصر، والسعدي
 // التفسير ٧٨ من «ويقولون على الله الكذب» إلى «يعلمون»: السعدي، والمختصر، والبخاري ٤٨٠٩
 // التفسير ٧٩ من «ما كان لبشر» إلى «من دون الله»: المختصر، والسعدي، وابن كثير
-// التفسير ٧٩ من «ولكن كونوا» إلى «تدرسون»: المختصر، والسعدي، وفتح الباري ١/١٦٢
+// التفسير ٧٩ من «ولكن كونوا» إلى «تدرسون»: المختصر، والسعدي
 // التفسير ٨٠: الميسر، وابن كثير، والبقرة ٢٨٥
 // الإعجاز: ابن عاشور، والبقاعي
 // الإعجاز: ابن عثيمين، وابن عطية
@@ -166,7 +166,7 @@ surahPages("3_10",[
 </div>
 <div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>الأنبياء عليهم السلام أمناء، يبلّغون الناس ما أمرهم الله به. فإذا أكرم الله إنسانًا بالكتاب والعلم والنبوّة، فلا يمكن أبدًا أن يقول للناس: اعبدوني. إنما يدعوهم إلى عبادة الله وحده. <span class="src">المختصر، والسعدي، وابن كثير</span></p></div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c3 " data-part="التفسير" data-kind="taf" style="--hf:m3_10;--k:0.98;--kv:1">
+["التفسير","taf","","","","",`<section class="pg taf c3 " data-part="التفسير" data-kind="taf" style="--hf:m3_10;--k:1.01;--kv:1">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path four"><b class="ink1">الأمانة والوفاء</b><b class="ink2">خطر الكذب</b><b class="c3 on">دعوة الأنبياء</b></div>
 <h2>تعلّم وعلّم</h2>
@@ -176,7 +176,7 @@ surahPages("3_10",[
 <div class="w c3" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>تَدۡرُسُونَ</s></bdi></p><p class="means">تحفظون وتفهمون</p></div>
 </div>
 <div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>فماذا يقول النبيّ للناس؟ يقول: كونوا علماء حكماء، تعملون بما تتعلّمون، وتربّون الناس على الخير. فأنتم تعلّمون كتاب الله وتدرسونه.</p></div>
-<div class="extra"><p>وقيل: الربّانيّ معلّمٌ يبدأ بالسهل قبل الصعب، كمن يعلّم الطفل الحروف قبل الكلمات. <span class="src">المختصر، والسعدي، وفتح الباري ١/١٦٢</span></p></div>
+<div class="extra"><p>ومن الحكمة أن يبدأ المعلّم بالسهل قبل الصعب، كمن يعلّم الطفل الحروف قبل الكلمات. <span class="src">المختصر، والسعدي</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c3 " data-part="التفسير" data-kind="taf" style="--hf:m3_10;--k:1.12;--kv:1">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>

@@ -151,7 +151,7 @@ surahPages("3_14",[
 <div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>أما الذين ابيضّت وجوههم، فهم في الجنة ونعيمها، لا يخرجون منها أبدًا.</p></div>
 <div class="extra"><p>وأخبرنا النبي ﷺ أن أمّته تُدعى يوم القيامة، ووجوهها وأيديها وأرجلها مضيئة من أثر الوضوء. <span class="ref">البخاري ١٣٦</span> <span class="src">التفسير الميسر، وابن عثيمين، وصحيح البخاري ١٣٦</span></p></div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c3 " data-part="التفسير" data-kind="taf" style="--hf:m3_14;--k:0.85;--kv:0.86">
+["التفسير","taf","","","","",`<section class="pg taf c3 " data-part="التفسير" data-kind="taf" style="--hf:m3_14;--k:0.82;--kv:0.78">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path four"><b class="ink1">حبل الله</b><b class="ink2">دعاةٌ إلى الخير</b><b class="c3 on">يوم تبيضّ وجوه</b><b class="ink4">خير أمة</b></div>
 <h2>الله لا يظلم أحدًا</h2>
@@ -162,7 +162,7 @@ surahPages("3_14",[
 <div class="w c3" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>بِٱلۡحَقِّ</s></bdi></p><p class="means">بالصدق والعدل</p></div>
 <div class="w c3" data-w="2"><p class="q"><bdi class="hf" data-g=""><s>تُرۡجَعُ</s></bdi></p><p class="means">تعود</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>هذه آيات الله، يقصّها عليك بالصدق أيها النبي. والله لا يظلم أحدًا، ولا يعذّبه إلا بما فعل. وكيف يظلم، وله كل ما في السماوات والأرض، وإليه ترجع الأمور كلها؟</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>هذه آيات الله، يقصّها عليك بالصدق أيها النبي ﷺ. والله لا يظلم أحدًا، ولا يعذّبه إلا بما فعل. وكيف يظلم، وله كل ما في السماوات والأرض، وإليه ترجع الأمور كلها؟</p></div>
 <div class="extra"><p>فاطمئنّ، فالله لا ينقص أحدًا شيئًا من حسناته. (السعدي) <span class="src">التفسير الميسر، والمختصر، وابن كثير</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c4 " data-part="التفسير" data-kind="taf" style="--hf:m3_14;--k:1;--kv:1">

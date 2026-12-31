@@ -141,7 +141,7 @@ surahPages("2_37",[
 <div class="w c3" data-w="0"><p class="q"><bdi class="hf" data-g=""><s>لَّيۡسَ </s></bdi><bdi class="hf" data-g=""><s>عَلَيۡكَ</s></bdi></p><p class="means">لست مسؤولًا عن</p></div>
 <div class="w c3" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>هُدَىٰهُمۡ</s></bdi></p><p class="means">توفيقهم لقبول الحق</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>لست أيها النبي مسؤولًا عن توفيق الكافرين للهداية، وإنما عليك أن تدلّهم على الحق وتعرّفهم به. والله يهدي من يشاء، فيشرح صدره لدينه.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>لست أيها النبي ﷺ مسؤولًا عن توفيق الكافرين للهداية، وإنما عليك أن تدلّهم على الحق وتعرّفهم به. والله يهدي من يشاء، فيشرح صدره لدينه.</p></div>
 <div class="extra"><p>وعن ابن عباس رضي الله عنهما أنهم كانوا يكرهون أن يعطوا أقاربهم من المشركين، فسألوا، فأُذن لهم، فنزلت هذه الآية. <span class="src">المختصر، والتفسير الميسر، وابن كثير</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c3 " data-part="التفسير" data-kind="taf" style="--hf:m2_37;--k:0.93;--kv:0.9">

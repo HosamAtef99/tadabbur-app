@@ -127,7 +127,7 @@ surahPages("2_23",[
 <div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>من حضر رمضان وهو صحيحٌ مقيم، وجب عليه أن يصومه. ويجوز الفطر للمريض والمسافر، ثم يصومان ما فاتهما. فالله يحبّ لنا السهولة في دينه، ولا يريد لنا المشقّة.</p></div>
 <div class="extra"><p>قال النبي ﷺ: «إِنَّ الدِّينَ يُسْرٌ» <span class="ref">البخاري ٣٩</span>. <span class="src">التفسير الميسر، والسعدي، وابن عثيمين، والبخاري ٣٩</span></p></div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c1 " data-part="التفسير" data-kind="taf" style="--hf:m2_23;--k:1.08;--kv:1.08">
+["التفسير","taf","","","","",`<section class="pg taf c1 " data-part="التفسير" data-kind="taf" style="--hf:m2_23;--k:1.14;--kv:1.12">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path four"><b class="c1 on">شهر الصيام</b><b class="ink2">إني قريب</b><b class="ink3">حدود الصيام</b><b class="ink4">مال غيرك</b></div>
 <h2>تكبيرٌ وشكر</h2>
@@ -136,8 +136,7 @@ surahPages("2_23",[
 <div class="w c1" data-w="0"><p class="q"><bdi class="hf" data-g=""><s>ٱلۡعِدَّةَ</s></bdi></p><p class="means">عدد أيام الشهر</p></div>
 <div class="w c1" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>وَلِتُكَبِّرُواْ </s></bdi><bdi class="hf" data-g=""><s>ٱللَّهَ</s></bdi></p><p class="means">ولتعظّموه</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>أكملوا صيام الشهر كلّه، ثم عظّموا الله وقولوا: الله أكبر، في ختام رمضان ويوم العيد. فهو الذي هداكم وأعانكم، فاشكروه.</p></div>
-<div class="extra"><p>وذكر السعدي أن التكبير يكون من رؤية هلال شوّال، إلى أن تنتهي خطبة العيد. <span class="src">التفسير الميسر، والمختصر، والسعدي</span></p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>أكملوا صيام الشهر كلّه، ثم عظّموا الله وقولوا: الله أكبر، في ختام رمضان ويوم العيد. فهو الذي هداكم وأعانكم، فاشكروه. <span class="src">التفسير الميسر، والمختصر، والسعدي</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c2 " data-part="التفسير" data-kind="taf" style="--hf:m2_23;--k:0.92;--kv:0.86">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>

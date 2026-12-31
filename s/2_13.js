@@ -58,10 +58,10 @@ surahPages("2_13",[
 <div class="w c1" data-w="0"><p class="q"><bdi class="hf" data-g=""><s>تَتۡلُواْ</s></bdi></p><p class="means">تتحدّث به كذبًا</p></div>
 <div class="w c1" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>عَلَىٰ </s></bdi><bdi class="hf" data-g=""><s>مُلۡكِ </s></bdi><bdi class="hf" data-g=""><s>سُلَيۡمَٰنَ</s></bdi></p><p class="means">في أيام ملكه</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>تركوا كتاب الله، واتبعوا السحر الذي كانت الشياطين تتحدّث به في أيام سليمان. وزعمت الشياطين كذبًا أن ملكه العظيم قام على السحر.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>تركوا كتاب الله، واتبعوا السحر الذي كانت الشياطين تتحدّث به في أيام سليمان عليه السلام. وزعمت الشياطين كذبًا أن ملكه العظيم قام على السحر.</p></div>
 <div class="extra"><p>والحقّ أن ملكه عطاءٌ من الله. فقد دعا ربّه: <span class="q bit"><bdi class="hf" data-g=""><s>وَهَبۡ </s></bdi><bdi class="hf" data-g=""><s>لِي </s></bdi><bdi class="hf" data-g=""><s>مُلۡكࣰا</s></bdi></span>، فاستجاب له وسخّر له الريح. <span class="src">التفسير الميسر، والسعدي، وسورة ص ٣٥ و٣٦</span></p></div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c1 " data-part="التفسير" data-kind="taf" style="--hf:m2_13;--k:0.96;--kv:0.86">
+["التفسير","taf","","","","",`<section class="pg taf c1 " data-part="التفسير" data-kind="taf" style="--hf:m2_13;--k:0.91;--kv:0.86">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path four"><b class="c1 on">سليمان بريء</b><b class="ink2">كلمة أجمل</b><b class="ink3">فضل الله</b></div>
 <h2>ما كفر سليمان</h2>
@@ -70,7 +70,7 @@ surahPages("2_13",[
 <div class="w c1" data-w="0"><p class="q"><bdi class="hf" data-g=""><s>ٱلۡمَلَكَيۡنِ</s></bdi></p><p class="means">اثنين من الملائكة</p></div>
 <div class="w c1" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>بِبَابِلَ</s></bdi></p><p class="means">في مدينةٍ بالعراق</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>برّأ الله نبيّه، فما كفر ولا تعلّم السحر. ولكن الشياطين هم الذين كفروا، حين علّموا الناس السحر ليُفسدوا دينهم. واتبع هؤلاء القوم أيضًا السحر الذي أُنزل على ملكين في بابل، هما هاروت وماروت، امتحانًا من الله للناس.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>برّأ الله نبيّه سليمان عليه السلام، فما كفر ولا تعلّم السحر. ولكن الشياطين هم الذين كفروا، حين علّموا الناس السحر ليُفسدوا دينهم. واتبع هؤلاء القوم أيضًا السحر الذي أُنزل على ملكين في بابل، هما هاروت وماروت، امتحانًا من الله للناس.</p></div>
 <div class="extra"><p>ومدح الله سليمان فقال: <span class="q bit"><bdi class="hf" data-g=""><s>نِعۡمَ </s></bdi><bdi class="hf" data-g=""><s>ٱلۡعَبۡدُ</s></bdi></span>. <span class="src">التفسير الميسر، والمختصر، والسعدي، وسورة ص ٣٠</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c1 " data-part="التفسير" data-kind="taf" style="--hf:m2_13;--k:1.1;--kv:1">
@@ -149,7 +149,7 @@ surahPages("2_13",[
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <h2>البراءة أولًا</h2>
 <div class="twin good"><div><p class="q"><span class="g"><bdi class="hf" data-g=""><s>وَمَا </s></bdi><bdi class="hf" data-g=""><s>كَفَرَ </s></bdi><bdi class="hf" data-g=""><s>سُلَيۡمَٰنُ </s></bdi></span><bdi class="hf" data-g=""><s>وَلَٰكِنَّ </s></bdi><bdi class="hf" data-g=""><s>ٱلشَّيَٰطِينَ </s></bdi><bdi class="hf" data-g=""><s>كَفَرُواْ</s></bdi></p></div></div>
-<p class="say2">في هذه الجملة أمران: براءة سليمان، وكفر الشياطين. فبأيّهما بدأت؟</p>
+<p class="say2">في هذه الجملة أمران: براءة سليمان عليه السلام، وكفر الشياطين. فبأيّهما بدأت؟</p>
 <p class="say2">قال ابن عاشور: بدأت ببراءة سليمان لأنها الأهم، فأسرعت تُثبت أنه طاهرٌ مما قالوا، عصمه الله وحفظه.</p>
 <p class="punch">قبل أن نعرف من المذنب، عرفنا أن النبيّ بريء.</p>
 <p class="src">ابن عاشور</p>
@@ -165,7 +165,7 @@ surahPages("2_13",[
 </section>`],
 ["العبرة","book","","","","",`<section class="pg book" data-part="العبرة" data-kind="book">
 <div class="head"><p><span>السورة</span> <b>البقرة</b></p><p><span>التاريخ</span> <b class="today"></b></p></div>
-<div class="jot"><p class="side ink1">وما كفر سليمان</p><p class="hand"><span class="ln" style="--i:0"><span>نردّ الكذب عن أنبياء الله.</span></span><span class="ln" style="--i:1"><span><mark class="m1">فقد برّأ الله نبيّه سليمان.</mark></span></span></p><p class="src">الآية ١٠٢، والسعدي</p></div>
+<div class="jot"><p class="side ink1">وما كفر سليمان</p><p class="hand"><span class="ln" style="--i:0"><span>نردّ الكذب عن أنبياء الله.</span></span><span class="ln" style="--i:1"><span><mark class="m1">فقد برّأ الله سليمان عليه السلام.</mark></span></span></p><p class="src">الآية ١٠٢، والسعدي</p></div>
 <div class="jot"><p class="side ink1">ما يضرهم</p><p class="hand"><span class="ln" style="--i:2"><span>السحر حرامٌ وضرر، فابتعد عنه.</span></span><span class="ln" style="--i:3"><span><mark class="m1">ولا تخف، فالنفع والضرّ بيد الله.</mark></span></span></p><p class="src">الآية ١٠٢، والبخاري ٢٧٦٦، والسعدي</p></div>
 <div class="jot"><p class="side ink2">وقولوا انظرنا</p><p class="hand"><span class="ln" style="--i:4"><span>اختر كلمةً طيبة لا تُفهم بسوء.</span></span><span class="ln" style="--i:5"><span><mark class="m2">فالآية تعلّمنا أدب الكلام.</mark></span></span></p><p class="src">الآية ١٠٤، والسعدي</p></div>
 <div class="jot"><p class="side ink3">الفضل العظيم</p><p class="hand"><span class="ln" style="--i:6"><span>لا تحسد أحدًا على نعمةٍ عنده.</span></span><span class="ln" style="--i:7"><span><mark class="m3">واسأل الله من فضله العظيم.</mark></span></span></p><p class="src">الآية ١٠٥، والسعدي، وابن عاشور</p></div>

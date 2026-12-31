@@ -166,7 +166,7 @@ surahPages("2_28",[
 <div class="w c3" data-w="0"><p class="q"><bdi class="hf" data-g=""><s>حَرۡثࣱ</s></bdi></p><p class="means">موضع زرع</p></div>
 <div class="w c3" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>أَنَّىٰ </s></bdi><bdi class="hf" data-g=""><s>شِئۡتُمۡ</s></bdi></p><p class="means">كيف شئتم</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>الزوجة كالأرض التي تُخرج الثمار، فمنها يأتي الأولاد بمشيئة الله. وللزوجين المعاشرة كيف شاءا، في موضع الولد وحده. وقدّموا لأنفسكم أعمالًا صالحة، واتقوا الله، واعلموا أنكم ستلقونه فيجازيكم. وبشّر، أيها النبي، المؤمنين بما يسرّهم في الآخرة.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>الزوجة كالأرض التي تُخرج الثمار، فمنها يأتي الأولاد بمشيئة الله. وللزوجين المعاشرة كيف شاءا، في موضع الولد وحده. وقدّموا لأنفسكم أعمالًا صالحة، واتقوا الله، واعلموا أنكم ستلقونه فيجازيكم. وبشّر المؤمنين، أيها النبي ﷺ، بما يسرّهم في الآخرة.</p></div>
 <div class="extra"><p>وردّت الآية قولًا خاطئًا لليهود عن المولود <span class="ref">البخاري ٤٥٢٨</span>. <span class="src">التفسير الميسر، والمختصر، والسعدي، والبخاري ٤٥٢٨</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c4 " data-part="التفسير" data-kind="taf" style="--hf:m2_28;--k:0.97;--kv:0.9">

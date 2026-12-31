@@ -64,9 +64,9 @@ surahPages("18_8",[
 <div class="w c2" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>سَبِيلَهُۥ</s></bdi></p><p class="means">طريقه</p></div>
 <div class="w c2" data-w="2"><p class="q"><bdi class="hf" data-g=""><s>سَرَبࣰا</s></bdi></p><p class="means">طريقًا كالنفق</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>أمر الله موسى أن يحمل حوتًا، أي سمكة، فحيث يفقده يجد الرجل الصالح. فلما وصلا إلى صخرةٍ هناك ناما، فأحيا الله الحوت، فانسلّ من السلّة إلى البحر، وصار له فيه طريق. ثم مضيا ونسياه. <span class="ref">البخاري ١٢٢</span> <span class="src">التفسير الميسر، وابن عاشور</span></p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>أمر الله موسى عليه السلام أن يحمل حوتًا، أي سمكة، فحيث يفقده يجد الرجل الصالح. فلما وصلا إلى صخرةٍ هناك ناما، فأحيا الله الحوت، فانسلّ من السلّة إلى البحر، وصار له فيه طريق. ثم مضيا ونسياه. <span class="ref">البخاري ١٢٢</span> <span class="src">التفسير الميسر، وابن عاشور</span></p></div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c2 " data-part="التفسير" data-kind="taf" style="--hf:m18_8;--k:1.02;--kv:1.02">
+["التفسير","taf","","","","",`<section class="pg taf c2 " data-part="التفسير" data-kind="taf" style="--hf:m18_8;--k:1.01;--kv:1.02">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path four"><b class="ink1">عزمٌ كبير</b><b class="c2 on">الحوت العجيب</b><b class="ink3">اللقاء</b><b class="ink4">أدب المتعلّم</b></div>
 <h2>تعبٌ له معنى</h2>
@@ -76,7 +76,7 @@ surahPages("18_8",[
 <div class="w c2" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>غَدَآءَنَا</s></bdi></p><p class="means">طعامنا أول النهار</p></div>
 <div class="w c2" data-w="2"><p class="q"><bdi class="hf" data-g=""><s>نَصَبࣰا</s></bdi></p><p class="means">تعبًا</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>مضيا بقيّة يومهما وليلتهما، وقد تركا المكان وراءهما. فلما أصبحا قال موسى لفتاه: هاتِ طعامنا، فقد تعبنا من هذا السفر.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>مضيا بقيّة يومهما وليلتهما، وقد تركا المكان وراءهما. فلما أصبحا قال موسى عليه السلام لفتاه: هاتِ طعامنا، فقد تعبنا من هذا السفر.</p></div>
 <div class="extra"><p>ولم يشعر موسى بالتعب حتى جاوز المكان الذي أُمر به. <span class="ref">البخاري ١٢٢</span> فكان التعب علامةً على أنهما ابتعدا. <span class="src">السعدي</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c2 " data-part="التفسير" data-kind="taf" style="--hf:m18_8;--k:0.92;--kv:0.86">
@@ -104,7 +104,7 @@ surahPages("18_8",[
 <div class="w c3" data-w="2"><p class="q"><bdi class="hf" data-g=""><s>قَصَصࣰا</s></bdi></p><p class="means">يتتبّعان أثرهما</p></div>
 <div class="w c3" data-w="3"><p class="q"><bdi class="hf" data-g=""><s>مِن </s></bdi><bdi class="hf" data-g=""><s>لَّدُنَّا</s></bdi></p><p class="means">من عندنا</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>قال موسى: هذا ما كنا نطلبه! فضياع الحوت علامة المكان. فرجعا على آثار أقدامهما، فوجدا عند الصخرة العبد الصالح، وهو الخضر عليه السلام. وقد أعطاه الله رحمة، وعلّمه علمًا خاصًّا. <span class="src">السعدي، والتفسير الميسر</span></p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>قال موسى عليه السلام: هذا ما كنا نطلبه! فضياع الحوت علامة المكان. فرجعا على آثار أقدامهما، فوجدا عند الصخرة العبد الصالح، وهو الخضر عليه السلام. وقد أعطاه الله رحمة، وعلّمه علمًا خاصًّا. <span class="src">السعدي، والتفسير الميسر</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c4 " data-part="التفسير" data-kind="taf" style="--hf:m18_8;--k:1.14;--kv:1.18">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
@@ -115,7 +115,7 @@ surahPages("18_8",[
 <div class="w c4" data-w="0"><p class="q"><bdi class="hf" data-g=""><s>أَتَّبِعُكَ</s></bdi></p><p class="means">أصحبك</p></div>
 <div class="w c4" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>رُشۡدࣰا</s></bdi></p><p class="means">ما ينفعني ويهديني</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>موسى نبيٌّ كريم كلّمه الله، ومع ذلك انظر كيف طلب العلم: هل تأذن لي أن أصحبك، لتعلّمني مما علّمك الله؟ لم يأمر، بل استأذن.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>موسى عليه السلام نبيٌّ كريم كلّمه الله، ومع ذلك انظر كيف طلب العلم: هل تأذن لي أن أصحبك، لتعلّمني مما علّمك الله؟ لم يأمر، بل استأذن.</p></div>
 <div class="extra"><p>قال ابن كثير: وهكذا ينبغي أن يكون سؤال المتعلّم من العالم. <span class="src">ابن كثير، والتفسير الميسر</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c4 " data-part="التفسير" data-kind="taf" style="--hf:m18_8;--k:1.14;--kv:1">
@@ -127,10 +127,10 @@ surahPages("18_8",[
 <div class="words">
 <div class="w c4" data-w="0"><p class="q"><bdi class="hf" data-g=""><s>لَمۡ </s></bdi><bdi class="hf" data-g=""><s>تُحِطۡ </s></bdi><bdi class="hf" data-g=""><s>بِهِۦ </s></bdi><bdi class="hf" data-g=""><s>خُبۡرࣰا</s></bdi></p><p class="means">لم تعرف حقيقته</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>قال الخضر: لن تقدر على الصبر معي. سترى أشياء ظاهرها خطأ، وأنت لا تعرف سببها، فكيف تصبر عليها؟</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>قال الخضر عليه السلام: لن تقدر على الصبر معي. سترى أشياء ظاهرها خطأ، وأنت لا تعرف سببها، فكيف تصبر عليها؟</p></div>
 <div class="extra"><p>وقال له: إن الله علّمني علمًا لا تعلمه أنت، وعلّمك علمًا لا أعلمه أنا. <span class="ref">البخاري ١٢٢</span> <span class="src">السعدي، والتفسير الميسر</span></p></div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c4 " data-part="التفسير" data-kind="taf" style="--hf:m18_8;--k:1;--kv:1">
+["التفسير","taf","","","","",`<section class="pg taf c4 " data-part="التفسير" data-kind="taf" style="--hf:m18_8;--k:0.98;--kv:0.9">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path four"><b class="ink1">عزمٌ كبير</b><b class="ink2">الحوت العجيب</b><b class="ink3">اللقاء</b><b class="c4 on">أدب المتعلّم</b></div>
 <h2>وعدٌ وشرط</h2>
@@ -140,7 +140,7 @@ surahPages("18_8",[
 <div class="w c4" data-w="0"><p class="q"><bdi class="hf" data-g=""><s>وَلَآ </s></bdi><bdi class="hf" data-g=""><s>أَعۡصِي </s></bdi><bdi class="hf" data-g=""><s>لَكَ </s></bdi><bdi class="hf" data-g=""><s>أَمۡرࣰا</s></bdi></p><p class="means">ولا أخالفك في شيء</p></div>
 <div class="w c4" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>أُحۡدِثَ </s></bdi><bdi class="hf" data-g=""><s>لَكَ </s></bdi><bdi class="hf" data-g=""><s>مِنۡهُ </s></bdi><bdi class="hf" data-g=""><s>ذِكۡرࣰا</s></bdi></p><p class="means">أخبرك أنا به</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>وعده موسى أن يصبر ويطيع، ولم ينسَ أن يقول: إن شاء الله. فقال الخضر: إن صحبتني، فلا تسألني عن شيءٍ تراه، حتى أخبرك أنا به.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>وعده موسى عليه السلام أن يصبر ويطيع، ولم ينسَ أن يقول: إن شاء الله. فقال الخضر عليه السلام: إن صحبتني، فلا تسألني عن شيءٍ تراه، حتى أخبرك أنا به.</p></div>
 <div class="extra"><p>وقد مرّ بك هذا الأدب في الآية ٢٤. <span class="src">التفسير الميسر، والسعدي</span></p></div>
 </section>`],
 ["الإعجاز","gem","","","","",`<section class="pg gem" data-part="الإعجاز" data-kind="gem" style="--hf:m18_8">
@@ -150,13 +150,13 @@ surahPages("18_8",[
 <div class="twin good"><div><p class="q"><bdi class="hf" data-g=""><s>وَٱتَّخَذَ </s></bdi><bdi class="hf" data-g=""><s>سَبِيلَهُۥ </s></bdi><bdi class="hf" data-g=""><s>فِي </s></bdi><bdi class="hf" data-g=""><s>ٱلۡبَحۡرِ </s></bdi><span class="g"><bdi class="hf" data-g=""><s>عَجَبࣰا</s></bdi></span></p></div></div>
 <p class="say2">الحوت واحد، والطريق واحد. فلماذا تغيّرت الكلمة؟ الجواب في الحديث:</p>
 <p class="say2">«فَكَانَ لِلْحُوتِ سَرَبًا وَلِمُوسَى وَلِفَتَاهُ عَجَبًا» <span class="ref">البخاري ٤٧٢٥</span></p>
-<p class="say2">فهو للحوت نفقٌ يمرّ فيه، وهو لموسى وفتاه شيءٌ عجيب.</p>
+<p class="say2">فهو للحوت نفقٌ يمرّ فيه، وهو لموسى عليه السلام وفتاه شيءٌ عجيب.</p>
 <p class="punch">الأولى تصف الطريق، والثانية تصف عجب موسى وفتاه منه.</p>
 <p class="src">صحيح البخاري، والسعدي</p>
 </section>`],
 ["العبرة","book","","","","",`<section class="pg book" data-part="العبرة" data-kind="book">
 <div class="head"><p><span>السورة</span> <b>الكهف</b></p><p><span>التاريخ</span> <b class="today"></b></p></div>
-<div class="jot"><p class="side ink1">لا أبرح</p><p class="hand"><span class="ln" style="--i:0"><span>اطلب العلم، ولو تعبت من أجله.</span></span><span class="ln" style="--i:1"><span><mark class="m1">فموسى سافر طويلًا ليتعلّم.</mark></span></span></p><p class="src">الآية ٦٠، والسعدي</p></div>
+<div class="jot"><p class="side ink1">لا أبرح</p><p class="hand"><span class="ln" style="--i:0"><span>اطلب العلم، ولو تعبت من أجله.</span></span><span class="ln" style="--i:1"><span><mark class="m1">فموسى عليه السلام سافر ليتعلّم.</mark></span></span></p><p class="src">الآية ٦٠، والسعدي</p></div>
 <div class="jot"><p class="side ink2">نسيت</p><p class="hand"><span class="ln" style="--i:2"><span>إذا نسيت أو أخطأت، فقل الحقيقة.</span></span><span class="ln" style="--i:3"><span><mark class="m2">فالصادق لا يُخفي خطأه.</mark></span></span></p><p class="src">الآية ٦٣، والقرطبي، والبخاري ٤٤١٨</p></div>
 <div class="jot"><p class="side ink4">هل أتبعك</p><p class="hand"><span class="ln" style="--i:4"><span>اسأل معلّمك بأدبٍ ولطف.</span></span><span class="ln" style="--i:5"><span><mark class="m4">فهكذا سأل موسى عليه السلام.</mark></span></span></p><p class="src">الآية ٦٦، وابن كثير</p></div>
 <div class="jot"><p class="side ink4">صابرا</p><p class="hand"><span class="ln" style="--i:6"><span>لا تستعجل الجواب، واصبر.</span></span><span class="ln" style="--i:7"><span><mark class="m4">فالعلم يأتي شيئًا بعد شيء.</mark></span></span></p><p class="src">الآية ٦٩، وابن عثيمين، والسعدي</p></div>

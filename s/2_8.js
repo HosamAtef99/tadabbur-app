@@ -78,7 +78,7 @@ surahPages("2_8",[
 <div class="w c2" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>وَقِثَّآئِهَا</s></bdi></p><p class="means">نباتٌ يشبه الخيار</p></div>
 <div class="w c2" data-w="2"><p class="q"><bdi class="hf" data-g=""><s>وَفُومِهَا</s></bdi></p><p class="means">وحبوبها كالقمح</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>كان طعامهم طيّبًا يأتيهم بلا تعب، فملّه قومٌ منهم، وقالوا لموسى: لن نصبر على طعامٍ لا يتغيّر! فادعُ ربّك أن يُخرج لنا من الأرض خضراواتٍ وحبوبًا وعدسًا وبصلًا.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>كان طعامهم طيّبًا يأتيهم بلا تعب، فملّه قومٌ منهم، وقالوا لموسى عليه السلام: لن نصبر على طعامٍ لا يتغيّر! فادعُ ربّك أن يُخرج لنا من الأرض خضراواتٍ وحبوبًا وعدسًا وبصلًا.</p></div>
 <div class="extra"><p>أمّا نبيّنا ﷺ فما عاب طعامًا قطّ، «إِنِ اشْتَهَاهُ أَكَلَهُ، وَإِلاَّ تَرَكَهُ» <span class="ref">البخاري ٣٥٦٣</span>. <span class="src">التفسير الميسر، والمختصر، وابن كثير</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c2 " data-part="التفسير" data-kind="taf" style="--hf:m2_8;--k:0.92;--kv:0.86">

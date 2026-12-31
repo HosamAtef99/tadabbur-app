@@ -22,7 +22,7 @@ surahPages("2_16",[
 <p class="word">سورة البقرة</p>
 <h1>إبراهيم وبناء الكعبة</h1>
 <p class="theme">ذكّر الله بني إسرائيل بنعمه عليهم. ثم جاء ذكر نبيٍّ كريم، ينتسب إليه أهل الكتاب والمشركون جميعًا: إبراهيم عليه السلام.</p>
-<p class="theme">فكيف صار قدوةً للناس؟ وبماذا دعا ربّه، وهو يبني الكعبة مع ابنه إسماعيل؟</p>
+<p class="theme">فكيف صار قدوةً للناس؟ وبماذا دعا ربّه، وهو يبني الكعبة مع ابنه إسماعيل عليه السلام؟</p>
 <div class="facts">
 <p>الآيات ١٢٤ إلى ١٣٤</p>
 </div>
@@ -34,9 +34,9 @@ surahPages("2_16",[
 <i class="rail"></i>
 <div class="tale">
 <h2 class="r" style="--i:0">عمر ومقام إبراهيم</h2>
-<p class="r " style="--i:1">مقام إبراهيم حجرٌ وقف عليه وهو يبني الكعبة. قال عمر رضي الله عنه:</p>
+<p class="r " style="--i:1">المقام حجرٌ وقف عليه إبراهيم عليه السلام وهو يبني الكعبة. قال عمر رضي الله عنه:</p>
 <div class="r hd " style="--i:2"><p class="m">«وَافَقْتُ رَبِّي فِي ثَلاَثٍ، فَقُلْتُ يَا رَسُولَ اللَّهِ لَوِ اتَّخَذْنَا مِنْ مَقَامِ إِبْرَاهِيمَ مُصَلًّى فَنَزَلَتْ»</p><p class="ref">صحيح البخاري ٤٠٢</p></div>
-<p class="r " style="--i:3">وهذه إحداها: نزل في الآية ١٢٥ أن نتّخذ من <span class="q bit"><bdi class="hf" data-g=""><s>مَّقَامِ </s></bdi><bdi class="hf" data-g=""><s>إِبۡرَٰهِـۧمَ </s></bdi><bdi class="hf" data-g=""><s>مُصَلࣰّى</s></bdi></span>، أي: مكانًا للصلاة. ومن أدب عمر أنه قال: وافقتُ ربي، ولم يقل: وافقني ربي.</p>
+<p class="r " style="--i:3">وهذه إحداها: نزل في الآية ١٢٥ أن نتّخذ من <span class="q bit"><bdi class="hf" data-g=""><s>مَّقَامِ </s></bdi><bdi class="hf" data-g=""><s>إِبۡرَٰهِـۧمَ </s></bdi><bdi class="hf" data-g=""><s>مُصَلࣰّى</s></bdi></span>، أي: مكانًا للصلاة. فالقرآن نزل موافقًا لرأي عمر، لكنه قال بأدب: وافقتُ ربي.</p>
 <p class="r src" style="--i:4">المختصر، والمحرر في أسباب نزول القرآن</p>
 </div>
 </section>`],
@@ -89,7 +89,7 @@ surahPages("2_16",[
 <div class="w c2" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>مَّقَامِ </s></bdi><bdi class="hf" data-g=""><s>إِبۡرَٰهِـۧمَ</s></bdi></p><p class="means">حجرٌ وقف عليه ليبني</p></div>
 <div class="w c2" data-w="2"><p class="q"><bdi class="hf" data-g=""><s>وَٱلۡعَٰكِفِينَ</s></bdi></p><p class="means">والمقيمين فيه للعبادة</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>جعل الله الكعبة بيتًا يحنّ إليه الناس: كلّما رحلوا عنه رجعوا إليه، وهم فيه آمنون. وأمرهم أن يصلّوا عند المقام. وأوصى الله إبراهيم وإسماعيل أن يطهّرا بيته من الأقذار والأصنام، لمن يطوف ويعتكف ويصلّي. <span class="src">المختصر، وابن كثير</span></p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>جعل الله الكعبة بيتًا يحنّ إليه الناس: كلّما رحلوا عنه رجعوا إليه، وهم فيه آمنون. وأمرهم أن يصلّوا عند المقام. وأوصى الله إبراهيم وإسماعيل عليهما السلام أن يطهّرا بيته من الأقذار والأصنام، لمن يطوف ويعتكف ويصلّي. <span class="src">المختصر، وابن كثير</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c2 " data-part="التفسير" data-kind="taf" style="--hf:m2_16;--k:1.02;--kv:1">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
@@ -100,7 +100,7 @@ surahPages("2_16",[
 <div class="w c2" data-w="0"><p class="q"><bdi class="hf" data-g=""><s>بَلَدًا </s></bdi><bdi class="hf" data-g=""><s>ءَامِنࣰا</s></bdi></p><p class="means">بلدًا لا خوف فيه</p></div>
 <div class="w c2" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>مِنَ </s></bdi><bdi class="hf" data-g=""><s>ٱلثَّمَرَٰتِ</s></bdi></p><p class="means">من أنواع الثمار</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>دعا إبراهيم ربّه أن يجعل مكة بلدًا آمنًا، وأن يرزق أهلها من الثمرات. وخصّ بهذا الرزق من آمن منهم بالله ويوم القيامة.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>دعا إبراهيم عليه السلام ربّه أن يجعل مكة بلدًا آمنًا، وأن يرزق أهلها من الثمرات. وخصّ بهذا الرزق من آمن منهم بالله ويوم القيامة.</p></div>
 <div class="extra"><p>دعوةٌ قليلة الكلمات، كثيرة الخير: فإذا أمن الناس في بلادهم وطرقهم، تبعت ذلك أسباب السعادة كلّها في حياتهم. (ابن عاشور) <span class="src">التفسير الميسر، وابن عاشور</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c2 " data-part="التفسير" data-kind="taf" style="--hf:m2_16;--k:0.96;--kv:0.95">
@@ -142,7 +142,7 @@ surahPages("2_16",[
 <div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>ومضيا يدعوان: ثبّتنا على الإسلام، واجعل من ذريتنا أمةً مؤمنةً تنقاد لك، وعرّفنا كيف نعبدك، وتجاوز عن تقصيرنا. فأنت واسع الرحمة بعبادك.</p></div>
 <div class="extra"><p>هما نبيّان، ومع ذلك يسألان الله الثبات. فكل إنسانٍ يحتاج أن يثبّته ربّه. (ابن عثيمين) <span class="src">التفسير الميسر، والمختصر، وابن عثيمين</span></p></div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c3 " data-part="التفسير" data-kind="taf" style="--hf:m2_16;--k:0.89;--kv:0.86">
+["التفسير","taf","","","","",`<section class="pg taf c3 " data-part="التفسير" data-kind="taf" style="--hf:m2_16;--k:0.85;--kv:0.86">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path four"><b class="ink1">قدوةٌ للناس</b><b class="ink2">البيت الآمن</b><b class="c3 on">بناءٌ ودعاء</b><b class="ink4">وصية إبراهيم</b></div>
 <h2>دعوةٌ أجابها الله</h2>
@@ -152,8 +152,8 @@ surahPages("2_16",[
 <div class="w c3" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>ٱلۡعَزِيزُ</s></bdi></p><p class="means">القويّ الغالب</p></div>
 <div class="w c3" data-w="2"><p class="q"><bdi class="hf" data-g=""><s>ٱلۡحَكِيمُ</s></bdi></p><p class="means">الذي يضع الأشياء في مواضعها</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>وسألا الله أن يبعث في ذريتهما رسولًا منهم، يقرأ عليهم آياته، ويعلّمهم، ويطهّرهم من الشرك وسوء الأخلاق. فاستجاب الله لهما، وبعث محمدًا ﷺ من ذرية إسماعيل.</p></div>
-<div class="extra"><p>ولهذا أخبر النبي ﷺ أنه دعوة أبيه إبراهيم. (أحمد ٢٢٢٦١، صحيح لغيره) <span class="src">التفسير الميسر، والمختصر، والسعدي، ومسند أحمد</span></p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>وسألا الله أن يبعث في ذريتهما رسولًا منهم، يقرأ عليهم آياته، ويعلّمهم، ويطهّرهم من الشرك وسوء الأخلاق. فاستجاب الله لهما، وبعث محمدًا ﷺ من ذرية إسماعيل عليه السلام.</p></div>
+<div class="extra"><p>ولهذا أخبر النبي ﷺ أنه دعوة أبيه إبراهيم عليه السلام. (أحمد ٢٢٢٦١، صحيح لغيره) <span class="src">التفسير الميسر، والمختصر، والسعدي، ومسند أحمد</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c4 " data-part="التفسير" data-kind="taf" style="--hf:m2_16;--k:0.92;--kv:0.86">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
@@ -165,7 +165,7 @@ surahPages("2_16",[
 <div class="w c4" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>سَفِهَ </s></bdi><bdi class="hf" data-g=""><s>نَفۡسَهُۥ</s></bdi></p><p class="means">ظلمها بجهله</p></div>
 <div class="w c4" data-w="2"><p class="q"><bdi class="hf" data-g=""><s>ٱصۡطَفَيۡنَٰهُ</s></bdi></p><p class="means">اخترناه</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>دين إبراهيم هو الإسلام، ولا ينصرف عنه إلا من ترك الحق، ورضي لنفسه بالذلّ. فقد اختار الله إبراهيم في الدنيا رسولًا، وهو في الآخرة من الصالحين، أصحاب أعلى الدرجات.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>دين إبراهيم عليه السلام هو الإسلام، ولا ينصرف عنه إلا من ترك الحق، ورضي لنفسه بالذلّ. فقد اختار الله إبراهيم في الدنيا رسولًا، وهو في الآخرة من الصالحين، أصحاب أعلى الدرجات.</p></div>
 <div class="extra"><p>رغب في الشيء: أحبّه وطلبه، ورغب عنه: تركه. (ابن عاشور) <span class="src">التفسير الميسر، والمختصر، وابن عاشور</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c4 " data-part="التفسير" data-kind="taf" style="--hf:m2_16;--k:1.14;--kv:1.12">
@@ -190,7 +190,7 @@ surahPages("2_16",[
 <div class="w c4" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>بَنِيهِ</s></bdi></p><p class="means">أبناءه</p></div>
 <div class="w c4" data-w="2"><p class="q"><bdi class="hf" data-g=""><s>ٱصۡطَفَىٰ</s></bdi></p><p class="means">اختار</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>لم تقف الكلمة عند إبراهيم، بل أوصى بها أبناءه. ثم جاء حفيده يعقوب، فأوصى بها أبناءه أيضًا. وقال كلٌّ منهما: إن الله اختار لكم دين الإسلام، فاثبتوا عليه طول حياتكم، حتى يأتيكم الموت وأنتم مسلمون. <span class="src">التفسير الميسر، والمختصر، والسعدي، وابن كثير</span></p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>لم تقف الكلمة عند إبراهيم عليه السلام، بل أوصى بها أبناءه. ثم جاء حفيده يعقوب عليه السلام، فأوصى بها أبناءه أيضًا. وقال كلٌّ منهما: إن الله اختار لكم دين الإسلام، فاثبتوا عليه طول حياتكم، حتى يأتيكم الموت وأنتم مسلمون. <span class="src">التفسير الميسر، والمختصر، والسعدي، وابن كثير</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c4 " data-part="التفسير" data-kind="taf" style="--hf:m2_16;--k:0.97;--kv:0.86">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
@@ -202,7 +202,7 @@ surahPages("2_16",[
 <div class="w c4" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>حَضَرَ </s></bdi><bdi class="hf" data-g=""><s>يَعۡقُوبَ </s></bdi><bdi class="hf" data-g=""><s>ٱلۡمَوۡتُ</s></bdi></p><p class="means">اقترب موته</p></div>
 <div class="w c4" data-w="2"><p class="q"><bdi class="hf" data-g=""><s>لِبَنِيهِ</s></bdi></p><p class="means">لأبنائه</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>زعم اليهود أنهم على دين يعقوب، فجاءهم السؤال: هل كنتم حاضرين حين اقترب موته؟ لم يكونوا قد وُجدوا بعد. والله يخبرنا بما كان: جمع يعقوب أبناءه، وسألهم: ماذا تعبدون من بعد موتي؟</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>زعم اليهود أنهم على دين يعقوب عليه السلام، فجاءهم السؤال: هل كنتم حاضرين حين اقترب موته؟ لم يكونوا قد وُجدوا بعد. والله يخبرنا بما كان: جمع يعقوب أبناءه، وسألهم: ماذا تعبدون من بعد موتي؟</p></div>
 <div class="extra"><p>سألهم ليختبرهم، ويفرح بثباتهم على وصيته. (السعدي) <span class="src">السعدي، والتفسير الميسر</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c4 " data-part="التفسير" data-kind="taf" style="--hf:m2_16;--k:1.14;--kv:1">
@@ -214,10 +214,10 @@ surahPages("2_16",[
 <div class="w c4" data-w="0"><p class="q"><bdi class="hf" data-g=""><s>ءَابَآئِكَ</s></bdi></p><p class="means">أبيك وجدّك وعمّك</p></div>
 <div class="w c4" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>مُسۡلِمُونَ</s></bdi></p><p class="means">منقادون خاضعون</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>أجابوه: نعبد إلهك، وإله إبراهيم وإسماعيل وإسحاق. هو إلهٌ واحد لا شريك له، ونحن نخضع له وحده.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>أجابوه أنهم يعبدون إلهه، وإله إبراهيم وإسماعيل وإسحاق عليهم السلام، إلهًا واحدًا لا شريك له، ويخضعون له وحده.</p></div>
 <div class="extra"><p>لماذا ذُكر إسماعيل مع آبائه، وهو عمّه؟ لأن العرب تسمّي العمّ أبًا. (ابن كثير) <span class="src">المختصر، والسعدي، وابن كثير</span></p></div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c4 " data-part="التفسير" data-kind="taf" style="--hf:m2_16;--k:0.98;--kv:1">
+["التفسير","taf","","","","",`<section class="pg taf c4 " data-part="التفسير" data-kind="taf" style="--hf:m2_16;--k:0.97;--kv:0.9">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path four"><b class="ink1">قدوةٌ للناس</b><b class="ink2">البيت الآمن</b><b class="ink3">بناءٌ ودعاء</b><b class="c4 on">وصية إبراهيم</b></div>
 <h2>لكل واحدٍ عمله</h2>
@@ -226,7 +226,7 @@ surahPages("2_16",[
 <div class="w c4" data-w="0"><p class="q"><bdi class="hf" data-g=""><s>خَلَتۡ</s></bdi></p><p class="means">مضت</p></div>
 <div class="w c4" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>كَسَبَتۡ</s></bdi></p><p class="means">عملت</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>إبراهيم وأبناؤه أمةٌ مضت، لها عملها، ولكم عملكم، ولا يُسأل أحدٌ عن عمل غيره. فلا يكفينا صلاح أجدادنا، بل لا بدّ من إيماننا وعملنا.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>إبراهيم عليه السلام وأبناؤه أمةٌ مضت، لها عملها، ولكم عملكم، ولا يُسأل أحدٌ عن عمل غيره. فلا يكفينا صلاح أجدادنا، بل لا بدّ من إيماننا وعملنا.</p></div>
 <div class="extra"><p>قال النبي ﷺ: «وَمَنْ بَطَّأَ بِهِ عَمَلُهُ لَمْ يُسْرِعْ بِهِ نَسَبُهُ» <span class="ref">مسلم ٢٦٩٩</span>، أي: من قصّر في عمله، لم ينفعه نسبه. <span class="src">التفسير الميسر، والمختصر، وابن كثير، وشرح النووي</span></p></div>
 </section>`],
 ["الإعجاز","gem","","","","",`<section class="pg gem" data-part="الإعجاز" data-kind="gem" style="--hf:m2_16">
@@ -234,7 +234,7 @@ surahPages("2_16",[
 <h2>كأنك تراهما الآن</h2>
 <div class="twin good"><div><p class="q"><bdi class="hf" data-g=""><s>وَإِذۡ </s></bdi><span class="g"><bdi class="hf" data-g=""><s>يَرۡفَعُ </s></bdi></span><bdi class="hf" data-g=""><s>إِبۡرَٰهِـۧمُ </s></bdi><bdi class="hf" data-g=""><s>ٱلۡقَوَاعِدَ </s></bdi><bdi class="hf" data-g=""><s>مِنَ </s></bdi><bdi class="hf" data-g=""><s>ٱلۡبَيۡتِ</s></bdi></p></div></div>
 <p class="say2">بُنيت الكعبة منذ زمنٍ طويل. فلماذا جاءت الكلمة: <span class="q bit"><bdi class="hf" data-g=""><s>يَرۡفَعُ</s></bdi></span>، ولم تأتِ: رفع؟</p>
-<p class="say2">قال ابن عاشور: جاءت كأن البناء يحدث الآن. فالآيات ملأت أذهان السامعين بإبراهيم، حتى كأنه حاضرٌ بينهم، وكأنهم يرون ما يفعل.</p>
+<p class="say2">قال ابن عاشور: جاءت كأن البناء يحدث الآن. فالآيات ملأت أذهان السامعين بإبراهيم عليه السلام، حتى كأنه حاضرٌ بينهم، وكأنهم يرون ما يفعل.</p>
 <p class="punch">اقرأ الآية، كأنك تراهما يبنيان ويدعوان.</p>
 <p class="src">ابن عاشور</p>
 </section>`],
@@ -242,14 +242,14 @@ surahPages("2_16",[
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <h2>التعليم والتزكية</h2>
 <div class="twin good"><div><p class="q"><bdi class="hf" data-g=""><s>وَيُعَلِّمُهُمُ </s></bdi><bdi class="hf" data-g=""><s>ٱلۡكِتَٰبَ </s></bdi><bdi class="hf" data-g=""><s>وَٱلۡحِكۡمَةَ </s></bdi><span class="g"><bdi class="hf" data-g=""><s>وَيُزَكِّيهِمۡ</s></bdi></span></p></div></div>
-<p class="say2">في دعاء إبراهيم جاء التعليم قبل التزكية، وهي تطهير النفس. وفي الآية ١٥١ يذكر الله نعمته علينا، فجاءت التزكية قبل التعليم: <span class="q bit"><bdi class="hf" data-g=""><s>وَيُزَكِّيكُمۡ </s></bdi><bdi class="hf" data-g=""><s>وَيُعَلِّمُكُمُ </s></bdi><bdi class="hf" data-g=""><s>ٱلۡكِتَٰبَ</s></bdi></span>. فلماذا؟</p>
+<p class="say2">في دعاء إبراهيم عليه السلام جاء التعليم قبل التزكية، وهي تطهير النفس. وفي الآية ١٥١ يذكر الله نعمته، فجاءت التزكية قبل التعليم: <span class="q bit"><bdi class="hf" data-g=""><s>وَيُزَكِّيكُمۡ </s></bdi><bdi class="hf" data-g=""><s>وَيُعَلِّمُكُمُ </s></bdi><bdi class="hf" data-g=""><s>ٱلۡكِتَٰبَ</s></bdi></span>. فلماذا؟</p>
 <p class="say2">قال ابن عاشور: الدعاء على ترتيب ما يحدث: نتعلّم، ثم تطهر نفوسنا. وعند ذكر النعمة قُدّمت التزكية، اهتمامًا بها.</p>
 <p class="punch">نتعلّم القرآن، لتطهر به نفوسنا.</p>
 <p class="src">ابن عاشور</p>
 </section>`],
 ["العبرة","book","","","","",`<section class="pg book" data-part="العبرة" data-kind="book" style="--jw:0.99">
 <div class="head"><p><span>السورة</span> <b>البقرة</b></p><p><span>التاريخ</span> <b class="today"></b></p></div>
-<div class="jot"><p class="side ink1">فأتمهن</p><p class="hand"><span class="ln" style="--i:0"><span>أتمّ ما أمرك الله به.</span></span><span class="ln" style="--i:1"><span><mark class="m1">فبهذا صار إبراهيم قدوةً للناس.</mark></span></span></p><p class="src">الآية ١٢٤، وابن عثيمين</p></div>
+<div class="jot"><p class="side ink1">فأتمهن</p><p class="hand"><span class="ln" style="--i:0"><span>أتمّ ما أمرك الله به.</span></span><span class="ln" style="--i:1"><span><mark class="m1">فبهذا صار إبراهيم عليه السلام قدوة.</mark></span></span></p><p class="src">الآية ١٢٤، وابن عثيمين</p></div>
 <div class="jot"><p class="side ink3">تقبل منا</p><p class="hand"><span class="ln" style="--i:2"><span>اعمل الخير، ثم اسأل الله القبول.</span></span><span class="ln" style="--i:3"><span><mark class="m3">فهكذا فعل إبراهيم وإسماعيل.</mark></span></span></p><p class="src">الآية ١٢٧، وابن كثير</p></div>
 <div class="jot"><p class="side ink3">ذريتنا</p><p class="hand"><span class="ln" style="--i:4"><span>إذا دعوت لنفسك، فادعُ لأهلك معك.</span></span><span class="ln" style="--i:5"><span><mark class="m3">فقد دعا إبراهيم لنفسه ولذريته.</mark></span></span></p><p class="src">الآية ١٢٨، وابن عثيمين، وابن كثير</p></div>
 <div class="jot"><p class="side ink4">كسبتم</p><p class="hand"><span class="ln" style="--i:6"><span>اعمل بنفسك، ولا تتّكل على غيرك.</span></span><span class="ln" style="--i:7"><span><mark class="m4">فلن ينفعك إلا إيمانك وتقواك.</mark></span></span></p><p class="src">الآية ١٣٤، والميسر</p></div>

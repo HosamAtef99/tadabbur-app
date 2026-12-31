@@ -12,7 +12,7 @@
 // التفسير ١٤٦-١٤٧: التفسير الميسر، وصحيح البخاري ٣٣٢٩
 // التفسير ١٤٨: التفسير الميسر، والمختصر، والسعدي
 // التفسير ١٤٩: التفسير الميسر، والسعدي
-// التفسير ١٥٠ من «ومن حيث خرجت» إلى «المسجد الحرام»: ابن كثير، وابن عثيمين، والمختصر
+// التفسير ١٥٠ من «ومن حيث خرجت» إلى «المسجد الحرام»: المختصر، والتفسير الميسر، وابن عثيمين
 // التفسير ١٥٠ من «وحيث ما كنتم» إلى «ولعلكم تهتدون»: المختصر، والتفسير الميسر
 // الإعجاز: ابن عاشور
 // الإعجاز: ابن عاشور
@@ -90,7 +90,7 @@ surahPages("2_18",[
 <div class="w c1" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>شُهَدَآءَ</s></bdi></p><p class="means">تشهدون للرسل</p></div>
 </div>
 <div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>كما رضي الله لكم هذه القبلة، جعلكم أمةً وسطًا بين الأمم. وستشهدون يوم القيامة أن الرسل بلّغوا الناس رسالات ربّهم، ويشهد الرسول ﷺ أنه بلّغكم.</p></div>
-<div class="extra"><p>يقول نوح عليه السلام يومها إنه بلّغ، وينكر قومه. فيسأله ربّه: من يشهد لك؟ فيقول: محمد وأمته <span class="ref">البخاري ٤٤٨٧</span>. <span class="src">المختصر، والميسر، وصحيح البخاري ٤٤٨٧</span></p></div>
+<div class="extra"><p>يقول نوح عليه السلام يومها إنه بلّغ، وينكر قومه. فيسأله ربّه: من يشهد لك؟ فيقول: محمد ﷺ وأمته <span class="ref">البخاري ٤٤٨٧</span>. <span class="src">المختصر، والميسر، وصحيح البخاري ٤٤٨٧</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c1 " data-part="التفسير" data-kind="taf" style="--hf:m2_18;--k:1.01;--kv:0.86">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
@@ -202,7 +202,7 @@ surahPages("2_18",[
 </div>
 <div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>قبلة المسلم لا تتغيّر إذا سافر. فمن أي مكانٍ خرجت وأردت الصلاة، فتوجّه إلى المسجد الحرام، فهذا هو الحق من ربك. والله مطّلعٌ على أعمالكم في كل أحوالكم، وسيجازيكم عليها. <span class="src">التفسير الميسر، والسعدي</span></p></div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c4 " data-part="التفسير" data-kind="taf" style="--hf:m2_18;--k:1.07;--kv:1">
+["التفسير","taf","","","","",`<section class="pg taf c4 " data-part="التفسير" data-kind="taf" style="--hf:m2_18;--k:1.14;--kv:1.16">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path four"><b class="ink1">أمةٌ وسط</b><b class="ink2">قبلةٌ ترضاها</b><b class="ink3">الحق من ربك</b><b class="c4 on">أينما كنتم</b></div>
 <h2>لماذا تكرّر الأمر؟</h2>
@@ -211,8 +211,8 @@ surahPages("2_18",[
 <div class="w c4" data-w="0"><p class="q"><bdi class="hf" data-g=""><s>وَمِنۡ </s></bdi><bdi class="hf" data-g=""><s>حَيۡثُ </s></bdi><bdi class="hf" data-g=""><s>خَرَجۡتَ</s></bdi></p><p class="means">ومن أي مكانٍ خرجت</p></div>
 <div class="w c4" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>فَوَلِّ </s></bdi><bdi class="hf" data-g=""><s>وَجۡهَكَ</s></bdi></p><p class="means">فاستقبل بوجهك</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>جاء هذا الأمر ثلاث مرات. وقال بعض العلماء: مع كل مرةٍ معنى جديد، ففي الأولى أعطى الله نبيّه ﷺ القبلة التي يحبها، وفي الثانية بيّن أنها الحق، وفي الثالثة ذكر الحكمة منها، وهي في بقية الآية.</p></div>
-<div class="extra"><p>والأمر المهم يُكرَّر حتى يثبت. <span class="src">ابن كثير، وابن عثيمين، والمختصر</span></p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>ومن أي مكانٍ خرجت أيها النبي ﷺ وأردت الصلاة، فاستقبل جهة المسجد الحرام. وهذه هي المرة الثالثة التي يأتي فيها هذا الأمر في هذه الآيات.</p></div>
+<div class="extra"><p>والأمر المهم يُكرَّر حتى يثبت. <span class="src">المختصر، والتفسير الميسر، وابن عثيمين</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c4 " data-part="التفسير" data-kind="taf" style="--hf:m2_18;--k:1;--kv:0.9">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>

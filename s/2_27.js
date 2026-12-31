@@ -1,6 +1,6 @@
 // سورة البقرة: الإنفاق والشهر الحرام، الآيات 215 إلى 218
 // الغلاف: المختصر، والسعدي، وابن عاشور
-// السياق: ابن كثير، والعجاب لابن حجر
+// السياق: ابن كثير، والعجاب لابن حجر، وحسّن سنده
 // التفسير ٢١٥: التفسير الميسر، والمختصر، والسعدي، والنسائي ٢٥٣٢
 // التفسير ٢١٦ من «كتب عليكم» إلى «كره لكم»: السعدي، وابن كثير، والمختصر، والبخاري ٢٩٦٦
 // التفسير ٢١٦ من «وعسى أن تكرهوا» إلى «لا تعلمون»: المختصر، والسعدي، وابن كثير
@@ -29,10 +29,10 @@ surahPages("2_27",[
 <i class="rail"></i>
 <div class="tale">
 <h2 class="r" style="--i:0">سؤالٌ عن الشهر الحرام</h2>
-<p class="r " style="--i:1">رُوي أن النبي ﷺ أرسل جماعةً من أصحابه، أميرهم عبد الله بن جحش رضي الله عنه.</p>
+<p class="r " style="--i:1">أرسل النبي ﷺ جماعةً من أصحابه، أميرهم عبد الله بن جحش رضي الله عنه.</p>
 <p class="r " style="--i:2">فلقوا رجلًا من المشركين فقتلوه، ولم يعلموا: أذلك اليوم من جمادى، أم من رجب الشهر الحرام؟</p>
 <p class="r " style="--i:3">فقال المشركون: قتلتم في الشهر الحرام! فنزلت الآية ٢١٧، وفيها الجواب.</p>
-<p class="r src" style="--i:4">ابن كثير، والعجاب لابن حجر</p>
+<p class="r src" style="--i:4">ابن كثير، والعجاب لابن حجر، وحسّن سنده</p>
 </div>
 </section>`],
 ["السورة","mus","","","","",`<section class="pg mus rest" data-part="السورة" data-kind="mus" style="--hf:m2_27;--vq:64px">
@@ -64,7 +64,7 @@ surahPages("2_27",[
 <div class="w c1" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>وَٱلۡمَسَٰكِينِ</s></bdi></p><p class="means">من لا يملكون ما يكفيهم</p></div>
 <div class="w c1" data-w="2"><p class="q"><bdi class="hf" data-g=""><s>وَٱبۡنِ </s></bdi><bdi class="hf" data-g=""><s>ٱلسَّبِيلِ</s></bdi></p><p class="means">المسافر المنقطع عن أهله</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>سأل الصحابة النبي ﷺ: ماذا ننفق؟ وعلى من؟ فجاء الجواب: أنفقوا المال الطيّب، قليلًا أو كثيرًا، على الوالدين، ثم الأقارب، واليتامى والمساكين والمسافر المحتاج. وكل خيرٍ تفعلونه يعلمه الله، ويجازيكم عليه.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>سأل الصحابة النبي ﷺ: ماذا ننفق؟ فجاء الجواب: أنفقوا المال الطيّب، قليلًا أو كثيرًا، على الوالدين، ثم الأقارب، واليتامى والمساكين والمسافر المحتاج. وكل خيرٍ تفعلونه يعلمه الله، ويجازيكم عليه.</p></div>
 <div class="extra"><p>وفي الحديث: «وَابْدَأْ بِمَنْ تَعُولُ أُمَّكَ وَأَبَاكَ» <span class="ref">النسائي ٢٥٣٢</span>. <span class="src">التفسير الميسر، والمختصر، والسعدي، والنسائي ٢٥٣٢</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c2 " data-part="التفسير" data-kind="taf" style="--hf:m2_27;--k:0.99;--kv:1.02">
@@ -91,16 +91,16 @@ surahPages("2_27",[
 <div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>ربما تكرهون شيئًا وهو خيرٌ لكم، كالقتال في سبيل الله، ففيه الثواب والنصر. وربما تحبون شيئًا وهو شرٌّ لكم، كترك الجهاد طلبًا للراحة. والله يعلم ما هو خيرٌ لكم، وأنتم لا تعلمون، فاستجيبوا لأمره.</p></div>
 <div class="extra"><p>وهذا عامٌّ في الأمور كلّها، والله أرحم بالعبد من نفسه. <span class="src">المختصر، والسعدي، وابن كثير</span></p></div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c3 " data-part="التفسير" data-kind="taf" style="--hf:m2_27;--k:1.12;--kv:1.2">
+["التفسير","taf","","","","",`<section class="pg taf c3 " data-part="التفسير" data-kind="taf" style="--hf:m2_27;--k:1.08;--kv:1.02">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path four"><b class="ink1">بمن نبدأ؟</b><b class="ink2">خيرٌ لا نراه</b><b class="c3 on">الشهر الحرام</b><b class="ink4">رحمة الله</b></div>
 <h2>شهرٌ له حرمة</h2>
 <div class="ayat wq"><p class="q c3"><bdi class="hf" data-g=""><s>يَسۡـَٔلُونَكَ </s></bdi><bdi class="hf" data-g=""><s>عَنِ </s></bdi><b class="hit" data-w="0"><bdi class="hf" data-g=""><s>ٱلشَّهۡرِ </s></bdi><bdi class="hf" data-g=""><s>ٱلۡحَرَامِ </s></bdi></b><bdi class="hf" data-g=""><s>قِتَالࣲ </s></bdi><bdi class="hf" data-g=""><s>فِيهِۖ </s></bdi><bdi class="hf" data-g=""><s>قُلۡ </s></bdi><bdi class="hf" data-g=""><s>قِتَالࣱ </s></bdi><bdi class="hf" data-g=""><s>فِيهِ </s></bdi><b class="hit" data-w="1"><bdi class="hf" data-g=""><s>كَبِيرࣱۚ</s></bdi></b></p></div>
 <div class="words">
 <div class="w c3" data-w="0"><p class="q"><bdi class="hf" data-g=""><s>ٱلشَّهۡرِ </s></bdi><bdi class="hf" data-g=""><s>ٱلۡحَرَامِ</s></bdi></p><p class="means">واحدٌ من أربعة أشهر</p></div>
-<div class="w c3" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>كَبِيرࣱ</s></bdi></p><p class="means">إثمٌ عظيم</p></div>
+<div class="w c3" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>كَبِيرࣱ</s></bdi></p><p class="means">عظيمٌ منكَر</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>يسألونك أيها النبي عن القتال في الشهر الحرام. والأشهر الحُرم أربعة: ذو القعدة، وذو الحجة، والمحرّم، ورجب. فقل لهم: القتال فيها إثمٌ عظيمٌ عند الله، لا يحلّ.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>يسألونك أيها النبي ﷺ عن القتال في الشهر الحرام. والأشهر الحُرم أربعة: ذو القعدة، وذو الحجة، والمحرّم، ورجب. فقل لهم: القتال فيها أمرٌ عظيمٌ منكَرٌ عند الله.</p></div>
 <div class="extra"><p>وهي زمنٌ للحج والعمرة، ولولا تحريم القتال فيها لتعطّلا. <span class="src">المختصر، وابن كثير، وابن عاشور</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c3 " data-part="التفسير" data-kind="taf" style="--hf:m2_27;--k:0.84;--kv:0.84">
@@ -140,7 +140,7 @@ surahPages("2_27",[
 <div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>ومن يرجع منكم عن دينه، ويمُت على الكفر، فقد ذهب عمله الصالح في الدنيا والآخرة، وصار من أهل النار، لا يخرج منها أبدًا.</p></div>
 <div class="extra"><p>ومن عاد إلى الإسلام عاد إليه عمله الصالح، وكذلك من تاب من المعاصي. <span class="src">التفسير الميسر، والمختصر، والسعدي</span></p></div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c4 " data-part="التفسير" data-kind="taf" style="--hf:m2_27;--k:0.92;--kv:0.86">
+["التفسير","taf","","","","",`<section class="pg taf c4 " data-part="التفسير" data-kind="taf" style="--hf:m2_27;--k:0.89;--kv:0.9">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path four"><b class="ink1">بمن نبدأ؟</b><b class="ink2">خيرٌ لا نراه</b><b class="ink3">الشهر الحرام</b><b class="c4 on">رحمة الله</b></div>
 <h2>يرجون رحمة الله</h2>
@@ -150,7 +150,7 @@ surahPages("2_27",[
 <div class="w c4" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>وَجَٰهَدُواْ</s></bdi></p><p class="means">وبذلوا جهدهم في القتال لنصرة الدين</p></div>
 <div class="w c4" data-w="2"><p class="q"><bdi class="hf" data-g=""><s>يَرۡجُونَ</s></bdi></p><p class="means">يطمعون في</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>الذين آمنوا بالله ورسوله وعملوا بشرعه، والذين تركوا ديارهم من أجل الله، وجاهدوا في سبيله، هؤلاء يطمعون في رحمة الله وفضله. والله غفورٌ لذنوب عباده المؤمنين، رحيمٌ بهم رحمةً واسعة.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>الذين آمنوا بالله ورسوله ﷺ وعملوا بشرعه، والذين تركوا ديارهم من أجل الله، وجاهدوا في سبيله، هؤلاء يطمعون في رحمة الله وفضله. والله غفورٌ لذنوب عباده المؤمنين، رحيمٌ بهم رحمةً واسعة.</p></div>
 <div class="extra"><p>وقال النبي ﷺ: «وَالْمُهَاجِرُ مَنْ هَجَرَ مَا نَهَى اللَّهُ عَنْهُ» <span class="ref">البخاري ١٠</span>. <span class="src">التفسير الميسر، والسعدي، والبخاري ١٠</span></p></div>
 </section>`],
 ["الإعجاز","gem","","","","",`<section class="pg gem" data-part="الإعجاز" data-kind="gem" style="--hf:m2_27">

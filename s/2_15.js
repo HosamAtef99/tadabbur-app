@@ -37,8 +37,7 @@ surahPages("2_15",[
 <h2 class="r" style="--i:0">صلاةٌ في السفر</h2>
 <p class="r " style="--i:1">قال ابن عمر رضي الله عنهما إن النبي ﷺ كان «يُصَلِّي وَهُوَ مُقْبِلٌ مِنْ مَكَّةَ إِلَى الْمَدِينَةِ عَلَى رَاحِلَتِهِ حَيْثُ كَانَ وَجْهُهُ» <span class="ref">مسلم ٧٠٠</span>، وقال: «وَفِيهِ نَزَلَتْ» <span class="ref">مسلم ٧٠٠</span>: <span class="q bit long"><bdi class="hf" data-g=""><s>فَأَيۡنَمَا </s></bdi><bdi class="hf" data-g=""><s>تُوَلُّواْ </s></bdi><bdi class="hf" data-g=""><s>فَثَمَّ </s></bdi><bdi class="hf" data-g=""><s>وَجۡهُ </s></bdi><bdi class="hf" data-g=""><s>ٱللَّهِ</s></bdi></span>.</p>
 <p class="r " style="--i:2">أي يصلّي التطوّع راكبًا حيث تتّجه راحلته، ولم يكن يصلّي الفريضة عليها.</p>
-<p class="r " style="--i:3">وفي الآية مواساةٌ للنبي ﷺ وأصحابه، فقد فارقوا مسجدهم بمكة.</p>
-<p class="r src" style="--i:4">صحيح مسلم ٧٠٠، وابن كثير</p>
+<p class="r src" style="--i:3">صحيح مسلم ٧٠٠، وابن كثير</p>
 </div>
 </section>`],
 ["السورة","mus","","","","",`<section class="pg mus rest" data-part="السورة" data-kind="mus" style="--hf:m2_15;--vq:58px">

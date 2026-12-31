@@ -16,7 +16,7 @@ surahPages("2_17",[
 <div class="art" style="--im:url(s/2_17/0-1405a390.webp)"><i class="im" style="left:-6px;top:1073px;width:1092px;height:547px;background-position:0px 0px"></i></div>
 <p class="word">سورة البقرة</p>
 <h1>الإيمان بكل الأنبياء</h1>
-<p class="theme">أوصى إبراهيم ويعقوب أبناءهما أن يثبتوا على الإسلام. فلمّا دعا أهل الكتاب المسلمين إلى دينهم، علّم الله نبيّه ﷺ كيف يجيبهم.</p>
+<p class="theme">أوصى إبراهيم ويعقوب عليهما السلام أبناءهما أن يثبتوا على الإسلام. فلمّا دعا أهل الكتاب المسلمين إلى دينهم، علّم الله نبيّه ﷺ كيف يجيبهم.</p>
 <p class="theme">فما هذا الجواب؟ وما الصبغة التي لا أحسن منها؟</p>
 <div class="facts">
 <p>الآيات ١٣٥ إلى ١٤١</p>
@@ -53,10 +53,10 @@ surahPages("2_17",[
 <div class="w c1" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>مِلَّةَ</s></bdi></p><p class="means">دين</p></div>
 <div class="w c1" data-w="2"><p class="q"><bdi class="hf" data-g=""><s>حَنِيفࣰا</s></bdi></p><p class="means">مائلًا إلى الحق</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>قال اليهود للمسلمين: ادخلوا في ديننا تهتدوا، وقال النصارى لهم مثل ذلك. فأمر الله نبيّه ﷺ أن يجيب: بل نتّبع دين إبراهيم، الذي مال عن كل باطل، ولم يكن من المشركين.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>قال اليهود للمسلمين: ادخلوا في ديننا تهتدوا، وقال النصارى لهم مثل ذلك. فأمر الله نبيّه ﷺ أن يجيب: بل نتّبع دين إبراهيم عليه السلام، الذي مال عن كل باطل، ولم يكن من المشركين.</p></div>
 <div class="extra"><p>الحنيف: المائل. كان الناس في ضلال، فمال دين إبراهيم عنهم. (ابن عاشور) <span class="src">التفسير الميسر، والمختصر، وابن عاشور</span></p></div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c2 " data-part="التفسير" data-kind="taf" style="--hf:m2_17;--k:0.93;--kv:0.95">
+["التفسير","taf","","","","",`<section class="pg taf c2 " data-part="التفسير" data-kind="taf" style="--hf:m2_17;--k:0.92;--kv:0.86">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path four"><b class="ink1">دين إبراهيم</b><b class="c2 on">كل الأنبياء</b><b class="ink3">صبغة الله</b><b class="ink4">شهادة الحق</b></div>
 <h2>قولوا: آمنّا بالله</h2>
@@ -65,7 +65,7 @@ surahPages("2_17",[
 <div class="w c2" data-w="0"><p class="q"><bdi class="hf" data-g=""><s>وَٱلۡأَسۡبَاطِ</s></bdi></p><p class="means">أنبياء من ولد يعقوب</p></div>
 <div class="w c2" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>أُوتِيَ</s></bdi></p><p class="means">أُعطي</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>علّمنا الله أن نقول: آمنّا بالله، وبالقرآن الذي أُنزل إلينا، وبما أُنزل على إبراهيم وإسماعيل وإسحاق ويعقوب والأسباط، وبالتوراة التي أُعطيها موسى، والإنجيل الذي أُعطيه عيسى، وبما أُعطيه الأنبياء جميعًا من ربّهم. <span class="src">التفسير الميسر، والمختصر</span></p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>علّمنا الله أن نقول: آمنّا بالله، وبالقرآن الذي أُنزل إلينا، وبما أُنزل على إبراهيم وإسماعيل وإسحاق ويعقوب والأسباط، وبالتوراة التي أُعطيها موسى، والإنجيل الذي أُعطيه عيسى، وبما أُعطيه الأنبياء جميعًا من ربّهم، عليهم السلام. <span class="src">التفسير الميسر، والمختصر</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c2 " data-part="التفسير" data-kind="taf" style="--hf:m2_17;--k:1.13;--kv:1">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
@@ -89,7 +89,7 @@ surahPages("2_17",[
 <div class="w c2" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>شِقَاقࣲ</s></bdi></p><p class="means">خلافٍ وعداء</p></div>
 <div class="w c2" data-w="2"><p class="q"><bdi class="hf" data-g=""><s>فَسَيَكۡفِيكَهُمُ</s></bdi></p><p class="means">سيمنع عنك أذاهم</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>فإن آمنوا كما آمنتم، بكل كتب الله ورسله، فقد اهتدوا. وإن أعرضوا فهم في خلافٍ شديد، فلا تحزن أيها النبي: سيمنعك الله منهم، وينصرك عليهم. وهو السميع لأقوالهم، العليم بنيّاتهم وأفعالهم.</p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>فإن آمنوا كما آمنتم، بكل كتب الله ورسله، فقد اهتدوا. وإن أعرضوا فهم في خلافٍ شديد، فلا تحزن أيها النبي ﷺ: سيمنعك الله منهم، وينصرك عليهم. وهو السميع لأقوالهم، العليم بنيّاتهم وأفعالهم.</p></div>
 <div class="extra"><p>وقد أنجز الله وعده، فكان كما أخبر القرآن. (السعدي) <span class="src">التفسير الميسر، والمختصر، وابن كثير، والسعدي</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c3 " data-part="التفسير" data-kind="taf" style="--hf:m2_17;--k:1.14;--kv:1.04">
@@ -124,7 +124,7 @@ surahPages("2_17",[
 <div class="w c4" data-w="0"><p class="q"><bdi class="hf" data-g=""><s>أَمۡ </s></bdi><bdi class="hf" data-g=""><s>تَقُولُونَ</s></bdi></p><p class="means">بل أتقولون</p></div>
 <div class="w c4" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>وَٱلۡأَسۡبَاطَ</s></bdi></p><p class="means">أنبياء من ولد يعقوب</p></div>
 </div>
-<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>أتقولون إن هؤلاء الأنبياء كانوا على دين اليهود أو النصارى؟ كيف هذا، وقد ماتوا قبل أن تنزل التوراة والإنجيل؟ فقل لهم: أأنتم أعلم بدينهم أم الله؟ وقد أخبرنا الله أن إبراهيم كان <span class="q bit"><bdi class="hf" data-g=""><s>حَنِيفࣰا </s></bdi><bdi class="hf" data-g=""><s>مُّسۡلِمࣰا</s></bdi></span>. <span class="src">التفسير الميسر، والمختصر، والسعدي</span></p></div>
+<div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>أتقولون إن هؤلاء الأنبياء كانوا على دين اليهود أو النصارى؟ كيف هذا، وقد ماتوا قبل أن تنزل التوراة والإنجيل؟ فقل لهم: أأنتم أعلم بدينهم أم الله؟ وقد أخبرنا الله أن إبراهيم عليه السلام كان <span class="q bit"><bdi class="hf" data-g=""><s>حَنِيفࣰا </s></bdi><bdi class="hf" data-g=""><s>مُّسۡلِمࣰا</s></bdi></span>. <span class="src">التفسير الميسر، والمختصر، والسعدي</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c4 " data-part="التفسير" data-kind="taf" style="--hf:m2_17;--k:1.05;--kv:0.95">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
@@ -137,7 +137,7 @@ surahPages("2_17",[
 <div class="w c4" data-w="2"><p class="q"><bdi class="hf" data-g=""><s>وَمَا </s></bdi><bdi class="hf" data-g=""><s>ٱللَّهُ </s></bdi><bdi class="hf" data-g=""><s>بِغَٰفِلٍ</s></bdi></p><p class="means">لا يخفى عليه عملكم</p></div>
 </div>
 <div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>لا أحد أشدّ ظلمًا ممن عرف الحق من الله، ثم أخفاه. والله لا يغفل عن أعمالكم، بل يحصيها ويجازيكم عليها.</p></div>
-<div class="extra"><p>كان أولئك المجادلون يعرفون أن إبراهيم وغيره من الأنبياء لم يكونوا يهودًا ولا نصارى، فكتموا ذلك. (السعدي) <span class="src">التفسير الميسر، والمختصر، والسعدي، وابن كثير</span></p></div>
+<div class="extra"><p>كان أولئك المجادلون يعرفون أن إبراهيم عليه السلام وغيره من الأنبياء لم يكونوا يهودًا ولا نصارى، فكتموا ذلك. (السعدي) <span class="src">التفسير الميسر، والمختصر، والسعدي، وابن كثير</span></p></div>
 </section>`],
 ["التفسير","taf","","","","",`<section class="pg taf c4 " data-part="التفسير" data-kind="taf" style="--hf:m2_17;--k:0.97;--kv:0.9">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>

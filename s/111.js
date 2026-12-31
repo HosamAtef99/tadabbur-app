@@ -73,7 +73,7 @@ surahPages(111,[
 <p class="r src" style="--i:5">صحيح البخاري ٤٩٧١، وابن عاشور</p>
 </div>
 </section>`],
-["السياق","sky","#1C090F","#3B2A2F","#1E0A10","#1B090E",`<section class="pg scene s5 " data-part="السياق" data-kind="sky" data-bar="#1C090F" data-chip="#3B2A2F" style="--hf:m111;--top:#1E0A10;--bot:#1B090E;--box:rgba(28,6,12,.52);--shade:rgba(16,5,8,0.66);background:linear-gradient(180deg,#1E0A10 0%,#43111B 30%,#7E1F1E 56%,#C43C22 80%,#F47A33 99.2%,var(--bot) 0)">
+["السياق","sky","#1C090F","#3B2A2F","#1E0A10","#1B090E",`<section class="pg scene s5 last" data-part="السياق" data-kind="sky" data-bar="#1C090F" data-chip="#3B2A2F" style="--hf:m111;--top:#1E0A10;--bot:#1B090E;--box:rgba(28,6,12,.52);--shade:rgba(16,5,8,0.66);background:linear-gradient(180deg,#1E0A10 0%,#43111B 30%,#7E1F1E 56%,#C43C22 80%,#F47A33 99.2%,var(--bot) 0)">
 <div class="next-sky" style="background:linear-gradient(180deg,#1E0A10 0%,#4A111A 30%,#8C211B 56%,#DE4C22 80%,#FFA63F 99.2%,var(--bot) 0)"></div>
 <div class="art" style="--im:url(s/111/5-9f2321f7.webp)"><i class="im" style="left:255px;top:1027px;width:831px;height:593px;background-position:0px 0px"></i><div class="px" style="left:593px;top:1069px;width:414px;height:414px" aria-hidden="true"><div class="mv sundown" style=""><svg width="414" height="414" viewBox="0 0 414 414"><radialGradient id="d5sg"><stop offset="0" stop-color="#FFF0C2" stop-opacity="0.95"></stop><stop offset="0.42" stop-color="#FFD98A" stop-opacity="0.55"></stop><stop offset="1" stop-color="#FFC46B" stop-opacity="0"></stop></radialGradient><linearGradient id="d5sd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF9E4"></stop><stop offset="1" stop-color="#FFD27A"></stop></linearGradient><circle cx="207" cy="207" r="207" fill="url(#d5sg)"></circle><circle cx="207" cy="207" r="90" fill="url(#d5sd)"></circle></svg></div></div><i class="im" style="left:-6px;top:1195px;width:1092px;height:425px;background-position:0px -597px"></i></div>
 <i class="rail"></i>
@@ -84,31 +84,6 @@ surahPages(111,[
 <p class="r end" style="--i:3">هو الذي خسر، وهو الذي هلك.</p>
 <p class="r " style="--i:4">قال كلمته في ساعة ومضى، فأنزل الله فيه قرآنًا يُتلى إلى يوم القيامة.</p>
 <p class="r src" style="--i:5">صحيح البخاري ٤٧٧٠، وابن عاشور، والسعدي</p>
-</div>
-</section>`],
-["السياق","sky","#1C090F","#3B2A2F","#1E0A10","#1B090E",`<section class="pg scene s6 " data-part="السياق" data-kind="sky" data-bar="#1C090F" data-chip="#3B2A2F" style="--top:#1E0A10;--bot:#1B090E;--box:rgba(28,6,12,.52);--shade:rgba(16,5,8,0.66);background:linear-gradient(180deg,#1E0A10 0%,#4A111A 30%,#8C211B 56%,#DE4C22 80%,#FFA63F 99.2%,var(--bot) 0)">
-<div class="next-sky" style="background:linear-gradient(180deg,#1E0A10 0%,#37121D 30%,#612426 56%,#98402F 80%,#D07440 99.2%,var(--bot) 0)"></div>
-<div class="art" style="--im:url(s/111/6-9dc5309a.webp)"><i class="im" style="left:-6px;top:1194px;width:1092px;height:426px;background-position:0px 0px"></i></div>
-<i class="rail"></i>
-<div class="tale">
-<h2 class="r" style="--i:0">أم جميل تبحث عنه</h2>
-<p class="r " style="--i:1">وكانت امرأته أم جميل تلقي الشوك في طريق النبي ﷺ. فلما سمعت بما نزل فيها، أقبلت إلى المسجد الحرام وفي يدها حجر، والنبي ﷺ جالس ومعه أبو بكر رضي الله عنه.</p>
-<p class="r " style="--i:2">فخاف أبو بكر أن تراه، فقال له ﷺ:</p>
-<div class="r hd " style="--i:3"><p class="m">«إِنَّهَا لَنْ تَرَانِي»</p><p class="ref">مسند الحميدي ٣٢٣، حديث حسن</p></div>
-<p class="r " style="--i:4">وقرأ قرآنًا اعتصم به. فوقفت أمام أبي بكر تكلّمه، ثم انصرفت، وما رأت النبي ﷺ.</p>
-<p class="r src" style="--i:5">المختصر، وابن كثير</p>
-</div>
-</section>`],
-["السياق","sky","#1C090F","#3B2A2F","#1E0A10","#1B090E",`<section class="pg scene s7 last" data-part="السياق" data-kind="sky" data-bar="#1C090F" data-chip="#3B2A2F" style="--top:#1E0A10;--bot:#1B090E;--box:rgba(28,6,12,.52);--shade:rgba(16,5,8,0.66);background:linear-gradient(180deg,#1E0A10 0%,#37121D 30%,#612426 56%,#98402F 80%,#D07440 99.2%,var(--bot) 0)">
-<div class="next-sky" style="background:linear-gradient(180deg,#1E0A10 0%,#481820 30%,#843229 56%,#D06533 80%,#FBB35C 99.2%,var(--bot) 0)"></div>
-<div class="art" style="--im:url(s/111/7-c06c07f4.webp)"><div class="px" style="left:618.4px;top:1018.4px;width:423.2px;height:423.2px" aria-hidden="true"><div class="mv sunup" style=""><svg width="423.2" height="423.2" viewBox="0 0 423.2 423.2"><radialGradient id="d7sg"><stop offset="0" stop-color="#FFF0C2" stop-opacity="0.95"></stop><stop offset="0.42" stop-color="#FFD98A" stop-opacity="0.55"></stop><stop offset="1" stop-color="#FFC46B" stop-opacity="0"></stop></radialGradient><linearGradient id="d7sd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF9E4"></stop><stop offset="1" stop-color="#FFD27A"></stop></linearGradient><circle cx="211.6" cy="211.6" r="211.6" fill="url(#d7sg)"></circle><circle cx="211.6" cy="211.6" r="92" fill="url(#d7sd)"></circle></svg></div></div><i class="im" style="left:-6px;top:1200px;width:1092px;height:420px;background-position:0px 0px"></i></div>
-<i class="rail"></i>
-<div class="tale">
-<h2 class="r" style="--i:0">وماتا على كفرهما</h2>
-<p class="r " style="--i:1">ورأى طارق المحاربي رضي الله عنه النبيَّ ﷺ في السوق، يدعو الناس إلى «لا إله إلا الله» ليفلحوا، ورجل خلفه يرميه بالحجارة ويصدّ الناس عنه. فسأل: من هذا؟ قالوا: أبو لهب.</p>
-<p class="r tight-ref" style="--i:1"><span class="ref">ابن حبان ٦٥٦٢، إسناده صحيح</span></p>
-<p class="r " style="--i:2">وعاش أبو لهب بعد نزول السورة سنين، يرى الناس يدخلون في الإسلام. فما آمن هو ولا امرأته، حتى ماتا كما أخبر الله.</p>
-<p class="r src" style="--i:4">السعدي، وابن عاشور، والرازي</p>
 </div>
 </section>`],
 ["السورة","mus","","","","",`<section class="pg mus " data-part="السورة" data-kind="mus" style="--hf:m111;--vq:74px">
@@ -149,7 +124,7 @@ surahPages(111,[
 <div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>سيدخل أبو لهب يوم القيامة نارًا مشتعلة، تحيط به من كل جانب. <span class="src">المختصر، والسعدي، وابن عثيمين</span></p></div>
 <div class="extra"><p>وتأمّل الكلمة: كنيته أبو لهب، وناره ذات لهب. وسيأتي بيان ذلك في صفحات الإعجاز.</p></div>
 </section>`],
-["التفسير","taf","","","","",`<section class="pg taf c3 snug" data-part="التفسير" data-kind="taf" style="--hf:m111;--k:0.94;--kv:0.86">
+["التفسير","taf","","","","",`<section class="pg taf c3 snug" data-part="التفسير" data-kind="taf" style="--hf:m111;--k:1.07;--kv:1.02">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <div class="path"><b class="ink1">خسر</b><b class="ink2">مصيره</b><b class="c3 on">وامرأته</b></div>
 <h2>وامرأته معه</h2>
@@ -157,18 +132,17 @@ surahPages(111,[
 <p class="q c3"><bdi class="hf" data-g=""><s>فِي </s></bdi><b class="hit" data-w="2"><bdi class="hf" data-g=""><s>جِيدِهَا </s></bdi></b><bdi class="hf" data-g=""><s>حَبۡلࣱ </s></bdi><bdi class="hf" data-g=""><s>مِّن </s></bdi><span class="nb"><b class="hit" data-w="3"><bdi class="hf" data-g=""><s>مَّسَدِۭ</s></bdi></b> <span class="ink3">۝٥</span></span></p></div>
 <div class="words">
 <div class="w c3" data-w="0"><p class="q"><bdi class="hf" data-g=""><s>وَٱمۡرَأَتُهُۥ</s></bdi></p><p class="means">أم جميل، تدخل النار معه</p></div>
-<div class="w c3" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>حَمَّالَةَ </s></bdi><bdi class="hf" data-g=""><s>ٱلۡحَطَبِ</s></bdi></p><p class="means">التي تحمل الحطب <b class="ink3">*</b></p></div>
+<div class="w c3" data-w="1"><p class="q"><bdi class="hf" data-g=""><s>حَمَّالَةَ </s></bdi><bdi class="hf" data-g=""><s>ٱلۡحَطَبِ</s></bdi></p><p class="means">التي تحمل الحطب</p></div>
 <div class="w c3" data-w="2"><p class="q"><bdi class="hf" data-g=""><s>جِيدِهَا</s></bdi></p><p class="means">عنقها</p></div>
 <div class="w c3" data-w="3"><p class="q"><bdi class="hf" data-g=""><s>مَّسَدِۭ</s></bdi></p><p class="means">ليف خشن محكم الفتل</p></div>
 </div>
 <div class="sense"><h3 class="tab"><svg width="264" height="60" viewBox="0 0 440 88" preserveAspectRatio="none" aria-hidden="true"><use href="#cart" fill="#F0D08C" stroke="#A87A2C" stroke-width="4"/></svg><b>المعنى</b></h3><p>وتدخل النار معه امرأته، التي كانت تحمل الشوك فتلقيه في طريق النبي ﷺ. وفي عنقها حبل خشن من ليف، تُساق به إلى النار. <span class="src">التفسير الميسر، والمختصر، والبغوي</span></p></div>
-<div class="extra"><p><b class="ink3">*</b> وقال بعض المفسرين: كانت تمشي بين الناس بالنميمة، فتوقد بينهم العداوة كما يوقد الحطب النار. <span class="src">ابن كثير</span></p></div>
 </section>`],
 ["الإعجاز","gem","","","","",`<section class="pg gem" data-part="الإعجاز" data-kind="gem" style="--hf:m111">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
 <h2>أخبر الله بالغيب، فوقع</h2>
 <p class="q"><bdi class="hf" data-g=""><s>سَيَصۡلَىٰ </s></bdi><bdi class="hf" data-g=""><s>نَارࣰا </s></bdi><bdi class="hf" data-g=""><s>ذَاتَ </s></bdi><span class="nb"><bdi class="hf" data-g=""><s>لَهَبࣲ </s></bdi><span class="g">۝٣</span></span></p>
-<div class="when" style="--h:440px"><div><i>١</i><p>نزلت السورة وأبو لهب حيّ، وفيها أنه سيدخل النار.</p></div><div><i>٢</i><p>ثم عاش بعدها سنين، والناس من حوله يدخلون في الإسلام.</p></div><div><i>٣</i><p>فما آمن هو ولا امرأته، لا في الظاهر ولا في الباطن، حتى ماتا.</p></div></div>
+<div class="when" style="--h:440px"><div><i>١</i><p>نزلت السورة وأبو لهب حيّ، وفيها أنه سيدخل النار.</p></div><div><i>٢</i><p>ومعنى ذلك أنه لن يُسلم أبدًا.</p></div><div><i>٣</i><p>فما آمن هو ولا امرأته، لا في الظاهر ولا في الباطن، حتى ماتا.</p></div></div>
 <p class="punch">فكان ذلك دليلًا واضحًا على أن هذا الكلام من عند الله، علّام الغيوب.</p>
 <p class="src">ابن كثير، والسعدي</p>
 </section>`],
@@ -178,7 +152,7 @@ surahPages(111,[
 <div class="medal "><svg class="" width="660" height="660" viewBox="0 0 660 660" aria-hidden="true"><path d="M588.9 278.5Q646.9 284.9 658.4 330Q646.9 375.1 588.9 381.5M588.9 381.5Q640 409.6 633.4 455.7Q605.5 492.9 549.5 476.7M549.5 476.7Q586 522.2 562.2 562.2Q522.2 586 476.7 549.5M476.7 549.5Q492.9 605.5 455.7 633.4Q409.6 640 381.5 588.9M381.5 588.9Q375.1 646.9 330 658.4Q284.9 646.9 278.5 588.9M278.5 588.9Q250.4 640 204.3 633.4Q167.1 605.5 183.3 549.5M183.3 549.5Q137.8 586 97.8 562.2Q74 522.2 110.5 476.7M110.5 476.7Q54.5 492.9 26.6 455.7Q20 409.6 71.1 381.5M71.1 381.5Q13.1 375.1 1.6 330Q13.1 284.9 71.1 278.5M71.1 278.5Q20 250.4 26.6 204.3Q54.5 167.1 110.5 183.3M110.5 183.3Q74 137.8 97.8 97.8Q137.8 74 183.3 110.5M183.3 110.5Q167.1 54.5 204.3 26.6Q250.4 20 278.5 71.1M278.5 71.1Q284.9 13.1 330 1.6Q375.1 13.1 381.5 71.1M381.5 71.1Q409.6 20 455.7 26.6Q492.9 54.5 476.7 110.5M476.7 110.5Q522.2 74 562.2 97.8Q586 137.8 549.5 183.3M549.5 183.3Q605.5 167.1 633.4 204.3Q640 250.4 588.9 278.5" fill="#3A2D23" stroke="#D9A94E" stroke-width="4" stroke-linejoin="round"/><path d="M620.4 330h0M598.3 441.1h0M535.3 535.3h0M441.1 598.3h0M330 620.4h0M218.9 598.3h0M124.7 535.3h0M61.7 441.1h0M39.6 330h0M61.7 218.9h0M124.7 124.7h0M218.9 61.7h0M330 39.6h0M441.1 61.7h0M535.3 124.7h0M598.3 218.9h0" stroke="#F2CE7E" stroke-width="13" stroke-linecap="round"/><circle cx="330" cy="330" r="264" fill="#261D17" stroke="#D9A94E" stroke-width="5"/><path d="M502.7 502.7L157.3 502.7L157.3 157.3L502.7 157.3zM330 574.2L85.8 330L330 85.8L574.2 330z" fill="#2F251E" stroke="#C99A43" stroke-width="3.5" stroke-linejoin="round"/><circle cx="330" cy="330" r="181.5" fill="#1A130F" stroke="#F2CE7E" stroke-width="5"/></svg><p class="q"><span><bdi class="hf" data-g=""><s>لَهَبࣲ</s></bdi></span></p></div>
 <div class="link low"><div><p class="q"><bdi class="hf" data-g=""><s>أَبِي </s></bdi><bdi class="hf" data-g=""><s>لَهَبࣲ</s></bdi></p><p>كنيته</p></div><span class="knot" aria-hidden="true"><svg width="120" height="60" viewBox="0 0 120 60"><path d="M0 30H120" stroke="#D9A94E" stroke-width="5"/></svg><i class="run"></i><svg width="120" height="60" viewBox="0 0 120 60"><path d="M60 10L80 30L60 50L40 30Z" fill="#F2CE7E"/></svg></span><div><p class="q"><bdi class="hf" data-g=""><s>ذَاتَ </s></bdi><bdi class="hf" data-g=""><s>لَهَبࣲ</s></bdi></p><p>وصف النار</p></div></div>
 <p class="say2">كُني أبا لهب لإشراق وجهه. فلما ذكره القرآن بكنيته، كان فيها إشارة إلى النار التي يصير إليها.</p>
-<p class="src">ابن عاشور</p>
+<p class="src">ابن عاشور، وابن كثير</p>
 </section>`],
 ["الإعجاز","gem","","","","",`<section class="pg gem" data-part="الإعجاز" data-kind="gem" style="--hf:m111">
 <div class="rim" aria-hidden="true"><svg class="a" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="b" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="c" viewBox="0 0 150 150"><use href="#corner"/></svg><svg class="d" viewBox="0 0 150 150"><use href="#corner"/></svg></div>
